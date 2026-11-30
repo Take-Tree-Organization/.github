@@ -19,8 +19,9 @@
 [![Open Source](https://img.shields.io/badge/Open%20Source-YES-181717?style=for-the-badge)](https://github.com/Take-Tree-Organization/.github)
 [![Security](https://img.shields.io/badge/Security-Hardened-2ea44f?style=for-the-badge&logo=shield)](https://github.com/Take-Tree-Organization/.github)
 [![Location](https://img.shields.io/badge/Location-Italy-008C45?style=for-the-badge)](https://github.com/Take-Tree-Organization)
+[![Discord](https://img.shields.io/discord/1377348650262335498?style=for-the-badge&logo=discord&label=Discord&color=5865F2)](https://discord.com/channels/1377348650262335498/1576753339557740624)
 
-[📦 Repository](https://github.com/orgs/Take-Tree-Organization/repositories) · [👥 Membri](https://github.com/orgs/Take-Tree-Organization/people) · [🐛 Issues](https://github.com/Take-Tree-Organization/.github/issues) · [✨ Proponi un progetto](https://github.com/Take-Tree-Organization/.github/issues/new)
+[📦 Repository](https://github.com/orgs/Take-Tree-Organization/repositories) · [👥 Membri](https://github.com/orgs/Take-Tree-Organization/people) · [💬 Discord](https://discord.com/channels/1377348650262335498/1576753339557740624) · [🐛 Issues](https://github.com/Take-Tree-Organization/.github/issues) · [✨ Proponi un progetto](https://github.com/Take-Tree-Organization/.github/issues/new)
 
 </div>
 
@@ -75,6 +76,11 @@ Le nuove repository dell'organizzazione nascono già protette:
 - 🐛 Segnalazioni e idee: [apri una issue](https://github.com/Take-Tree-Organization/.github/issues)
 - ✨ Collaborazioni: [proponi un progetto](https://github.com/Take-Tree-Organization/.github/issues/new)
 - 👥 Community: [pagina delle persone](https://github.com/orgs/Take-Tree-Organization/people)
+- 💬 Discord: [canale della community](https://discord.com/channels/1377348650262335498/1576753339557740624)
+
+## 🔔 Notifiche Discord
+
+Gli eventi GitHub dell'organizzazione — push, issue, pull request, release, stelle e fork — vengono inoltrati automaticamente al canale Discord tramite un workflow di GitHub Actions.
 
 ---
 
