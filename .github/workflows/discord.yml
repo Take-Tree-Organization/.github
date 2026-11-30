@@ -1,0 +1,95 @@
+name: Discord Notifications
+
+on:
+  push:
+  issues:
+    types: [opened, closed, reopened]
+  pull_request:
+    types: [opened, closed, reopened]
+  release:
+    types: [published]
+  watch:
+    types: [started]
+  fork:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  discord:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Invia evento a Discord
+        env:
+          WEBHOOK: ${{ secrets.DISCORD_WEBHOOK_URL }}
+          EVENT: ${{ github.event_name }}
+          REPO: ${{ github.repository }}
+          ACTOR: ${{ github.actor }}
+          REF: ${{ github.ref_name }}
+          ISSUE_TITLE: ${{ github.event.issue.title }}
+          ISSUE_URL: ${{ github.event.issue.html_url }}
+          ISSUE_ACTION: ${{ github.event.action }}
+          PR_TITLE: ${{ github.event.pull_request.title }}
+          PR_URL: ${{ github.event.pull_request.html_url }}
+          PR_ACTION: ${{ github.event.action }}
+          RELEASE_NAME: ${{ github.event.release.name }}
+          RELEASE_URL: ${{ github.event.release.html_url }}
+          FORK_NAME: ${{ github.event.forkee.full_name }}
+        run: |
+          set -euo pipefail
+
+          AVATAR="https://raw.githubusercontent.com/Take-Tree-Organization/.github/main/profile/assets/logo-white.png"
+
+          case "$EVENT" in
+            push)
+              TITLE="🚀 Push su $REPO"
+              DESC="**$ACTOR** ha effettuato un push su \`$REF\` — [vedi il commit](https://github.com/$REPO/commit/${GITHUB_SHA})."
+              COLOR=3447003
+              ;;
+            issues)
+              TITLE="🐛 Issue ${ISSUE_ACTION}: $ISSUE_TITLE"
+              DESC="**$ACTOR** — [apri la issue]($ISSUE_URL)"
+              COLOR=15158332
+              ;;
+            pull_request)
+              TITLE="🔀 Pull request ${PR_ACTION}: $PR_TITLE"
+              DESC="**$ACTOR** — [apri la PR]($PR_URL)"
+              COLOR=15844367
+              ;;
+            release)
+              TITLE="🎉 Release: $RELEASE_NAME"
+              DESC="**$ACTOR** ha pubblicato una nuova release — [vedi la release]($RELEASE_URL)"
+              COLOR=3066993
+              ;;
+            watch)
+              TITLE="⭐ Nuova stella su $REPO"
+              DESC="**$ACTOR** ha messo una stella al progetto!"
+              COLOR=10181046
+              ;;
+            fork)
+              TITLE="🍴 Nuovo fork: $FORK_NAME"
+              DESC="**$ACTOR** ha forkato $REPO"
+              COLOR=10181046
+              ;;
+            workflow_dispatch)
+              TITLE="✅ Connessione attiva"
+              DESC="Il workflow di **Take Tree Organization** è collegato correttamente a Discord."
+              COLOR=3066993
+              ;;
+            *)
+              TITLE="🔔 Nuovo evento: $EVENT"
+              DESC="Evento ricevuto da **$REPO** da **$ACTOR**"
+              COLOR=3447003
+              ;;
+          esac
+
+          PAYLOAD=$(jq -n \
+            --arg username "Take Tree Organization" \
+            --arg avatar "$AVATAR" \
+            --arg title "$TITLE" \
+            --arg desc "$DESC" \
+            --argjson color "$COLOR" \
+            '{username: $username, avatar_url: $avatar, embeds: [{title: $title, description: $desc, color: $color, footer: {text: "Take Tree Organization · GitHub"}}]}')
+
+          curl -fsS -H "Content-Type: application/json" -d "$PAYLOAD" "$WEBHOOK"
