@@ -1,0 +1,11 @@
+blank_issues_enabled: false
+contact_links:
+  - name: 💬 Community Discord
+    url: https://discord.com/channels/1377348650262335498/1576753339557740624
+    about: Fai una domanda o confrontati con la community in tempo reale.
+  - name: 📦 Tutti i repository
+    url: https://github.com/orgs/Take-Tree-Organization/repositories
+    about: Esplora i progetti pubblici dell'organizzazione.
+  - name: 🔐 Segnala una vulnerabilità
+    url: https://github.com/Take-Tree-Organization/.github/blob/main/SECURITY.md
+    about: Leggi la policy di sicurezza prima di segnalare problemi di sicurezza.

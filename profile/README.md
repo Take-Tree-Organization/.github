@@ -35,9 +35,10 @@ Qui trovi uno spazio condiviso per sviluppatori, collaborazioni e progetti della
 
 ## 📦 Progetti
 
-| Progetto | Descrizione | Stato |
-| --- | --- | --- |
-| [.github](https://github.com/Take-Tree-Organization/.github) | Profilo, documentazione e linee guida della community | 🟢 Attivo |
+| Progetto | Visibilità | Descrizione | Stato |
+| --- | --- | --- | --- |
+| [.github](https://github.com/Take-Tree-Organization/.github) | Pubblico | Profilo, documentazione e linee guida della community | 🟢 Attivo |
+| [Victory-hybrid2391](https://github.com/Take-Tree-Organization/Victory-hybrid2391) | Privato | Fork di recompilazione GTA VI per NVIDIA/DX12 — sviluppo interno riservato agli owner | 🔒 Attivo |
 
 Vuoi vedere tutto quello che pubblichiamo? Esplora [tutti i repository](https://github.com/orgs/Take-Tree-Organization/repositories) dell'organizzazione.
 
@@ -50,6 +51,20 @@ Vuoi vedere tutto quello che pubblichiamo? Esplora [tutti i repository](https://
 3. **Forka** il progetto e crea il tuo branch.
 4. **Invia una pull request** descrivendo le tue modifiche.
 5. **Rispetta** le regole della community e gli altri contributori.
+
+## 🧭 Governance
+
+| Ruolo | Team | Responsabilità |
+| --- | --- | --- |
+| Owner | `owners` | Amministrazione, decisioni finali, accesso ai repository privati |
+| Developer | `developers` | Sviluppo e manutenzione dei progetti |
+| Community | membri | Contributi, issue e discussioni |
+
+Le decisioni importanti vengono prese nelle issue e nelle discussioni pubbliche. Il permesso di base per i membri è **sola lettura**: la scrittura è riservata ai maintainer designati.
+
+## 🤝 Contributi
+
+Vuoi contribuire? Leggi le [linee guida](https://github.com/Take-Tree-Organization/.github/blob/main/CONTRIBUTING.md), il [codice di condotta](https://github.com/Take-Tree-Organization/.github/blob/main/CODE_OF_CONDUCT.md) e usa i template condivisi per [issue](https://github.com/Take-Tree-Organization/.github/issues/new/choose) e pull request.
 
 ## 🔐 Sicurezza
 
