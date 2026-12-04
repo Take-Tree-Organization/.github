@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 340" width="1200" height="340" role="img" aria-label="GTA VI — ReVIctory, native Windows x64 recompilation">
+  <title>GTA VI — ReVIctory</title>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#140726"/>
+      <stop offset="1" stop-color="#0b0514"/>
+    </linearGradient>
+    <linearGradient id="accent" x1="0" x2="1">
+      <stop offset="0" stop-color="#ffd36b"/>
+      <stop offset=".5" stop-color="#ff8a3d"/>
+      <stop offset="1" stop-color="#ff3d9a"/>
+    </linearGradient>
+    <linearGradient id="title" x1="0" x2="1">
+      <stop offset="0" stop-color="#ffd36b"/>
+      <stop offset=".55" stop-color="#ff8a3d"/>
+      <stop offset="1" stop-color="#ff3d9a"/>
+    </linearGradient>
+  </defs>
+  <rect width="1200" height="340" fill="url(#bg)"/>
+  <path d="M860 0 L1200 0 L1200 340 L740 340 Z" fill="#ff3d9a" opacity=".055"/>
+  <path d="M980 0 L1200 0 L1200 340 L860 340 Z" fill="#ff8a3d" opacity=".035"/>
+  <rect x="0" y="0" width="1200" height="4" fill="url(#accent)"/>
+  <text x="64" y="62" font-family="ui-monospace, SFMono-Regular, Consolas, monospace" font-size="15" letter-spacing="4" fill="#ff8a3d">TAKE TREE ORGANIZATION · PRIVATE PREVIEW</text>
+  <text x="56" y="176" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-weight="900" font-size="108" letter-spacing="6" fill="url(#title)">GTA VI</text>
+  <text x="64" y="222" font-family="ui-monospace, Consolas, monospace" font-size="22" letter-spacing="9" fill="#ededed">REVICTORY</text>
+  <text x="64" y="264" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="18" fill="#8f8f8f">Native Windows x64 recompilation · DirectX 12 · Xbox Series X|S</text>
+  <text x="64" y="300" font-family="ui-monospace, Consolas, monospace" font-size="13" letter-spacing="2" fill="#ff3d9a">AMD RDNA · NVIDIA RTX · FSR 3.1/4 · DLSS SR · FRAME GEN · 12 GB+ VRAM</text>
+  <g font-family="ui-monospace, Consolas, monospace" font-size="13" fill="#ededed" text-anchor="middle">
+    <rect x="720" y="80" width="200" height="34" rx="17" fill="#150a26" stroke="#ff3d9a" stroke-opacity=".45"/>
+    <text x="820" y="102">DIRECTX 12</text>
+    <rect x="940" y="80" width="200" height="34" rx="17" fill="#150a26" stroke="#ff8a3d" stroke-opacity=".45"/>
+    <text x="1040" y="102">SM 6.6 · MESH</text>
+    <rect x="720" y="130" width="200" height="34" rx="17" fill="#150a26" stroke="#ff8a3d" stroke-opacity=".45"/>
+    <text x="820" y="152">AMD FSR 3.1 / 4</text>
+    <rect x="940" y="130" width="200" height="34" rx="17" fill="#150a26" stroke="#ffd36b" stroke-opacity=".45"/>
+    <text x="1040" y="152">NVIDIA DLSS SR</text>
+    <rect x="720" y="180" width="200" height="34" rx="17" fill="#150a26" stroke="#ffd36b" stroke-opacity=".45"/>
+    <text x="820" y="202">FRAME GENERATION</text>
+    <rect x="940" y="180" width="200" height="34" rx="17" fill="#150a26" stroke="#ff3d9a" stroke-opacity=".45"/>
+    <text x="1040" y="202">XBOX SERIES X|S</text>
+    <rect x="820" y="240" width="220" height="40" rx="20" fill="none" stroke="url(#accent)" stroke-width="2"/>
+    <text x="930" y="266" fill="#ffd36b" letter-spacing="3">PRIVATE · ORG DEVS</text>
+  </g>
+  <rect x="0" y="336" width="1200" height="4" fill="url(#accent)" opacity=".7"/>
+</svg>

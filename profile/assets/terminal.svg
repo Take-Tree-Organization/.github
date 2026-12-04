@@ -1,0 +1,22 @@
+<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 1200 300' width='1200' height='300'>
+<style>.l{opacity:0;animation:t 9s steps(1) infinite}
+.l1{animation-name:a1}.l2{animation-name:a2}.l3{animation-name:a3}.l4{animation-name:a4}.l5{animation-name:a5}.l6{animation-name:a6}
+@keyframes a1{0%{opacity:0}5%,95%{opacity:1}100%{opacity:0}}
+@keyframes a2{0%,15%{opacity:0}16%,95%{opacity:1}100%{opacity:0}}
+@keyframes a3{0%,28%{opacity:0}29%,95%{opacity:1}100%{opacity:0}}
+@keyframes a4{0%,40%{opacity:0}41%,95%{opacity:1}100%{opacity:0}}
+@keyframes a5{0%,52%{opacity:0}53%,95%{opacity:1}100%{opacity:0}}
+@keyframes a6{0%,64%{opacity:0}65%,95%{opacity:1}100%{opacity:0}}
+.cur{animation:b 1s steps(1) infinite}@keyframes b{50%{opacity:0}}</style>
+<rect width='1200' height='300' rx='16' fill='#0b0514' stroke='#22143a' stroke-width='2'/>
+<rect width='1200' height='40' rx='16' fill='#150a26'/><rect y='24' width='1200' height='16' fill='#150a26'/>
+<circle cx='28' cy='20' r='7' fill='#ff3d9a'/><circle cx='52' cy='20' r='7' fill='#ff8a3d'/><circle cx='76' cy='20' r='7' fill='#ffd36b'/>
+<text x='600' y='26' text-anchor='middle' font-family='ui-monospace, SFMono-Regular, Consolas, Menlo, monospace' font-size='14' fill='#8f8f8f'>taketree — bash</text>
+<g font-family='ui-monospace, SFMono-Regular, Consolas, Menlo, monospace' font-size='18'>
+<text class='l l1' x='30' y='82'><tspan fill='#ff3d9a'>❯</tspan><tspan fill='#ededed'> taketree connect --space T3</tspan></text>
+<text class='l l2' x='30' y='114' fill='#8f8f8f'>  resolving app.taketree.org …</text>
+<text class='l l3' x='30' y='146'><tspan fill='#7dffb0'>  ✓</tspan><tspan fill='#ededed'> secure channel established (TLS 1.3)</tspan></text>
+<text class='l l4' x='30' y='178'><tspan fill='#7dffb0'>  ✓</tspan><tspan fill='#ededed'> joined </tspan><tspan fill='#ff8a3d'>#general</tspan><tspan fill='#ededed'> · members online</tspan></text>
+<text class='l l5' x='30' y='210'><tspan fill='#ffd36b'>  dev_01</tspan><tspan fill='#ededed'>: anyone shipping something tonight?</tspan></text>
+<text class='l l6' x='30' y='242'><tspan fill='#ff3d9a'>❯</tspan><tspan fill='#ededed'> </tspan><tspan class='cur' fill='#ff3d9a'>▌</tspan></text>
+</g></svg>

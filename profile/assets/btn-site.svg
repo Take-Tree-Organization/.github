@@ -1,0 +1,7 @@
+<svg xmlns='http://www.w3.org/2000/svg' width='260' height='60' viewBox='0 0 260 60'>
+<defs><linearGradient id='b' x1='0' x2='1'><stop offset='0' stop-color='#ffd36b'/><stop offset='1' stop-color='#ff3d9a'/></linearGradient>
+<style>.sh{animation:sh 3s ease-in-out infinite}@keyframes sh{0%{transform:translateX(-120px)}60%,100%{transform:translateX(320px)}}</style>
+<clipPath id='c'><rect x='2' y='2' width='256' height='56' rx='12'/></clipPath></defs>
+<rect x='2' y='2' width='256' height='56' rx='12' fill='url(#b)' stroke='url(#b)' stroke-width='2'/>
+<g clip-path='url(#c)'><rect class='sh' x='0' y='0' width='50' height='60' fill='#fff' opacity='.08' transform='skewX(-20)'/></g>
+<text x='130' y='37' text-anchor='middle' font-family='Segoe UI, Helvetica, Arial, sans-serif' font-weight='700' font-size='18' letter-spacing='1' fill='#0d0618'>VISIT THE SITE  ↗</text></svg>

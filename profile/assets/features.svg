@@ -1,0 +1,23 @@
+<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 1200 250' width='1200' height='250'>
+<defs><linearGradient id='e' x1='0' x2='1'><stop offset='0' stop-color='#ffd36b'/><stop offset='.5' stop-color='#ff8a3d'/><stop offset='1' stop-color='#ff3d9a'/></linearGradient>
+<style>.c{animation:up .9s ease-out both}.c2{animation-delay:.2s}.c3{animation-delay:.4s}@keyframes up{from{opacity:0;transform:translateY(16px)}to{opacity:1;transform:none}}</style></defs>
+<rect width='1200' height='250' rx='18' fill='#0d0618'/>
+<g class='c '><rect x='30' y='25' width='360' height='200' rx='14' fill='#150a26' stroke='#22143a' stroke-width='2'/>
+<rect x='30' y='25' width='360' height='4' rx='2' fill='url(#e)'/>
+<text x='58' y='86' font-size='34'>🔒</text>
+<text x='58' y='132' font-family='Segoe UI, Helvetica, Arial, sans-serif' font-weight='800' font-size='24' fill='#ededed'>Private by design</text>
+<text x='58' y='166' font-family='Segoe UI, Helvetica, Arial, sans-serif' font-size='16' fill='#8f8f8f'>No email, no tracking.</text>
+<text x='58' y='190' font-family='Segoe UI, Helvetica, Arial, sans-serif' font-size='16' fill='#8f8f8f'>Username + password. That's it.</text></g>
+<g class='c c2'><rect x='420' y='25' width='360' height='200' rx='14' fill='#150a26' stroke='#22143a' stroke-width='2'/>
+<rect x='420' y='25' width='360' height='4' rx='2' fill='url(#e)'/>
+<text x='448' y='86' font-size='34'>🎯</text>
+<text x='448' y='132' font-family='Segoe UI, Helvetica, Arial, sans-serif' font-weight='800' font-size='24' fill='#ededed'>One topic only</text>
+<text x='448' y='166' font-family='Segoe UI, Helvetica, Arial, sans-serif' font-size='16' fill='#8f8f8f'>A single space, Take Tree (T3).</text>
+<text x='448' y='190' font-family='Segoe UI, Helvetica, Arial, sans-serif' font-size='16' fill='#8f8f8f'>Focused talk, zero off-topic.</text></g>
+<g class='c c3'><rect x='810' y='25' width='360' height='200' rx='14' fill='#150a26' stroke='#22143a' stroke-width='2'/>
+<rect x='810' y='25' width='360' height='4' rx='2' fill='url(#e)'/>
+<text x='838' y='86' font-size='34'>⚡</text>
+<text x='838' y='132' font-family='Segoe UI, Helvetica, Arial, sans-serif' font-weight='800' font-size='24' fill='#ededed'>Real-time</text>
+<text x='838' y='166' font-family='Segoe UI, Helvetica, Arial, sans-serif' font-size='16' fill='#8f8f8f'>Live chat, DMs and typing</text>
+<text x='838' y='190' font-family='Segoe UI, Helvetica, Arial, sans-serif' font-size='16' fill='#8f8f8f'>indicators. Built from scratch.</text></g>
+</svg>
