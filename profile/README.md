@@ -31,16 +31,16 @@ Just **Take Tree (T3)** — one focused community, built from the ground up.
 
 ### GTA VI, recompiled for the PC.
 
-<a href="https://github.com/Take-Tree-Organization/ReVIctory-hybrid2391"><img src="https://raw.githubusercontent.com/Take-Tree-Organization/.github/main/profile/assets/gta6.svg" alt="GTA VI · ReVIctory — native Windows x64 recompilation" width="100%"></a>
+<a href="https://github.com/orgs/Take-Tree-Organization/repositories"><img src="https://raw.githubusercontent.com/Take-Tree-Organization/.github/main/profile/assets/gta6.svg" alt="GTA VI · ReVIctory — native Windows x64 recompilation" width="100%"></a>
 
 <br><br>
 
-[![GTA VI](https://img.shields.io/badge/GTA%20VI-ReVIctory-e10600?style=for-the-badge)](https://github.com/Take-Tree-Organization/ReVIctory-hybrid2391)
+[![GTA VI](https://img.shields.io/badge/GTA%20VI-ReVIctory-e10600?style=for-the-badge)](https://github.com/orgs/Take-Tree-Organization/repositories)
 [![AMD](https://img.shields.io/badge/AMD-RDNA%202%2F3%2F4-ED1C24?style=for-the-badge&logo=amd&logoColor=white)](https://www.amd.com)
 [![NVIDIA](https://img.shields.io/badge/NVIDIA-RTX%2020%2F30%2F40%2F50-76B900?style=for-the-badge&logo=nvidia&logoColor=white)](https://www.nvidia.com)
-[![DirectX 12](https://img.shields.io/badge/DirectX-12-0078D4?style=for-the-badge&logo=windows&logoColor=white)](https://github.com/Take-Tree-Organization/ReVIctory-hybrid2391)
-[![Rust](https://img.shields.io/badge/Rust-2024-000000?style=for-the-badge&logo=rust&logoColor=white)](https://github.com/Take-Tree-Organization/ReVIctory-hybrid2391)
-[![Private](https://img.shields.io/badge/Repository-Private-e10600?style=for-the-badge&logo=github)](https://github.com/Take-Tree-Organization/ReVIctory-hybrid2391)
+[![DirectX 12](https://img.shields.io/badge/DirectX-12-0078D4?style=for-the-badge&logo=windows&logoColor=white)](https://github.com/orgs/Take-Tree-Organization/repositories)
+[![Rust](https://img.shields.io/badge/Rust-2024-000000?style=for-the-badge&logo=rust&logoColor=white)](https://github.com/orgs/Take-Tree-Organization/repositories)
+[![Private](https://img.shields.io/badge/Repository-Private-e10600?style=for-the-badge&logo=github)](https://github.com/orgs/Take-Tree-Organization/repositories)
 
 **ReVIctory-hybrid2391** is a native Windows x64 recompilation of **Grand Theft Auto VI**,
 built from the Xbox Series version. **AMD RDNA and NVIDIA RTX are both first-class**: the
@@ -59,7 +59,7 @@ strategies applied automatically.
 | **Console profiles** | Xbox Series X · Xbox Series S |
 | **Access** | Private — Take Tree Organization developers only |
 
-<sub>Development is private: only the organization's developers can work on it.</sub>
+<sub>Development is private: only the organization's developers can work on it. Repository access is restricted to organization members.</sub>
 
 <br><br>
 
@@ -73,6 +73,7 @@ strategies applied automatically.
 | --- | --- | --- |
 | **TakeTree (T3)** | Public site | A focused chat platform for friends, groups and communities. |
 | **ReVIctory-hybrid2391** | Private | Native Windows x64 recompilation of Grand Theft Auto VI for DirectX 12, with AMD and NVIDIA support. |
+| **KytyPlus** | Private | Pre-alpha PS5 emulator (Kyty-derived) per ricerca/bring-up; sviluppo interno. |
 
 <details>
 <summary><b>🇮🇹 Italiano</b></summary>
@@ -113,3 +114,4 @@ strategies applied automatically.
 <sub>© Take Tree Organization · <a href="https://taketree.org">taketree.org</a> · Italy</sub>
 
 </div>
+
