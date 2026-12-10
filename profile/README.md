@@ -61,20 +61,6 @@ strategies applied automatically.
 
 <sub>Development is private: only the organization's developers can work on it. Repository access is restricted to organization members.</sub>
 
-<br><br>
-
-<img src="https://raw.githubusercontent.com/Take-Tree-Organization/.github/main/profile/assets/divider.svg" width="100%">
-
-<br><br>
-
-### Projects
-
-| Project | Access | What it is |
-| --- | --- | --- |
-| **TakeTree (T3)** | Public site | A focused chat platform for friends, groups and communities. |
-| **ReVIctory-hybrid2391** | Private | Native Windows x64 recompilation of Grand Theft Auto VI for DirectX 12, with AMD and NVIDIA support. |
-| **KytyPlus** | Private | Pre-alpha PS5 emulator (Kyty-derived) per ricerca/bring-up; sviluppo interno. |
-
 <details>
 <summary><b>🇮🇹 Italiano</b></summary>
 
