@@ -1,134 +1,21 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="800" height="560" viewBox="0 0 800 560" role="img" aria-label="DeepVI Toolchain - Live Terminal Session">
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="750" viewBox="0 0 800 750" role="img" aria-label="DeepVI Toolchain - Live Terminal Session">
   <defs>
     <style><![CDATA[
-      :root {
-        --bg: #0a0a0a;
-        --fg: #e8e8e8;
-        --fg-muted: #7a7a7a;
-        --accent: #e10600;
-        --accent-glow: #ff2a2a;
-        --neon-cyan: #00f3ff;
-        --neon-purple: #b84dff;
-        --neon-green: #39ff14;
-        --border: #1f1f1f;
-      }
-      
-      .mono { font-family: ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Monaco, Consolas, 'Liberation Mono', monospace; }
-      
-      .prompt-user { fill: var(--neon-cyan); }
-      .prompt-at { fill: var(--fg-muted); }
-      .prompt-host { fill: var(--neon-purple); }
-      .prompt-path { fill: var(--neon-green); }
-      .prompt-symbol { fill: var(--accent); }
-      .command { fill: var(--fg); }
-      .output-info { fill: var(--neon-cyan); }
-      .output-success { fill: var(--neon-green); }
-      .output-dim { fill: var(--fg-muted); }
+      .mono { font-family: ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Monaco, Consolas, 'Liberation Mono', monospace; font-size: 13px; line-height: 20px; }
+      .prompt-user { fill: #00f3ff; }
+      .prompt-at { fill: #7a7a7a; }
+      .prompt-host { fill: #b84dff; }
+      .prompt-path { fill: #39ff14; }
+      .prompt-symbol { fill: #e10600; }
+      .command { fill: #e8e8e8; }
+      .output-info { fill: #00f3ff; }
+      .output-success { fill: #39ff14; }
+      .output-dim { fill: #7a7a7a; }
       .output-warn { fill: #ffbd2e; }
-      .highlight { fill: var(--accent); }
-      .highlight-cyan { fill: var(--neon-cyan); }
-      .highlight-purple { fill: var(--neon-purple); }
-      .highlight-green { fill: var(--neon-green); }
-      
-      @keyframes cursor-blink {
-        0%, 50% { opacity: 1; }
-        51%, 100% { opacity: 0; }
-      }
-      .cursor { animation: cursor-blink 1s step-end infinite; }
-      
-      @keyframes type-char {
-        from { width: 0; }
-        to { width: 100%; }
-      }
-      @keyframes fade-in {
-        from { opacity: 0; }
-        to { opacity: 1; }
-      }
-      @keyframes slide-up {
-        from { opacity: 0; transform: translateY(6px); }
-        to { opacity: 1; transform: translateY(0); }
-      }
-      @keyframes scanline {
-        0% { transform: translateY(-100%); }
-        100% { transform: translateY(100%); }
-      }
-      @keyframes pulse-subtle {
-        0%, 100% { opacity: 0.08; }
-        50% { opacity: 0.15; }
-      }
-      
-      /* Command 1 typing */
-      .cmd1 { overflow: hidden; white-space: nowrap; }
-      .cmd1 { animation: type-char 0.8s steps(52) forwards, fade-in 0.1s 0.8s forwards; }
-      
-      /* Output lines after cmd1 */
-      .out1 { opacity: 0; animation: slide-up 0.3s forwards; }
-      .out1:nth-of-type(1) { animation-delay: 1.9s; }
-      .out1:nth-of-type(2) { animation-delay: 2.2s; }
-      .out1:nth-of-type(3) { animation-delay: 2.5s; }
-      .out1:nth-of-type(4) { animation-delay: 2.8s; }
-      .out1:nth-of-type(5) { animation-delay: 3.1s; }
-      .out1:nth-of-type(6) { animation-delay: 3.4s; }
-      .out1:nth-of-type(7) { animation-delay: 3.7s; }
-      .out1:nth-of-type(8) { animation-delay: 4.0s; }
-      .out1:nth-of-type(9) { animation-delay: 4.3s; }
-      .out1:nth-of-type(10) { animation-delay: 4.6s; }
-      .out1:nth-of-type(11) { animation-delay: 4.9s; }
-      .out1:nth-of-type(12) { animation-delay: 5.2s; }
-      .out1:nth-of-type(13) { animation-delay: 5.5s; }
-      .out1:nth-of-type(14) { animation-delay: 5.8s; }
-      
-      /* Command 2 typing */
-      .cmd2 { overflow: hidden; white-space: nowrap; opacity: 0; }
-      .cmd2 { animation: type-char 0.7s steps(48) 7.0s forwards, fade-in 0.1s 7.7s forwards; }
-      
-      /* Output lines after cmd2 */
-      .out2 { opacity: 0; animation: slide-up 0.25s forwards; }
-      .out2:nth-of-type(1) { animation-delay: 8.0s; }
-      .out2:nth-of-type(2) { animation-delay: 8.3s; }
-      .out2:nth-of-type(3) { animation-delay: 8.6s; }
-      .out2:nth-of-type(4) { animation-delay: 8.9s; }
-      .out2:nth-of-type(5) { animation-delay: 9.2s; }
-      .out2:nth-of-type(6) { animation-delay: 9.5s; }
-      .out2:nth-of-type(7) { animation-delay: 9.8s; }
-      .out2:nth-of-type(8) { animation-delay: 10.1s; }
-      .out2:nth-of-type(9) { animation-delay: 10.4s; }
-      .out2:nth-of-type(10) { animation-delay: 10.7s; }
-      .out2:nth-of-type(11) { animation-delay: 11.0s; }
-      
-      /* Box frames */
-      .box1 { opacity: 0; animation: slide-up 0.3s forwards; }
-      .box1:nth-of-type(1) { animation-delay: 5.8s; }
-      .box1:nth-of-type(2) { animation-delay: 5.9s; }
-      .box1:nth-of-type(3) { animation-delay: 6.0s; }
-      .box1:nth-of-type(4) { animation-delay: 6.1s; }
-      .box1:nth-of-type(5) { animation-delay: 6.2s; }
-      .box1:nth-of-type(6) { animation-delay: 6.3s; }
-      
-      .box2 { opacity: 0; animation: slide-up 0.3s forwards; }
-      .box2:nth-of-type(1) { animation-delay: 11.3s; }
-      .box2:nth-of-type(2) { animation-delay: 11.4s; }
-      .box2:nth-of-type(3) { animation-delay: 11.5s; }
-      .box2:nth-of-type(4) { animation-delay: 11.6s; }
-      .box2:nth-of-type(5) { animation-delay: 11.7s; }
-      .box2:nth-of-type(6) { animation-delay: 11.8s; }
-      
-      /* Final prompt */
-      .final-prompt { opacity: 0; animation: fade-in 0.3s 12.0s forwards; }
-      .final-cursor { opacity: 0; animation: cursor-blink 1s 12.2s infinite, fade-in 0.1s 12.2s forwards; }
-      
-      /* Background effects */
-      .glow-red { animation: pulse-subtle 5s ease-in-out infinite; }
-      .glow-cyan { animation: pulse-subtle 5s ease-in-out 2.5s infinite; }
-      .scanlines { animation: scanline 8s linear infinite; opacity: 0.05; }
-      
-      @media (prefers-reduced-motion: reduce) {
-        .cursor, .cmd1, .cmd2, .out1, .out2, .box1, .box2, .final-prompt, .final-cursor, .glow-red, .glow-cyan, .scanlines {
-          animation: none !important;
-          opacity: 1 !important;
-        }
-        .cmd1, .cmd2 { width: 100% !important; }
-      }
+      .highlight { fill: #e10600; }
+      .highlight-cyan { fill: #00f3ff; }
+      .highlight-purple { fill: #b84dff; }
+      .highlight-green { fill: #39ff14; }
     ]]></style>
     
     <linearGradient id="bg" x1="0%" y1="0%" x2="0%" y2="100%">
@@ -149,17 +36,23 @@
   </defs>
   
   <!-- Background -->
-  <rect width="800" height="560" fill="url(#bg)"/>
-  <rect width="800" height="560" fill="url(#gr)" class="glow-red"/>
-  <rect width="800" height="560" fill="url(#gc)" class="glow-cyan"/>
-  <rect width="800" height="560" fill="url(#sl)" class="scanlines"/>
-  <rect x="0" y="0" width="800" height="560" fill="none" stroke="#1a1a1a" stroke-width="1"/>
+  <rect width="800" height="750" fill="url(#bg)"/>
+  <rect width="800" height="750" fill="url(#gr)">
+    <animate attributeName="opacity" values="0.12;0.06;0.12" dur="5s" repeatCount="indefinite"/>
+  </rect>
+  <rect width="800" height="750" fill="url(#gc)">
+    <animate attributeName="opacity" values="0.08;0.04;0.08" dur="5s" begin="2.5s" repeatCount="indefinite"/>
+  </rect>
+  <rect width="800" height="750" fill="url(#sl)" opacity="0.05">
+    <animateTransform attributeName="transform" type="translate" from="0,-750" to="0,750" dur="8s" repeatCount="indefinite"/>
+  </rect>
+  <rect x="0" y="0" width="800" height="750" fill="none" stroke="#1a1a1a" stroke-width="1"/>
   
-  <!-- Terminal Content -->
-  <g transform="translate(24, 24)" font-size="13" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Monaco, Consolas, 'Liberation Mono', monospace" line-height="20">
+  <!-- Terminal Content Group -->
+  <g transform="translate(24, 24)" class="mono">
     
-    <!-- Command 1 -->
-    <text class="cmd1 mono" x="0" y="0">
+    <!-- Command 1: profile render -->
+    <text x="0" y="0">
       <tspan class="prompt-user">researcher</tspan>
       <tspan class="prompt-at">@</tspan>
       <tspan class="prompt-host">deepvi</tspan>
@@ -167,41 +60,115 @@
       <tspan class="prompt-path">~/deepvi-toolchain</tspan>
       <tspan class="prompt-symbol">$</tspan>
       <tspan class="command"> deepvi profile render --org=Take-Tree-Organization --format=markdown --theme=gta-vi --live</tspan>
+      <animate attributeName="opacity" from="0" to="1" dur="0.1s" begin="0s" fill="freeze"/>
     </text>
     
-    <!-- Output 1 -->
-    <text class="out1 mono" x="0" y="22"><tspan class="output-info">[INFO]</tspan> Initializing DeepVI Profile Renderer...</text>
-    <text class="out1 mono" x="0" y="42"><tspan class="output-info">[INFO]</tspan> Loading theme: <tspan class="highlight">gta-vi</tspan> (neon-red <tspan class="highlight">#e10600</tspan>, neon-cyan <tspan class="highlight-cyan">#00f3ff</tspan>, neon-purple <tspan class="highlight-purple">#b84dff</tspan>, neon-green <tspan class="highlight-green">#39ff14</tspan>)</text>
-    <text class="out1 mono" x="0" y="62"><tspan class="output-info">[INFO]</tspan> Connecting to GitHub API v4... <tspan class="output-dim">[AUTH: PAT • SCOPE: read:org, read:user, read:repo]</tspan></text>
-    <text class="out1 mono" x="0" y="82"><tspan class="output-info">[INFO]</tspan> Fetching organization metadata...</text>
-    <text class="out1 mono" x="0" y="102"><tspan class="output-success">[OK]</tspan> Organization: Take Tree Organization (ID: 137734865)</text>
-    <text class="out1 mono" x="0" y="122"><tspan class="output-success">[OK]</tspan> Repository: .github/profile/README.md (main branch)</text>
-    <text class="out1 mono" x="0" y="142"><tspan class="output-success">[OK]</tspan> Assets: logo-white.png, banner.png, divider.svg (cached)</text>
-    <text class="out1 mono" x="0" y="162"><tspan class="output-info">[LOAD]</tspan> Parsing profile sections...</text>
+    <!-- Output lines - animated with SMIL -->
+    <text x="0" y="22" class="output-info"><tspan>[INFO]</tspan> Initializing DeepVI Profile Renderer...
+      <animate attributeName="opacity" from="0" to="1" dur="0.3s" begin="1.5s" fill="freeze"/>
+      <animateTransform attributeName="transform" type="translate" from="0,10" to="0,0" dur="0.3s" begin="1.5s" fill="freeze"/>
+    </text>
+    <text x="0" y="42" class="output-info"><tspan>[INFO]</tspan> Loading theme: <tspan class="highlight">gta-vi</tspan> (neon-red <tspan class="highlight">#e10600</tspan>, neon-cyan <tspan class="highlight-cyan">#00f3ff</tspan>, neon-purple <tspan class="highlight-purple">#b84dff</tspan>, neon-green <tspan class="highlight-green">#39ff14</tspan>)
+      <animate attributeName="opacity" from="0" to="1" dur="0.3s" begin="1.8s" fill="freeze"/>
+      <animateTransform attributeName="transform" type="translate" from="0,10" to="0,0" dur="0.3s" begin="1.8s" fill="freeze"/>
+    </text>
+    <text x="0" y="62" class="output-info"><tspan>[INFO]</tspan> Connecting to GitHub API v4... <tspan class="output-dim">[AUTH: PAT • SCOPE: read:org, read:user, read:repo]</tspan>
+      <animate attributeName="opacity" from="0" to="1" dur="0.3s" begin="2.1s" fill="freeze"/>
+      <animateTransform attributeName="transform" type="translate" from="0,10" to="0,0" dur="0.3s" begin="2.1s" fill="freeze"/>
+    </text>
+    <text x="0" y="82" class="output-info"><tspan>[INFO]</tspan> Fetching organization metadata...
+      <animate attributeName="opacity" from="0" to="1" dur="0.3s" begin="2.4s" fill="freeze"/>
+      <animateTransform attributeName="transform" type="translate" from="0,10" to="0,0" dur="0.3s" begin="2.4s" fill="freeze"/>
+    </text>
+    <text x="0" y="102" class="output-success"><tspan>[OK]</tspan> Organization: Take Tree Organization (ID: 137734865)
+      <animate attributeName="opacity" from="0" to="1" dur="0.3s" begin="2.7s" fill="freeze"/>
+      <animateTransform attributeName="transform" type="translate" from="0,10" to="0,0" dur="0.3s" begin="2.7s" fill="freeze"/>
+    </text>
+    <text x="0" y="122" class="output-success"><tspan>[OK]</tspan> Repository: .github/profile/README.md (main branch)
+      <animate attributeName="opacity" from="0" to="1" dur="0.3s" begin="3.0s" fill="freeze"/>
+      <animateTransform attributeName="transform" type="translate" from="0,10" to="0,0" dur="0.3s" begin="3.0s" fill="freeze"/>
+    </text>
+    <text x="0" y="142" class="output-success"><tspan>[OK]</tspan> Assets: logo-white.png, banner.png, divider.svg (cached)
+      <animate attributeName="opacity" from="0" to="1" dur="0.3s" begin="3.3s" fill="freeze"/>
+      <animateTransform attributeName="transform" type="translate" from="0,10" to="0,0" dur="0.3s" begin="3.3s" fill="freeze"/>
+    </text>
+    <text x="0" y="162" class="output-info"><tspan>[LOAD]</tspan> Parsing profile sections...
+      <animate attributeName="opacity" from="0" to="1" dur="0.3s" begin="3.6s" fill="freeze"/>
+      <animateTransform attributeName="transform" type="translate" from="0,10" to="0,0" dur="0.3s" begin="3.6s" fill="freeze"/>
+    </text>
     
-    <!-- Section: HERO -->
-    <text class="box1 mono" x="0" y="182"><tspan class="output-dim">┌─ HERO ─────────────────────────────────────────────────────────────────────────────┐</tspan></text>
-    <text class="box1 mono" x="0" y="202"><tspan class="output-dim">│</tspan>  <tspan class="output-info">█</tspan> LOGO: assets/logo-white.png (128×128)  •  Border: gradient(<tspan class="highlight">#e10600</tspan>→<tspan class="highlight-cyan">#00f3ff</tspan>)</text>
-    <text class="box1 mono" x="0" y="222"><tspan class="output-dim">│</tspan>  <tspan class="output-info">█</tspan> TITLE: <tspan class="highlight">"Take Tree Organization"</tspan>  •  Gradient: <tspan class="highlight">#fff</tspan>→<tspan class="highlight">#e10600</tspan>→<tspan class="highlight-cyan">#00f3ff</tspan>→<tspan class="highlight-purple">#b84dff</tspan></text>
-    <text class="box1 mono" x="0" y="242"><tspan class="output-dim">│</tspan>  <tspan class="output-info">█</tspan> HEADLINE: <tspan class="highlight">"DeepVI"</tspan>  •  5-stop: <tspan class="highlight">#fff/#e10600/#00f3ff/#b84dff/#39ff14</tspan></text>
-    <text class="box1 mono" x="0" y="262"><tspan class="output-dim">│</tspan>  <tspan class="output-info">█</tspan> CTAs: [Repositories] [Discord] [taketree.org] [Contact Research]</text>
-    <text class="box1 mono" x="0" y="282"><tspan class="output-dim">└─────────────────────────────────────────────────────────────────────────────────────┘</tspan></text>
+    <!-- HERO Section Box -->
+    <text x="0" y="182" class="output-dim">┌─ HERO ─────────────────────────────────────────────────────────────────────────────┐
+      <animate attributeName="opacity" from="0" to="1" dur="0.3s" begin="3.9s" fill="freeze"/>
+      <animateTransform attributeName="transform" type="translate" from="0,10" to="0,0" dur="0.3s" begin="3.9s" fill="freeze"/>
+    </text>
+    <text x="0" y="202" class="output-dim">│ <tspan class="output-info">█</tspan> LOGO: assets/logo-white.png (128×128)  •  Border: gradient(<tspan class="highlight">#e10600</tspan>→<tspan class="highlight-cyan">#00f3ff</tspan>)</tspan>
+      <animate attributeName="opacity" from="0" to="1" dur="0.3s" begin="4.0s" fill="freeze"/>
+      <animateTransform attributeName="transform" type="translate" from="0,10" to="0,0" dur="0.3s" begin="4.0s" fill="freeze"/>
+    </text>
+    <text x="0" y="222" class="output-dim">│ <tspan class="output-info">█</tspan> TITLE: <tspan class="highlight">"Take Tree Organization"</tspan>  •  Gradient: <tspan class="highlight">#fff</tspan>→<tspan class="highlight">#e10600</tspan>→<tspan class="highlight-cyan">#00f3ff</tspan>→<tspan class="highlight-purple">#b84dff</tspan>
+      <animate attributeName="opacity" from="0" to="1" dur="0.3s" begin="4.1s" fill="freeze"/>
+      <animateTransform attributeName="transform" type="translate" from="0,10" to="0,0" dur="0.3s" begin="4.1s" fill="freeze"/>
+    </text>
+    <text x="0" y="242" class="output-dim">│ <tspan class="output-info">█</tspan> HEADLINE: <tspan class="highlight">"DeepVI"</tspan>  •  5-stop: <tspan class="highlight">#fff/#e10600/#00f3ff/#b84dff/#39ff14</tspan>
+      <animate attributeName="opacity" from="0" to="1" dur="0.3s" begin="4.2s" fill="freeze"/>
+      <animateTransform attributeName="transform" type="translate" from="0,10" to="0,0" dur="0.3s" begin="4.2s" fill="freeze"/>
+    </text>
+    <text x="0" y="262" class="output-dim">│ <tspan class="output-info">█</tspan> CTAs: [Repositories] [Discord] [taketree.org] [Contact Research]
+      <animate attributeName="opacity" from="0" to="1" dur="0.3s" begin="4.3s" fill="freeze"/>
+      <animateTransform attributeName="transform" type="translate" from="0,10" to="0,0" dur="0.3s" begin="4.3s" fill="freeze"/>
+    </text>
+    <text x="0" y="282" class="output-dim">└─────────────────────────────────────────────────────────────────────────────────────┘
+      <animate attributeName="opacity" from="0" to="1" dur="0.3s" begin="4.4s" fill="freeze"/>
+      <animateTransform attributeName="transform" type="translate" from="0,10" to="0,0" dur="0.3s" begin="4.4s" fill="freeze"/>
+    </text>
     
-    <!-- Section: DEEPVI -->
-    <text class="out1 mono" x="0" y="302"><tspan class="output-info">[LOAD]</tspan> DeepVI Initiative...</text>
-    <text class="box2 mono" x="0" y="322"><tspan class="output-dim">┌─ DEEPVI ────────────────────────────────────────────────────────────────────────────┐</tspan></text>
-    <text class="box2 mono" x="0" y="342"><tspan class="output-dim">│</tspan>  <tspan class="output-info">█</tspan> BANNER: assets/banner.png (900px, radius 12px, neon glow)</text>
-    <text class="box2 mono" x="0" y="362"><tspan class="output-dim">│</tspan>  <tspan class="output-info">█</tspan> DOMAINS: [🔄 Binary Translation] [🎮 Graphics Runtimes] [⚙️ Systems] [🔍 RE]</text>
-    <text class="box2 mono" x="0" y="382"><tspan class="output-dim">│</tspan>  <tspan class="output-info">█</tspan> MERMAID: Architecture flowchart (7 nodes, GTA-VI themed edges)</text>
-    <text class="box2 mono" x="0" y="402"><tspan class="output-dim">│</tspan>  <tspan class="output-info">█</tspan> TECH STACK: 32 badges (C++23, Rust, LLVM, MLIR, DX12, Vulkan, Metal, CUDA...)</text>
-    <text class="box2 mono" x="0" y="422"><tspan class="output-dim">└─────────────────────────────────────────────────────────────────────────────────────┘</tspan></text>
+    <!-- DEEPVI Section -->
+    <text x="0" y="302" class="output-info"><tspan>[LOAD]</tspan> DeepVI Initiative...
+      <animate attributeName="opacity" from="0" to="1" dur="0.3s" begin="4.6s" fill="freeze"/>
+      <animateTransform attributeName="transform" type="translate" from="0,10" to="0,0" dur="0.3s" begin="4.6s" fill="freeze"/>
+    </text>
+    <text x="0" y="322" class="output-dim">┌─ DEEPVI ────────────────────────────────────────────────────────────────────────────┐
+      <animate attributeName="opacity" from="0" to="1" dur="0.3s" begin="4.7s" fill="freeze"/>
+      <animateTransform attributeName="transform" type="translate" from="0,10" to="0,0" dur="0.3s" begin="4.7s" fill="freeze"/>
+    </text>
+    <text x="0" y="342" class="output-dim">│ <tspan class="output-info">█</tspan> BANNER: assets/banner.png (900px, radius 12px, neon glow)
+      <animate attributeName="opacity" from="0" to="1" dur="0.3s" begin="4.8s" fill="freeze"/>
+      <animateTransform attributeName="transform" type="translate" from="0,10" to="0,0" dur="0.3s" begin="4.8s" fill="freeze"/>
+    </text>
+    <text x="0" y="362" class="output-dim">│ <tspan class="output-info">█</tspan> DOMAINS: [🔄 Binary Translation] [🎮 Graphics Runtimes] [⚙️ Systems] [🔍 RE]
+      <animate attributeName="opacity" from="0" to="1" dur="0.3s" begin="4.9s" fill="freeze"/>
+      <animateTransform attributeName="transform" type="translate" from="0,10" to="0,0" dur="0.3s" begin="4.9s" fill="freeze"/>
+    </text>
+    <text x="0" y="382" class="output-dim">│ <tspan class="output-info">█</tspan> MERMAID: Architecture flowchart (7 nodes, GTA-VI themed edges)
+      <animate attributeName="opacity" from="0" to="1" dur="0.3s" begin="5.0s" fill="freeze"/>
+      <animateTransform attributeName="transform" type="translate" from="0,10" to="0,0" dur="0.3s" begin="5.0s" fill="freeze"/>
+    </text>
+    <text x="0" y="402" class="output-dim">│ <tspan class="output-info">█</tspan> TECH STACK: 32 badges (C++23, Rust, LLVM, MLIR, DX12, Vulkan, Metal, CUDA...)
+      <animate attributeName="opacity" from="0" to="1" dur="0.3s" begin="5.1s" fill="freeze"/>
+      <animateTransform attributeName="transform" type="translate" from="0,10" to="0,0" dur="0.3s" begin="5.1s" fill="freeze"/>
+    </text>
+    <text x="0" y="422" class="output-dim">└─────────────────────────────────────────────────────────────────────────────────────┘
+      <animate attributeName="opacity" from="0" to="1" dur="0.3s" begin="5.2s" fill="freeze"/>
+      <animateTransform attributeName="transform" type="translate" from="0,10" to="0,0" dur="0.3s" begin="5.2s" fill="freeze"/>
+    </text>
     
-    <text class="out1 mono" x="0" y="442"><tspan class="output-success">[SUCCESS]</tspan> Profile render complete • 1.87s • 1,156 lines • 43 KB markdown</text>
-    <text class="out1 mono" x="0" y="462"><tspan class="output-info">[INFO]</tspan> Output: /tmp/deepvi-profile-render.md</text>
-    <text class="out1 mono" x="0" y="482"><tspan class="output-info">[INFO]</tspan> Theme: GTA VI neon palette • Syntax: GitHub Flavored Markdown</text>
+    <!-- Success messages -->
+    <text x="0" y="442" class="output-success"><tspan>[SUCCESS]</tspan> Profile render complete • 1.87s • 1,156 lines • 43 KB markdown
+      <animate attributeName="opacity" from="0" to="1" dur="0.3s" begin="5.4s" fill="freeze"/>
+      <animateTransform attributeName="transform" type="translate" from="0,10" to="0,0" dur="0.3s" begin="5.4s" fill="freeze"/>
+    </text>
+    <text x="0" y="462" class="output-info"><tspan>[INFO]</tspan> Output: /tmp/deepvi-profile-render.md
+      <animate attributeName="opacity" from="0" to="1" dur="0.3s" begin="5.6s" fill="freeze"/>
+      <animateTransform attributeName="transform" type="translate" from="0,10" to="0,0" dur="0.3s" begin="5.6s" fill="freeze"/>
+    </text>
+    <text x="0" y="482" class="output-info"><tspan>[INFO]</tspan> Theme: GTA VI neon palette • Syntax: GitHub Flavored Markdown
+      <animate attributeName="opacity" from="0" to="1" dur="0.3s" begin="5.8s" fill="freeze"/>
+      <animateTransform attributeName="transform" type="translate" from="0,10" to="0,0" dur="0.3s" begin="5.8s" fill="freeze"/>
+    </text>
     
-    <!-- Command 2 -->
-    <text class="cmd2 mono" x="0" y="508">
+    <!-- Command 2: profile serve -->
+    <text x="0" y="508" opacity="0">
       <tspan class="prompt-user">researcher</tspan>
       <tspan class="prompt-at">@</tspan>
       <tspan class="prompt-host">deepvi</tspan>
@@ -209,27 +176,55 @@
       <tspan class="prompt-path">~/deepvi-toolchain</tspan>
       <tspan class="prompt-symbol">$</tspan>
       <tspan class="command"> deepvi profile serve --port=8080 --live-reload --theme=matrix</tspan>
+      <animate attributeName="opacity" from="0" to="1" dur="0.1s" begin="6.5s" fill="freeze"/>
     </text>
     
     <!-- Output 2 -->
-    <text class="out2 mono" x="0" y="530"><tspan class="output-info">[INFO]</tspan> Starting live preview server on http://localhost:8080</text>
-    <text class="out2 mono" x="0" y="550"><tspan class="output-info">[INFO]</tspan> WebSocket: ws://localhost:8080/_deepvi/hmr</text>
-    <text class="out2 mono" x="0" y="570"><tspan class="output-info">[INFO]</tspan> Watching: .github/profile/README.md, assets/*</text>
-    <text class="out2 mono" x="0" y="590"><tspan class="output-info">[INFO]</tspan> Matrix mode: enabled • Phosphor: <tspan class="highlight-green">#39ff14</tspan> • Scanlines: 15%</text>
-    <text class="out2 mono" x="0" y="610"><tspan class="output-info">[INFO]</tspan> Press Ctrl+C to stop</text>
-    <text class="out2 mono" x="0" y="630"><tspan class="output-dim">┌───────────────────────────────────────────────────────────────────────────────────────┐</tspan></text>
-    <text class="out2 mono" x="0" y="650"><tspan class="output-dim">│</tspan>  <tspan class="highlight">████████  LIVE PREVIEW ACTIVE  •  Edit README.md → Auto-refresh  •  Matrix aesthetic  ████████</tspan></text>
-    <text class="out2 mono" x="0" y="670"><tspan class="output-dim">└───────────────────────────────────────────────────────────────────────────────────────┘</tspan></text>
+    <text x="0" y="530" class="output-info" opacity="0"><tspan>[INFO]</tspan> Starting live preview server on http://localhost:8080
+      <animate attributeName="opacity" from="0" to="1" dur="0.3s" begin="7.0s" fill="freeze"/>
+      <animateTransform attributeName="transform" type="translate" from="0,10" to="0,0" dur="0.3s" begin="7.0s" fill="freeze"/>
+    </text>
+    <text x="0" y="550" class="output-info" opacity="0"><tspan>[INFO]</tspan> WebSocket: ws://localhost:8080/_deepvi/hmr
+      <animate attributeName="opacity" from="0" to="1" dur="0.3s" begin="7.2s" fill="freeze"/>
+      <animateTransform attributeName="transform" type="translate" from="0,10" to="0,0" dur="0.3s" begin="7.2s" fill="freeze"/>
+    </text>
+    <text x="0" y="570" class="output-info" opacity="0"><tspan>[INFO]</tspan> Watching: .github/profile/README.md, assets/*
+      <animate attributeName="opacity" from="0" to="1" dur="0.3s" begin="7.4s" fill="freeze"/>
+      <animateTransform attributeName="transform" type="translate" from="0,10" to="0,0" dur="0.3s" begin="7.4s" fill="freeze"/>
+    </text>
+    <text x="0" y="590" class="output-info" opacity="0"><tspan>[INFO]</tspan> Matrix mode: enabled • Phosphor: <tspan class="highlight-green">#39ff14</tspan> • Scanlines: 15%
+      <animate attributeName="opacity" from="0" to="1" dur="0.3s" begin="7.6s" fill="freeze"/>
+      <animateTransform attributeName="transform" type="translate" from="0,10" to="0,0" dur="0.3s" begin="7.6s" fill="freeze"/>
+    </text>
+    <text x="0" y="610" class="output-info" opacity="0"><tspan>[INFO]</tspan> Press Ctrl+C to stop
+      <animate attributeName="opacity" from="0" to="1" dur="0.3s" begin="7.8s" fill="freeze"/>
+      <animateTransform attributeName="transform" type="translate" from="0,10" to="0,0" dur="0.3s" begin="7.8s" fill="freeze"/>
+    </text>
+    <text x="0" y="630" class="output-dim" opacity="0">┌───────────────────────────────────────────────────────────────────────────────────────┐
+      <animate attributeName="opacity" from="0" to="1" dur="0.3s" begin="8.0s" fill="freeze"/>
+      <animateTransform attributeName="transform" type="translate" from="0,10" to="0,0" dur="0.3s" begin="8.0s" fill="freeze"/>
+    </text>
+    <text x="0" y="650" opacity="0"><tspan class="output-dim">│</tspan> <tspan class="highlight">████████  LIVE PREVIEW ACTIVE  •  Edit README.md → Auto-refresh  •  Matrix aesthetic  ████████</tspan>
+      <animate attributeName="opacity" from="0" to="1" dur="0.3s" begin="8.1s" fill="freeze"/>
+      <animateTransform attributeName="transform" type="translate" from="0,10" to="0,0" dur="0.3s" begin="8.1s" fill="freeze"/>
+    </text>
+    <text x="0" y="670" class="output-dim" opacity="0">└───────────────────────────────────────────────────────────────────────────────────────┘
+      <animate attributeName="opacity" from="0" to="1" dur="0.3s" begin="8.2s" fill="freeze"/>
+      <animateTransform attributeName="transform" type="translate" from="0,10" to="0,0" dur="0.3s" begin="8.2s" fill="freeze"/>
+    </text>
     
-    <!-- Final prompt -->
-    <text class="final-prompt mono" x="0" y="700">
+    <!-- Final prompt with blinking cursor (SMIL) -->
+    <text x="0" y="700" opacity="0" class="mono">
       <tspan class="prompt-user">researcher</tspan>
       <tspan class="prompt-at">@</tspan>
       <tspan class="prompt-host">deepvi</tspan>
       <tspan class="prompt-at">:</tspan>
       <tspan class="prompt-path">~/deepvi-toolchain</tspan>
       <tspan class="prompt-symbol">$</tspan>
-      <tspan class="final-cursor"> █</tspan>
+      <tspan class="final-cursor"> █
+        <animate attributeName="opacity" values="1;0;1" dur="1s" begin="8.5s" repeatCount="indefinite"/>
+      </tspan>
+      <animate attributeName="opacity" from="0" to="1" dur="0.3s" begin="8.5s" fill="freeze"/>
     </text>
     
   </g>

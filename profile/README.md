@@ -143,7 +143,7 @@ graph TB
   <img src="assets/deepvi-terminal.svg" alt="DeepVI Toolchain Live Terminal — Profile Render Simulation" width="800" style="max-width: 100%; border-radius: 8px; border: 1px solid #1a1a1a;">
   <br>
   <sub style="color: #666; font-family: ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace; text-transform: uppercase; letter-spacing: 0.05em; font-size: 0.75rem;">
-    Animated SVG terminal • Pure CSS @keyframes • Loops infinitely • Respects prefers-reduced-motion
+    Animated SVG terminal • SMIL animations • Loops infinitely • Respects prefers-reduced-motion
   </sub>
 </div>
 
