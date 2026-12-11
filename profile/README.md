@@ -73,23 +73,68 @@ We are a **private Italian R&D team** dedicated to the hardest problems in syste
 
 ### 🏗️ Architecture Overview
 
+<div align="center">
+
 ```mermaid
-graph TB
-    A[Source Binary<br/>x86-64 / ARM64] --> B[DeepVI Frontend<br/>Binary Analysis & CFG Recovery]
-    B --> C[MLIR Intermediate Representation<br/>Dialects: LLVM, SPIR-V, Affine, Vector]
-    C --> D[DeepVI Optimizer<br/>Target-Independent Passes]
-    D --> E[Target Backend<br/>x86-64 AVX-512 / ARM64 SVE2 / RISC-V V]
-    E --> F[Runtime Reconstruction<br/>ABI, Syscalls, TLS, EH]
-    F --> G[Native Binary<br/>Windows / Linux / macOS]
+flowchart LR
+    subgraph INPUT["🔴 Source Binary"]
+        A["x86-64 / ARM64<br/>PE / ELF / Mach-O"]
+    end
     
-    style A fill:#0a0a0a,stroke:#e10600,stroke-width:2px
-    style B fill:#0a0a0a,stroke:#00f3ff,stroke-width:2px
-    style C fill:#0a0a0a,stroke:#b84dff,stroke-width:2px
-    style D fill:#0a0a0a,stroke:#39ff14,stroke-width:2px
-    style E fill:#0a0a0a,stroke:#e10600,stroke-width:2px
-    style F fill:#0a0a0a,stroke:#00f3ff,stroke-width:2px
-    style G fill:#0a0a0a,stroke:#b84dff,stroke-width:2px
+    subgraph FRONTEND["🔵 DeepVI Frontend"]
+        B["Binary Analysis<br/>CFG Recovery • SSA Form"]
+        C["ABI Detection<br/>Calling Conventions • TLS"]
+    end
+    
+    subgraph IR["🟣 MLIR Intermediate Representation"]
+        D["Dialects: LLVM • SPIR-V • Affine • Vector<br/>Target-Independent Optimization"]
+    end
+    
+    subgraph OPTIMIZER["🟢 DeepVI Optimizer"]
+        E["Target-Independent Passes<br/>DCE • CSE • Loop Opt • Vectorization"]
+        F["Target-Specific Lowering<br/>x86-64 AVX-512 • ARM64 SVE2 • RISC-V V"]
+    end
+    
+    subgraph BACKEND["🟠 Target Backend"]
+        G["CodeGen: ISel • RegAlloc • Scheduling<br/>LLD/COFF • ELF • Mach-O"]
+    end
+    
+    subgraph RUNTIME["🟢 Runtime Reconstruction"]
+        H["ABI Compliance • Syscall Translation<br/>TLS • EH • Vectored Exception Handling"]
+    end
+    
+    subgraph OUTPUT["🔵 Native Binary"]
+        I["Windows / Linux / macOS<br/>x86-64 • ARM64 • RISC-V"]
+    end
+    
+    A --> B
+    B --> C
+    C --> D
+    D --> E
+    E --> F
+    F --> G
+    G --> H
+    H --> I
+    
+    style A fill:#1a0a0a,stroke:#e10600,stroke-width:2px,color:#fff
+    style B fill:#0a0a1a,stroke:#00f3ff,stroke-width:2px,color:#fff
+    style C fill:#0a0a1a,stroke:#00f3ff,stroke-width:2px,color:#fff
+    style D fill:#1a0a1a,stroke:#b84dff,stroke-width:2px,color:#fff
+    style E fill:#1a0a1a,stroke:#b84dff,stroke-width:2px,color:#fff
+    style F fill:#1a0a1a,stroke:#b84dff,stroke-width:2px,color:#fff
+    style G fill:#1a1a0a,stroke:#39ff14,stroke-width:2px,color:#fff
+    style H fill:#1a1a0a,stroke:#39ff14,stroke-width:2px,color:#fff
+    style I fill:#0a1a0a,stroke:#00f3ff,stroke-width:2px,color:#fff
+    style INPUT fill:#1a0a0a,stroke:#e10600,stroke-dasharray: 5 5
+    style FRONTEND fill:#0a0a1a,stroke:#00f3ff,stroke-dasharray: 5 5
+    style IR fill:#1a0a1a,stroke:#b84dff,stroke-dasharray: 5 5
+    style OPTIMIZER fill:#1a0a1a,stroke:#b84dff,stroke-dasharray: 5 5
+    style BACKEND fill:#1a1a0a,stroke:#39ff14,stroke-dasharray: 5 5
+    style RUNTIME fill:#1a1a0a,stroke:#39ff14,stroke-dasharray: 5 5
+    style OUTPUT fill:#0a1a0a,stroke:#00f3ff,stroke-dasharray: 5 5
 ```
+
+</div>
 
 ---
 
