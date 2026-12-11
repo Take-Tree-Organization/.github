@@ -1,29 +1,15 @@
 <p align="center">
   <a href="https://github.com/Take-Tree-Organization">
-    <img src="assets/logo-white.png" alt="Take Tree Organization" width="160" height="160" style="border-radius: 50%; border: 4px solid transparent; background: linear-gradient(#050505, #050505) padding-box, linear-gradient(135deg, #e10600, #b84dff, #00f3ff) border-box; box-shadow: 0 0 40px rgba(225, 6, 0, 0.4), inset 0 0 60px rgba(225, 6, 0, 0.1);">
+    <img src="assets/logo-white.png" alt="Take Tree Organization" width="140" height="140" style="border-radius: 50%; border: 3px solid #e10600;">
   </a>
-  <br><br>
-  <span style="font-size: 2rem; font-weight: 700; letter-spacing: 0.25em; text-transform: uppercase; background: linear-gradient(135deg, #f0f0f0 0%, #e10600 35%, #00f3ff 65%, #b84dff 100%); -webkit-background-clip: text; -webkit-text-fill-color: transparent; background-clip: text; font-family: 'Rajdhani', 'Space Grotesk', sans-serif;">
-    Take Tree Organization
-  </span>
-  <br>
-  <span style="font-size: 1rem; font-weight: 500; letter-spacing: 0.15em; color: #e10600; text-transform: uppercase; font-family: 'Space Grotesk', monospace;">
-    Private R&D • Porting • Systems Engineering
-  </span>
 </p>
 
-<h1 align="center" style="margin-top: 1.5rem;">
-  <span style="font-size: 3rem; font-weight: 700; letter-spacing: -0.02em; background: linear-gradient(135deg, #ffffff 0%, #e10600 25%, #00f3ff 50%, #b84dff 75%, #39ff14 100%); -webkit-background-clip: text; -webkit-text-fill-color: transparent; background-clip: text; font-family: 'Rajdhani', sans-serif;">
-    DeepVI
-  </span>
-  <br>
-  <span style="font-size: 1.1rem; font-weight: 400; letter-spacing: 0.1em; color: #8a8a8a; text-transform: uppercase; font-family: 'Space Grotesk', monospace;">
-    Cross-Platform Binary Translation & Graphics Runtime Reconstruction
-  </span>
+<h1 align="center">
+  <img src="https://readme-typing-svg.demolab.com?font=Rajdhani&weight=700&size=36&duration=3000&pause=1000&color=E10600&center=true&vCenter=true&width=600&lines=Take+Tree+Organization;DeepVI;Private+R%26D+%E2%80%A2+Porting+%E2%80%A2+Systems" alt="Take Tree Organization - DeepVI" />
 </h1>
 
-<p align="center" style="color: #8a8a8a; font-size: 1.15rem; max-width: 700px; margin: 1.5rem auto 2rem; line-height: 1.7; font-family: 'Space Grotesk', sans-serif;">
-  <strong style="color: #e10600;">Italian</strong> private research & development team. <strong style="color: #00f3ff;">No public repos.</strong> <strong style="color: #b84dff;">Internal only.</strong> Building what doesn't exist yet — from metal to silicon.
+<p align="center">
+  <strong>Italian private research &amp; development team.</strong> No public repos. Internal only. Building what doesn't exist yet — from metal to silicon.
 </p>
 
 <p align="center">
@@ -47,7 +33,7 @@
 
 <div align="center">
 
-| **🔒 Private by Design** | **🎯 Research-First** | **⚡ Systems-Level** | **🔬 Metal-to-Silicon** |
+| 🔒 Private by Design | 🎯 Research-First | ⚡ Systems-Level | 🔬 Metal-to-Silicon |
 |:---:|:---:|:---:|:---:|
 | No public repos. No noise. Internal development only. | Deep technical research: compilers, drivers, runtimes, architectures. | Kernel interfaces, memory models, concurrency, ABI. | Drivers, renderers, compilers, emulation, binary translation. |
 
@@ -60,9 +46,7 @@ We are a **private Italian R&D team** dedicated to the hardest problems in syste
 ## 🧠 DeepVI — Active Research Initiative
 
 <div align="center">
-  <a href="https://github.com/Take-Tree-Organization">
-    <img src="assets/banner.png" alt="DeepVI Research Framework" width="100%" style="max-width: 900px; border-radius: 16px; border: 2px solid #2a2a2a; box-shadow: 0 0 60px rgba(225, 6, 0, 0.2), inset 0 0 80px rgba(225, 6, 0, 0.05);">
-  </a>
+  <img src="assets/banner.png" alt="DeepVI Research Framework" width="100%" style="max-width: 900px; border-radius: 12px; border: 1px solid #2a2a2a;">
 </div>
 
 <br>
@@ -75,10 +59,10 @@ We are a **private Italian R&D team** dedicated to the hardest problems in syste
 
 | Domain | Focus | Status |
 |:---|:---|:---:|
-| **🔄 Binary Translation** | Static/dynamic recompilation, ISA bridging (x86↔ARM), ABI reconstruction, CFG/SSA recovery | ![Active](https://img.shields.io/badge/Active-e10600?style=flat-square&labelColor=0a0a0a) |
-| **🎮 Graphics Runtimes** | Driver-level porting, shader IR translation (DXIL↔SPIR-V), API layering (DX12↔Vulkan↔Metal) | ![Active](https://img.shields.io/badge/Active-00f3ff?style=flat-square&labelColor=0a0a0a) |
-| **⚙️ Systems Programming** | Kernel interfaces, memory models, concurrency primitives, syscall translation, ELF/PE/Mach-O | ![Active](https://img.shields.io/badge/Active-b84dff?style=flat-square&labelColor=0a0a0a) |
-| **🔍 Reverse Engineering** | Binary analysis, format reconstruction, protocol recovery, anti-tamper research, obfuscation | ![Active](https://img.shields.io/badge/Active-39ff14?style=flat-square&labelColor=0a0a0a) |
+| **🔄 Binary Translation** | Static/dynamic recompilation, ISA bridging (x86↔ARM), ABI reconstruction, CFG/SSA recovery | `Active` |
+| **🎮 Graphics Runtimes** | Driver-level porting, shader IR translation (DXIL↔SPIR-V), API layering (DX12↔Vulkan↔Metal) | `Active` |
+| **⚙️ Systems Programming** | Kernel interfaces, memory models, concurrency primitives, syscall translation, ELF/PE/Mach-O | `Active` |
+| **🔍 Reverse Engineering** | Binary analysis, format reconstruction, protocol recovery, anti-tamper research, obfuscation | `Active` |
 
 </div>
 
@@ -111,40 +95,40 @@ graph TB
 <div align="center">
 
 ### Core Languages & Runtimes
-![C++23](https://img.shields.io/badge/C%2B%2B23-00599C?style=for-the-badge&logo=c%2B%2B&logoColor=white&labelColor=0a0a0a)
-![Rust 2024](https://img.shields.io/badge/Rust_2024-000000?style=for-the-badge&logo=rust&logoColor=white&labelColor=e10600)
-![Zig 0.13](https://img.shields.io/badge/Zig_0.13-F7A41D?style=for-the-badge&logo=zig&logoColor=black&labelColor=0a0a0a)
-![Python 3.12](https://img.shields.io/badge/Python_3.12-3776AB?style=for-the-badge&logo=python&logoColor=white&labelColor=0a0a0a)
+![C++23](https://img.shields.io/badge/C%2B%2B23-00599C?style=for-the-badge&logo=c%2B%2B&logoColor=white)
+![Rust 2024](https://img.shields.io/badge/Rust_2024-000000?style=for-the-badge&logo=rust&logoColor=white)
+![Zig 0.13](https://img.shields.io/badge/Zig_0.13-F7A41D?style=for-the-badge&logo=zig&logoColor=black)
+![Python 3.12](https://img.shields.io/badge/Python_3.12-3776AB?style=for-the-badge&logo=python&logoColor=white)
 
 ### Compiler Infrastructure
-![LLVM 19](https://img.shields.io/badge/LLVM_19-000000?style=for-the-badge&logo=llvm&logoColor=white&labelColor=e10600)
-![MLIR](https://img.shields.io/badge/MLIR-000000?style=for-the-badge&logo=llvm&logoColor=white&labelColor=00f3ff)
-![Clang](https://img.shields.io/badge/Clang-000000?style=for-the-badge&logo=llvm&logoColor=white&labelColor=b84dff)
-![LLD](https://img.shields.io/badge/LLD-000000?style=for-the-badge&logo=llvm&logoColor=white&labelColor=39ff14)
+![LLVM 19](https://img.shields.io/badge/LLVM_19-000000?style=for-the-badge&logo=llvm&logoColor=white)
+![MLIR](https://img.shields.io/badge/MLIR-000000?style=for-the-badge&logo=llvm&logoColor=white)
+![Clang](https://img.shields.io/badge/Clang-000000?style=for-the-badge&logo=llvm&logoColor=white)
+![LLD](https://img.shields.io/badge/LLD-000000?style=for-the-badge&logo=llvm&logoColor=white)
 
 ### Graphics & Compute APIs
-![DirectX 12](https://img.shields.io/badge/DirectX_12-0078d4?style=for-the-badge&logo=directx&logoColor=white&labelColor=0a0a0a)
-![Vulkan 1.4](https://img.shields.io/badge/Vulkan_1.4-000000?style=for-the-badge&logo=vulkan&logoColor=white&labelColor=e10600)
-![Metal 3](https://img.shields.io/badge/Metal_3-000000?style=for-the-badge&logo=apple&logoColor=white&labelColor=00f3ff)
-![CUDA 12](https://img.shields.io/badge/CUDA_12-76b900?style=for-the-badge&logo=nvidia&logoColor=white&labelColor=0a0a0a)
-![HIP/ROCm](https://img.shields.io/badge/HIP_ROCm-ED1C24?style=for-the-badge&logo=amd&logoColor=white&labelColor=0a0a0a)
+![DirectX 12](https://img.shields.io/badge/DirectX_12-0078d4?style=for-the-badge&logo=directx&logoColor=white)
+![Vulkan 1.4](https://img.shields.io/badge/Vulkan_1.4-000000?style=for-the-badge&logo=vulkan&logoColor=white)
+![Metal 3](https://img.shields.io/badge/Metal_3-000000?style=for-the-badge&logo=apple&logoColor=white)
+![CUDA 12](https://img.shields.io/badge/CUDA_12-76b900?style=for-the-badge&logo=nvidia&logoColor=white)
+![HIP/ROCm](https://img.shields.io/badge/HIP_ROCm-ED1C24?style=for-the-badge&logo=amd&logoColor=white)
 
 ### Shader & IR
-![SPIR-V](https://img.shields.io/badge/SPIR--V-000000?style=for-the-badge&logo=opengl&logoColor=white&labelColor=e10600)
-![DXIL](https://img.shields.io/badge/DXIL-0078d4?style=for-the-badge&logo=directx&logoColor=white&labelColor=0a0a0a)
-![MSL](https://img.shields.io/badge/MSL-000000?style=for-the-badge&logo=apple&logoColor=white&labelColor=00f3ff)
-![WGSL](https://img.shields.io/badge/WGSL-000000?style=for-the-badge&logo=webgpu&logoColor=white&labelColor=b84dff)
+![SPIR-V](https://img.shields.io/badge/SPIR--V-000000?style=for-the-badge&logo=opengl&logoColor=white)
+![DXIL](https://img.shields.io/badge/DXIL-0078d4?style=for-the-badge&logo=directx&logoColor=white)
+![MSL](https://img.shields.io/badge/MSL-000000?style=for-the-badge&logo=apple&logoColor=white)
+![WGSL](https://img.shields.io/badge/WGSL-000000?style=for-the-badge&logo=webgpu&logoColor=white)
 
 ### Target Architectures
-![x86-64](https://img.shields.io/badge/x86--64-e10600?style=for-the-badge&logo=intel&logoColor=white&labelColor=0a0a0a)
-![ARM64/AArch64](https://img.shields.io/badge/ARM64-00f3ff?style=for-the-badge&logo=arm&logoColor=white&labelColor=0a0a0a)
-![RISC-V](https://img.shields.io/badge/RISC--V-b84dff?style=for-the-badge&logo=riscv&logoColor=white&labelColor=0a0a0a)
+![x86-64](https://img.shields.io/badge/x86--64-0071C5?style=for-the-badge&logo=intel&logoColor=white)
+![ARM64/AArch64](https://img.shields.io/badge/ARM64-0091BD?style=for-the-badge&logo=arm&logoColor=white)
+![RISC-V](https://img.shields.io/badge/RISC--V-000000?style=for-the-badge&logo=riscv&logoColor=white)
 
 ### Tooling & Infrastructure
-![CMake](https://img.shields.io/badge/CMake-064F8C?style=for-the-badge&logo=cmake&logoColor=white&labelColor=0a0a0a)
-![Ninja](https://img.shields.io/badge/Ninja-000000?style=for-the-badge&logo=ninja&logoColor=white&labelColor=e10600)
-![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white&labelColor=0a0a0a)
-![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-2088FF?style=for-the-badge&logo=github-actions&logoColor=white&labelColor=0a0a0a)
+![CMake](https://img.shields.io/badge/CMake-064F8C?style=for-the-badge&logo=cmake&logoColor=white)
+![Ninja](https://img.shields.io/badge/Ninja-000000?style=for-the-badge&logo=ninja&logoColor=white)
+![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)
+![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-2088FF?style=for-the-badge&logo=github-actions&logoColor=white)
 
 </div>
 
@@ -153,9 +137,9 @@ graph TB
 ## 💻 DeepVI Toolchain — Live Terminal
 
 <div align="center">
-  <img src="assets/deepvi-terminal.svg" alt="DeepVI Toolchain Live Terminal — Profile Render Simulation" width="800" style="max-width: 100%; border-radius: 8px; border: 1px solid #1a1a1a; box-shadow: 0 0 30px rgba(225, 6, 0, 0.1);">
+  <img src="assets/deepvi-terminal.svg" alt="DeepVI Toolchain Live Terminal — Profile Render Simulation" width="800" style="max-width: 100%; border-radius: 8px; border: 1px solid #1a1a1a;">
   <br>
-  <sub style="color: #555; font-family: 'Space Grotesk', monospace; letter-spacing: 0.05em; text-transform: uppercase;">
+  <sub style="color: #666; font-family: monospace; text-transform: uppercase; letter-spacing: 0.05em;">
     Animated SVG terminal • Pure CSS @keyframes • Loops infinitely • Respects prefers-reduced-motion
   </sub>
 </div>
@@ -166,10 +150,10 @@ graph TB
 
 <div align="center">
 
-![Private Repos](https://img.shields.io/badge/Private_Repos-Classified-e10600?style=flat-square&logo=github&logoColor=white&labelColor=0a0a0a)
-![Team Size](https://img.shields.io/badge/Team_Size-Classified-00f3ff?style=flat-square&logo=users&logoColor=white&labelColor=0a0a0a)
-![Research Initiatives](https://img.shields.io/badge/Research_Initiatives-3_Active-b84dff?style=flat-square&logo=flask&logoColor=white&labelColor=0a0a0a)
-![Years Active](https://img.shields.io/badge/Years_Active-3%2B-39ff14?style=flat-square&logo=calendar&logoColor=white&labelColor=0a0a0a)
+![Private Repos](https://img.shields.io/badge/Private_Repos-Classified-e10600?style=flat-square&logo=github)
+![Team Size](https://img.shields.io/badge/Team_Size-Classified-00f3ff?style=flat-square&logo=users)
+![Research Initiatives](https://img.shields.io/badge/Research_Initiatives-3_Active-b84dff?style=flat-square&logo=flask)
+![Years Active](https://img.shields.io/badge/Years_Active-3%2B-39ff14?style=flat-square&logo=calendar)
 
 </div>
 
@@ -218,12 +202,12 @@ DeepVI to nasza **główna inicjatywa badawcza**: **prywatny framework cross-pla
 
 | Platform | Purpose |
 |:---:|:---|
-| [![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white&labelColor=0a0a0a)](https://github.com/orgs/Take-Tree-Organization/repositories) | Private Repositories |
-| [![Members](https://img.shields.io/badge/Members-181717?style=for-the-badge&logo=github&logoColor=white&labelColor=0a0a0a)](https://github.com/orgs/Take-Tree-Organization/people) | Team Members |
-| [![Discord](https://img.shields.io/badge/Discord-5865F2?style=for-the-badge&logo=discord&logoColor=white&labelColor=0a0a0a)](https://discord.com/channels/1377348650262335498/1576753339557740624) | Internal Communications |
-| [![Website](https://img.shields.io/badge/taketree.org-0a0a0a?style=for-the-badge&logo=firefox-browser&logoColor=white&labelColor=e10600)](https://taketree.org) | Public Landing |
-| [![Issues](https://img.shields.io/badge/Issues-181717?style=for-the-badge&logo=github&logoColor=white&labelColor=0a0a0a)](https://github.com/Take-Tree-Organization/.github/issues) | Internal Tracking |
-| [![Email](https://img.shields.io/badge/Research_Contact-e10600?style=for-the-badge&logo=protonmail&logoColor=white&labelColor=0a0a0a)](mailto:research@taketree.org) | Research Inquiries |
+| [![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/orgs/Take-Tree-Organization/repositories) | Private Repositories |
+| [![Members](https://img.shields.io/badge/Members-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/orgs/Take-Tree-Organization/people) | Team Members |
+| [![Discord](https://img.shields.io/badge/Discord-5865F2?style=for-the-badge&logo=discord&logoColor=white)](https://discord.com/channels/1377348650262335498/1576753339557740624) | Internal Communications |
+| [![Website](https://img.shields.io/badge/taketree.org-0a0a0a?style=for-the-badge&logo=firefox-browser&logoColor=white)](https://taketree.org) | Public Landing |
+| [![Issues](https://img.shields.io/badge/Issues-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Take-Tree-Organization/.github/issues) | Internal Tracking |
+| [![Email](https://img.shields.io/badge/Research_Contact-e10600?style=for-the-badge&logo=protonmail&logoColor=white)](mailto:research@taketree.org) | Research Inquiries |
 
 </div>
 
@@ -235,7 +219,7 @@ DeepVI to nasza **główna inicjatywa badawcza**: **prywatny framework cross-pla
 
 **All rights reserved.** All software, research, documentation, and intellectual property produced by Take Tree Organization is **proprietary and confidential**. No license is granted — express or implied — for use, reproduction, modification, distribution, or reverse engineering of any organization assets.
 
-© 2024–2026 **Take Tree Organization** · <a href="https://taketree.org" style="color: #e10600;">taketree.org</a> · Italy
+© 2024–2026 **Take Tree Organization** · [taketree.org](https://taketree.org) · Italy
 
 *Private Research · Systems Engineering · Porting · Binary Translation*
 
@@ -246,7 +230,7 @@ DeepVI to nasza **główna inicjatywa badawcza**: **prywatny framework cross-pla
 <p align="center">
   <img src="assets/divider.svg" alt="divider" width="200" style="opacity: 0.5;">
   <br>
-  <sub style="color: #555; font-family: 'Space Grotesk', monospace; letter-spacing: 0.1em; text-transform: uppercase;">
+  <sub style="color: #666; font-family: monospace; text-transform: uppercase; letter-spacing: 0.1em;">
     Built with 🔬 by the DeepVI Research Team
   </sub>
 </p>
