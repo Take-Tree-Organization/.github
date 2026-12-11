@@ -153,10 +153,10 @@ graph TB
 ## 💻 DeepVI Toolchain — Live Terminal
 
 <div align="center">
-  <img src="assets/deepvi-terminal.svg" alt="DeepVI Toolchain Live Terminal — Profile Render Simulation" width="880" style="max-width: 100%; border-radius: 12px; border: 1px solid #2a2a2a; box-shadow: 0 0 40px rgba(225, 6, 0, 0.15);">
+  <img src="assets/deepvi-terminal.svg" alt="DeepVI Toolchain Live Terminal — Profile Render Simulation" width="800" style="max-width: 100%; border-radius: 8px; border: 1px solid #1a1a1a; box-shadow: 0 0 30px rgba(225, 6, 0, 0.1);">
   <br>
   <sub style="color: #555; font-family: 'Space Grotesk', monospace; letter-spacing: 0.05em; text-transform: uppercase;">
-    Animated SVG terminal • CSS @keyframes • Loops infinitely • Respects prefers-reduced-motion
+    Animated SVG terminal • Pure CSS @keyframes • Loops infinitely • Respects prefers-reduced-motion
   </sub>
 </div>
 
