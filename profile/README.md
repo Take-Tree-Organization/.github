@@ -142,41 +142,53 @@ flowchart LR
 
 <div align="center">
 
-### Core Languages & Runtimes
-![C++23](https://img.shields.io/badge/C%2B%2B23-00599C?style=for-the-badge&logo=c%2B%2B&logoColor=white)
-![Rust 2024](https://img.shields.io/badge/Rust_2024-000000?style=for-the-badge&logo=rust&logoColor=white)
-![Zig 0.13](https://img.shields.io/badge/Zig_0.13-F7A41D?style=for-the-badge&logo=zig&logoColor=black)
-![Python 3.12](https://img.shields.io/badge/Python_3.12-3776AB?style=for-the-badge&logo=python&logoColor=white)
+### Languages & Runtimes
+| Language | Standard | Use Case |
+|:---:|:---:|:---|
+| ![C++](https://img.shields.io/badge/C%2B%2B-00599C?logo=c%2B%2B&logoColor=white) | **C++23** | Core compiler, runtime, performance-critical paths |
+| ![Rust](https://img.shields.io/badge/Rust-000000?logo=rust&logoColor=white) | **2024 Edition** | Safe systems code, tooling, bindings |
+| ![Zig](https://img.shields.io/badge/Zig-F7A41D?logo=zig&logoColor=black) | **0.13** | Build system, comptime metaprogramming |
+| ![Python](https://img.shields.io/badge/Python-3776AB?logo=python&logoColor=white) | **3.12** | Scripting, automation, MLIR tooling |
 
 ### Compiler Infrastructure
-![LLVM 19](https://img.shields.io/badge/LLVM_19-000000?style=for-the-badge&logo=llvm&logoColor=white)
-![MLIR](https://img.shields.io/badge/MLIR-000000?style=for-the-badge&logo=llvm&logoColor=white)
-![Clang](https://img.shields.io/badge/Clang-000000?style=for-the-badge&logo=llvm&logoColor=white)
-![LLD](https://img.shields.io/badge/LLD-000000?style=for-the-badge&logo=llvm&logoColor=white)
+| Component | Version | Role |
+|:---:|:---:|:---|
+| ![LLVM](https://img.shields.io/badge/LLVM-000000?logo=llvm&logoColor=white) | **19.x** | Core compiler infrastructure |
+| ![MLIR](https://img.shields.io/badge/MLIR-000000?logo=llvm&logoColor=white) | **19.x** | Multi-level IR, dialect ecosystem |
+| ![Clang](https://img.shields.io/badge/Clang-000000?logo=llvm&logoColor=white) | **19.x** | C/C++ frontend, AST, modules |
+| ![LLD](https://img.shields.io/badge/LLD-000000?logo=llvm&logoColor=white) | **19.x** | Linker (COFF/ELF/Mach-O) |
 
 ### Graphics & Compute APIs
-![DirectX 12](https://img.shields.io/badge/DirectX_12-0078d4?style=for-the-badge&logo=directx&logoColor=white)
-![Vulkan 1.4](https://img.shields.io/badge/Vulkan_1.4-000000?style=for-the-badge&logo=vulkan&logoColor=white)
-![Metal 3](https://img.shields.io/badge/Metal_3-000000?style=for-the-badge&logo=apple&logoColor=white)
-![CUDA 12](https://img.shields.io/badge/CUDA_12-76b900?style=for-the-badge&logo=nvidia&logoColor=white)
-![HIP/ROCm](https://img.shields.io/badge/HIP_ROCm-ED1C24?style=for-the-badge&logo=amd&logoColor=white)
+| API | Version | Target |
+|:---:|:---:|:---|
+| ![DirectX](https://img.shields.io/badge/DirectX_12-0078d4?logo=directx&logoColor=white) | **12 / Agility SDK** | Windows primary |
+| ![Vulkan](https://img.shields.io/badge/Vulkan-000000?logo=vulkan&logoColor=white) | **1.4** | Cross-platform, Linux |
+| ![Metal](https://img.shields.io/badge/Metal-000000?logo=apple&logoColor=white) | **3** | macOS / iOS |
+| ![CUDA](https://img.shields.io/badge/CUDA-76b900?logo=nvidia&logoColor=white) | **12.x** | NVIDIA compute |
+| ![HIP/ROCm](https://img.shields.io/badge/HIP_ROCm-ED1C24?logo=amd&logoColor=white) | **6.x** | AMD compute |
 
-### Shader & IR
-![SPIR-V](https://img.shields.io/badge/SPIR--V-000000?style=for-the-badge&logo=opengl&logoColor=white)
-![DXIL](https://img.shields.io/badge/DXIL-0078d4?style=for-the-badge&logo=directx&logoColor=white)
-![MSL](https://img.shields.io/badge/MSL-000000?style=for-the-badge&logo=apple&logoColor=white)
-![WGSL](https://img.shields.io/badge/WGSL-000000?style=for-the-badge&logo=webgpu&logoColor=white)
+### Shader & Intermediate Representations
+| IR | Use Case |
+|:---:|:---|
+| ![SPIR-V](https://img.shields.io/badge/SPIR--V-000000?logo=opengl&logoColor=white) | Vulkan / OpenCL / cross-API |
+| ![DXIL](https://img.shields.io/badge/DXIL-0078d4?logo=directx&logoColor=white) | DirectX 12 shader bytecode |
+| ![MSL](https://img.shields.io/badge/MSL-000000?logo=apple&logoColor=white) | Apple Metal shading language |
+| ![WGSL](https://img.shields.io/badge/WGSL-000000?logo=webgpu&logoColor=white) | WebGPU / emerging standard |
 
 ### Target Architectures
-![x86-64](https://img.shields.io/badge/x86--64-0071C5?style=for-the-badge&logo=intel&logoColor=white)
-![ARM64/AArch64](https://img.shields.io/badge/ARM64-0091BD?style=for-the-badge&logo=arm&logoColor=white)
-![RISC-V](https://img.shields.io/badge/RISC--V-000000?style=for-the-badge&logo=riscv&logoColor=white)
+| Architecture | Extensions |
+|:---:|:---|
+| ![x86-64](https://img.shields.io/badge/x86--64-0071C5?logo=intel&logoColor=white) | AVX-512, VEX/EVEX, APX |
+| ![ARM64](https://img.shields.io/badge/ARM64-0091BD?logo=arm&logoColor=white) | SVE2, SME, MTE, BTI |
+| ![RISC-V](https://img.shields.io/badge/RISC--V-000000?logo=riscv&logoColor=white) | V (Vector), Zve*, Zb* |
 
 ### Tooling & Infrastructure
-![CMake](https://img.shields.io/badge/CMake-064F8C?style=for-the-badge&logo=cmake&logoColor=white)
-![Ninja](https://img.shields.io/badge/Ninja-000000?style=for-the-badge&logo=ninja&logoColor=white)
-![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)
-![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-2088FF?style=for-the-badge&logo=github-actions&logoColor=white)
+| Tool | Purpose |
+|:---:|:---|
+| ![CMake](https://img.shields.io/badge/CMake-064F8C?logo=cmake&logoColor=white) | Build configuration |
+| ![Ninja](https://img.shields.io/badge/Ninja-000000?logo=ninja&logoColor=white) | Fast build execution |
+| ![Docker](https://img.shields.io/badge/Docker-2496ED?logo=docker&logoColor=white) | Containerization, CI |
+| ![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-2088FF?logo=github-actions&logoColor=white) | CI/CD pipelines |
 
 </div>
 
