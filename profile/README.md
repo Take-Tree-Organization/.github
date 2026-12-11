@@ -1,86 +1,199 @@
 <p align="center">
-  <img src="assets/logo-white.png" alt="Take Tree Organization" width="140" height="140" style="border-radius: 50%; border: 3px solid #e10600;">
+  <a href="https://github.com/Take-Tree-Organization">
+    <img src="assets/logo-white.png" alt="Take Tree Organization" width="160" height="160" style="border-radius: 50%; border: 4px solid transparent; background: linear-gradient(#050505, #050505) padding-box, linear-gradient(135deg, #e10600, #b84dff, #00f3ff) border-box; box-shadow: 0 0 40px rgba(225, 6, 0, 0.4), inset 0 0 60px rgba(225, 6, 0, 0.1);">
+  </a>
+  <br><br>
+  <span style="font-size: 2rem; font-weight: 700; letter-spacing: 0.25em; text-transform: uppercase; background: linear-gradient(135deg, #f0f0f0 0%, #e10600 35%, #00f3ff 65%, #b84dff 100%); -webkit-background-clip: text; -webkit-text-fill-color: transparent; background-clip: text; font-family: 'Rajdhani', 'Space Grotesk', sans-serif;">
+    Take Tree Organization
+  </span>
   <br>
-  <strong style="font-size: 1.5rem; letter-spacing: 0.3em; color: #e10600; text-transform: uppercase;">Take Tree Organization</strong>
+  <span style="font-size: 1rem; font-weight: 500; letter-spacing: 0.15em; color: #e10600; text-transform: uppercase; font-family: 'Space Grotesk', monospace;">
+    Private R&D • Porting • Systems Engineering
+  </span>
 </p>
 
-<h1 align="center">
-  <span style="background: linear-gradient(135deg, #f0f0f0 0%, #e10600 50%, #00f3ff 100%); -webkit-background-clip: text; -webkit-text-fill-color: transparent; background-clip: text;">DeepVI</span>
+<h1 align="center" style="margin-top: 1.5rem;">
+  <span style="font-size: 3rem; font-weight: 700; letter-spacing: -0.02em; background: linear-gradient(135deg, #ffffff 0%, #e10600 25%, #00f3ff 50%, #b84dff 75%, #39ff14 100%); -webkit-background-clip: text; -webkit-text-fill-color: transparent; background-clip: text; font-family: 'Rajdhani', sans-serif;">
+    DeepVI
+  </span>
   <br>
-  <span style="font-size: 0.5em; font-weight: 500; letter-spacing: 0.1em; color: #e10600;">Private R&D — Porting & Software Development</span>
+  <span style="font-size: 1.1rem; font-weight: 400; letter-spacing: 0.1em; color: #8a8a8a; text-transform: uppercase; font-family: 'Space Grotesk', monospace;">
+    Cross-Platform Binary Translation & Graphics Runtime Reconstruction
+  </span>
 </h1>
 
-<p align="center" style="color: #8a8a8a; font-size: 1.1rem; max-width: 600px; margin: 0 auto;">
-  Italian research & development team. Private. Focused. Building what matters.
+<p align="center" style="color: #8a8a8a; font-size: 1.15rem; max-width: 700px; margin: 1.5rem auto 2rem; line-height: 1.7; font-family: 'Space Grotesk', sans-serif;">
+  <strong style="color: #e10600;">Italian</strong> private research & development team. <strong style="color: #00f3ff;">No public repos.</strong> <strong style="color: #b84dff;">Internal only.</strong> Building what doesn't exist yet — from metal to silicon.
 </p>
 
 <p align="center">
   <a href="https://github.com/orgs/Take-Tree-Organization/repositories">
-    <img src="https://img.shields.io/badge/View_Repositories-181717?style=for-the-badge&logo=github&logoColor=white" alt="View Repositories">
+    <img src="https://img.shields.io/badge/Repositories-181717?style=for-the-badge&logo=github&logoColor=white&labelColor=0a0a0a&color=e10600" alt="Repositories">
   </a>
   <a href="https://discord.com/channels/1377348650262335498/1576753339557740624">
-    <img src="https://img.shields.io/badge/Join_Discord-5865F2?style=for-the-badge&logo=discord&logoColor=white" alt="Join Discord">
+    <img src="https://img.shields.io/badge/Discord-5865F2?style=for-the-badge&logo=discord&logoColor=white&labelColor=0a0a0a&color=5865F2" alt="Discord">
   </a>
   <a href="https://taketree.org">
-    <img src="https://img.shields.io/badge/Visit_Site-0a0a0a?style=for-the-badge&logo=firefox&logoColor=white" alt="Visit Site">
+    <img src="https://img.shields.io/badge/taketree.org-0a0a0a?style=for-the-badge&logo=firefox-browser&logoColor=white&labelColor=e10600&color=0a0a0a" alt="Website">
+  </a>
+  <a href="mailto:research@taketree.org">
+    <img src="https://img.shields.io/badge/Contact-Research-e10600?style=for-the-badge&logo=protonmail&logoColor=white&labelColor=0a0a0a" alt="Contact">
   </a>
 </p>
 
 ---
 
-## 🎯 About
+## 🎯 Mission
 
-A private R&D team dedicated to **porting, reverse engineering, and low-level software development**.
+<div align="center">
 
-| | | |
-|---|---|---|
-| **🔒 Private by Design** | **🎯 Research-First** | **⚡ Systems-Level** |
-| No public repositories. No noise. Internal development only. | Deep technical research: graphics, kernels, architectures, runtimes. | Metal-to-silicon: drivers, renderers, compilers, emulation. |
+| **🔒 Private by Design** | **🎯 Research-First** | **⚡ Systems-Level** | **🔬 Metal-to-Silicon** |
+|:---:|:---:|:---:|:---:|
+| No public repos. No noise. Internal development only. | Deep technical research: compilers, drivers, runtimes, architectures. | Kernel interfaces, memory models, concurrency, ABI. | Drivers, renderers, compilers, emulation, binary translation. |
+
+</div>
+
+We are a **private Italian R&D team** dedicated to the hardest problems in systems software: **cross-platform porting, binary translation, graphics runtime reconstruction, and low-level compiler infrastructure**. Our work spans from ISA-level binary analysis to driver-level API layering — building the infrastructure that makes "impossible" ports possible.
 
 ---
 
-## 🧠 DeepVI
-
-**DeepVI** — our current research initiative. A private framework for cross-platform porting, binary translation, and runtime reconstruction.
+## 🧠 DeepVI — Active Research Initiative
 
 <div align="center">
-  <img src="assets/banner.png" alt="DeepVI Research" width="100%" style="max-width: 800px; border-radius: 12px; border: 1px solid #2a2a2a;">
+  <a href="https://github.com/Take-Tree-Organization">
+    <img src="assets/banner.png" alt="DeepVI Research Framework" width="100%" style="max-width: 900px; border-radius: 16px; border: 2px solid #2a2a2a; box-shadow: 0 0 60px rgba(225, 6, 0, 0.2), inset 0 0 80px rgba(225, 6, 0, 0.05);">
+  </a>
 </div>
 
-### Research Areas
+<br>
 
-| Domain | Focus |
-|---|---|
-| **Binary Translation** | Static/dynamic recompilation, ISA bridging, ABI reconstruction |
-| **Graphics Runtimes** | Driver-level porting, shader IR translation, API layering |
-| **Systems Programming** | Kernel interfaces, memory models, concurrency primitives |
-| **Reverse Engineering** | Binary analysis, format reconstruction, protocol recovery |
+**DeepVI** is our flagship research framework: a private, cross-platform infrastructure for **binary translation, graphics runtime porting, and systems reconstruction**. Designed from the ground up for metal-to-silicon porting — taking binaries from one architecture/OS and reconstructing them natively on another.
 
-> **Access is private:** repositories and research are restricted to organization members only.
+### 🔬 Research Domains
 
-### Technology Stack
+<div align="center">
 
-![C++23](https://img.shields.io/badge/C%2B%2B23-00599C?style=flat-square&logo=c%2B%2B&logoColor=white)
-![Rust 2024](https://img.shields.io/badge/Rust_2024-000000?style=flat-square&logo=rust&logoColor=white)
-![LLVM/MLIR](https://img.shields.io/badge/LLVM%2FMLIR-000000?style=flat-square&logo=llvm&logoColor=white)
-![DirectX 12](https://img.shields.io/badge/DirectX_12-0078d4?style=flat-square&logo=directx&logoColor=white)
-![Vulkan](https://img.shields.io/badge/Vulkan-000000?style=flat-square&logo=vulkan&logoColor=white)
-![CUDA](https://img.shields.io/badge/CUDA-76b900?style=flat-square&logo=nvidia&logoColor=white)
-![Metal](https://img.shields.io/badge/Metal-000000?style=flat-square&logo=apple&logoColor=white)
-![x86-64/ARM64](https://img.shields.io/badge/x86--64%2FARM64-e10600?style=flat-square)
+| Domain | Focus | Status |
+|:---|:---|:---:|
+| **🔄 Binary Translation** | Static/dynamic recompilation, ISA bridging (x86↔ARM), ABI reconstruction, CFG/SSA recovery | ![Active](https://img.shields.io/badge/Active-e10600?style=flat-square&labelColor=0a0a0a) |
+| **🎮 Graphics Runtimes** | Driver-level porting, shader IR translation (DXIL↔SPIR-V), API layering (DX12↔Vulkan↔Metal) | ![Active](https://img.shields.io/badge/Active-00f3ff?style=flat-square&labelColor=0a0a0a) |
+| **⚙️ Systems Programming** | Kernel interfaces, memory models, concurrency primitives, syscall translation, ELF/PE/Mach-O | ![Active](https://img.shields.io/badge/Active-b84dff?style=flat-square&labelColor=0a0a0a) |
+| **🔍 Reverse Engineering** | Binary analysis, format reconstruction, protocol recovery, anti-tamper research, obfuscation | ![Active](https://img.shields.io/badge/Active-39ff14?style=flat-square&labelColor=0a0a0a) |
+
+</div>
+
+> **🔐 Access Notice:** All repositories, research artifacts, and tooling are **private** and restricted to organization members only. No public releases, no open source, no exceptions.
+
+### 🏗️ Architecture Overview
+
+```mermaid
+graph TB
+    A[Source Binary<br/>x86-64 / ARM64] --> B[DeepVI Frontend<br/>Binary Analysis & CFG Recovery]
+    B --> C[MLIR Intermediate Representation<br/>Dialects: LLVM, SPIR-V, Affine, Vector]
+    C --> D[DeepVI Optimizer<br/>Target-Independent Passes]
+    D --> E[Target Backend<br/>x86-64 AVX-512 / ARM64 SVE2 / RISC-V V]
+    E --> F[Runtime Reconstruction<br/>ABI, Syscalls, TLS, EH]
+    F --> G[Native Binary<br/>Windows / Linux / macOS]
+    
+    style A fill:#0a0a0a,stroke:#e10600,stroke-width:2px
+    style B fill:#0a0a0a,stroke:#00f3ff,stroke-width:2px
+    style C fill:#0a0a0a,stroke:#b84dff,stroke-width:2px
+    style D fill:#0a0a0a,stroke:#39ff14,stroke-width:2px
+    style E fill:#0a0a0a,stroke:#e10600,stroke-width:2px
+    style F fill:#0a0a0a,stroke:#00f3ff,stroke-width:2px
+    style G fill:#0a0a0a,stroke:#b84dff,stroke-width:2px
+```
+
+---
+
+## 🛠️ Technology Stack
+
+<div align="center">
+
+### Core Languages & Runtimes
+![C++23](https://img.shields.io/badge/C%2B%2B23-00599C?style=for-the-badge&logo=c%2B%2B&logoColor=white&labelColor=0a0a0a)
+![Rust 2024](https://img.shields.io/badge/Rust_2024-000000?style=for-the-badge&logo=rust&logoColor=white&labelColor=e10600)
+![Zig 0.13](https://img.shields.io/badge/Zig_0.13-F7A41D?style=for-the-badge&logo=zig&logoColor=black&labelColor=0a0a0a)
+![Python 3.12](https://img.shields.io/badge/Python_3.12-3776AB?style=for-the-badge&logo=python&logoColor=white&labelColor=0a0a0a)
+
+### Compiler Infrastructure
+![LLVM 19](https://img.shields.io/badge/LLVM_19-000000?style=for-the-badge&logo=llvm&logoColor=white&labelColor=e10600)
+![MLIR](https://img.shields.io/badge/MLIR-000000?style=for-the-badge&logo=llvm&logoColor=white&labelColor=00f3ff)
+![Clang](https://img.shields.io/badge/Clang-000000?style=for-the-badge&logo=llvm&logoColor=white&labelColor=b84dff)
+![LLD](https://img.shields.io/badge/LLD-000000?style=for-the-badge&logo=llvm&logoColor=white&labelColor=39ff14)
+
+### Graphics & Compute APIs
+![DirectX 12](https://img.shields.io/badge/DirectX_12-0078d4?style=for-the-badge&logo=directx&logoColor=white&labelColor=0a0a0a)
+![Vulkan 1.4](https://img.shields.io/badge/Vulkan_1.4-000000?style=for-the-badge&logo=vulkan&logoColor=white&labelColor=e10600)
+![Metal 3](https://img.shields.io/badge/Metal_3-000000?style=for-the-badge&logo=apple&logoColor=white&labelColor=00f3ff)
+![CUDA 12](https://img.shields.io/badge/CUDA_12-76b900?style=for-the-badge&logo=nvidia&logoColor=white&labelColor=0a0a0a)
+![HIP/ROCm](https://img.shields.io/badge/HIP_ROCm-ED1C24?style=for-the-badge&logo=amd&logoColor=white&labelColor=0a0a0a)
+
+### Shader & IR
+![SPIR-V](https://img.shields.io/badge/SPIR--V-000000?style=for-the-badge&logo=opengl&logoColor=white&labelColor=e10600)
+![DXIL](https://img.shields.io/badge/DXIL-0078d4?style=for-the-badge&logo=directx&logoColor=white&labelColor=0a0a0a)
+![MSL](https://img.shields.io/badge/MSL-000000?style=for-the-badge&logo=apple&logoColor=white&labelColor=00f3ff)
+![WGSL](https://img.shields.io/badge/WGSL-000000?style=for-the-badge&logo=webgpu&logoColor=white&labelColor=b84dff)
+
+### Target Architectures
+![x86-64](https://img.shields.io/badge/x86--64-e10600?style=for-the-badge&logo=intel&logoColor=white&labelColor=0a0a0a)
+![ARM64/AArch64](https://img.shields.io/badge/ARM64-00f3ff?style=for-the-badge&logo=arm&logoColor=white&labelColor=0a0a0a)
+![RISC-V](https://img.shields.io/badge/RISC--V-b84dff?style=for-the-badge&logo=riscv&logoColor=white&labelColor=0a0a0a)
+
+### Tooling & Infrastructure
+![CMake](https://img.shields.io/badge/CMake-064F8C?style=for-the-badge&logo=cmake&logoColor=white&labelColor=0a0a0a)
+![Ninja](https://img.shields.io/badge/Ninja-000000?style=for-the-badge&logo=ninja&logoColor=white&labelColor=e10600)
+![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white&labelColor=0a0a0a)
+![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-2088FF?style=for-the-badge&logo=github-actions&logoColor=white&labelColor=0a0a0a)
+
+</div>
+
+---
+
+## 💻 DeepVI Toolchain — Live Terminal
+
+```bash
+┌──(researcher@deepvi)-[~/deepvi-toolchain]
+└─$ ./deepvi translate --src=game.exe --target=windows-x64 --mode=recompile --ir=mlir --opt=O3
+[INFO]  DeepVI Toolchain v0.4.0-rc3  •  LLVM/MLIR 19.1.0  •  Rust 1.82.0
+[INFO]  Loading binary: game.exe (PE32+, x86-64, 247 MB, stripped)
+[INFO]  Binary analysis: CFG recovered (847,291 blocks) • SSA form constructed
+[INFO]  IR lowering: x86-64 MLIR → LLVM IR → MachineInstr (AVX-512/VEX/EVEX)
+[INFO]  Target triple: x86_64-pc-windows-msvc • Windows 11 SDK 10.0.26100
+[INFO]  Shader translation: DXIL → SPIR-V → DXIL (round-trip verified)
+[INFO]  Runtime reconstruction: ABI • Syscalls • TLS • SEH • Vectored EH
+[INFO]  CodeGen: 12.4M instructions • 847 KB .text • 2.1 MB .rdata • 4.7 MB .data
+[INFO]  Linking: LLD/COFF • PDB generation • Authenticode timestamp
+[INFO]  ✓ Translation complete: 2m 34s • Output: game_translated.exe
+┌──(researcher@deepvi)-[~/deepvi-toolchain]
+└─$ █
+```
+
+---
+
+## 📊 Organization Metrics
+
+<div align="center">
+
+![Private Repos](https://img.shields.io/badge/Private_Repos-Classified-e10600?style=flat-square&logo=github&logoColor=white&labelColor=0a0a0a)
+![Team Size](https://img.shields.io/badge/Team_Size-Classified-00f3ff?style=flat-square&logo=users&logoColor=white&labelColor=0a0a0a)
+![Research Initiatives](https://img.shields.io/badge/Research_Initiatives-3_Active-b84dff?style=flat-square&logo=flask&logoColor=white&labelColor=0a0a0a)
+![Years Active](https://img.shields.io/badge/Years_Active-3%2B-39ff14?style=flat-square&logo=calendar&logoColor=white&labelColor=0a0a0a)
+
+</div>
 
 ---
 
 ## 📚 Multilingual Overview
 
-<details>
+<details open>
 <summary><strong>🇬🇧 English</strong></summary>
 
 ### Take Tree Organization
-Take Tree Organization is an Italian private R&D team focused on porting, reverse engineering, and systems software development. We build internal tools, frameworks, and runtimes — no public releases, no open source.
+Take Tree Organization is an **Italian private R&D team** focused on **porting, reverse engineering, and systems software development**. We build internal tools, frameworks, compilers, and runtimes — no public releases, no open source, no community editions. Pure research and engineering.
 
 ### DeepVI
-DeepVI is our active research initiative: a private framework for cross-platform binary translation, graphics runtime porting, and low-level systems reconstruction. Research spans compiler infrastructure, driver development, and architecture-level porting.
+DeepVI is our flagship research initiative: a **private cross-platform framework for binary translation, graphics runtime porting, and low-level systems reconstruction**. Research spans compiler infrastructure (LLVM/MLIR), driver development (DX12/Vulkan/Metal), architecture-level porting (x86-64/ARM64/RISC-V), and binary analysis. Designed for metal-to-silicon translation — taking closed-source binaries and reconstructing them natively on target platforms.
 
 </details>
 
@@ -88,10 +201,10 @@ DeepVI is our active research initiative: a private framework for cross-platform
 <summary><strong>🇮🇹 Italiano</strong></summary>
 
 ### Take Tree Organization
-Take Tree Organization è un team italiano privato di R&S dedicato a porting, reverse engineering e sviluppo software a basso livello. Costruiamo tool, framework e runtime interni — niente release pubbliche, niente open source.
+Take Tree Organization è un **team italiano privato di R&S** dedicato a **porting, reverse engineering e sviluppo software a basso livello**. Costruiamo tool, framework, compilatori e runtime interni — niente release pubbliche, niente open source, niente community edition. Pura ricerca e ingegneria.
 
 ### DeepVI
-DeepVI è la nostra iniziativa di ricerca attiva: un framework privato per traduzione binaria cross-platform, porting di runtime grafici e ricostruzione di sistemi a basso livello. La ricerca copre infrastrutture compilatori, sviluppo driver e porting a livello architetturale.
+DeepVI è la nostra iniziativa di ricerca principale: un **framework privato cross-platform per traduzione binaria, porting di runtime grafici e ricostruzione di sistemi a basso livello**. La ricerca copre infrastrutture compilatori (LLVM/MLIR), sviluppo driver (DX12/Vulkan/Metal), porting architetturale (x86-64/ARM64/RISC-V) e analisi binaria. Progettato per traduzione metal-to-silicon — prendendo binari closed-source e ricostruendoli nativamente su piattaforme target.
 
 </details>
 
@@ -99,43 +212,50 @@ DeepVI è la nostra iniziativa di ricerca attiva: un framework privato per tradu
 <summary><strong>🇵🇱 Polski</strong></summary>
 
 ### Take Tree Organization
-Take Tree Organization to włoski prywatny zespół R&D skupiony na portowaniu, inżynierii wstecznej i rozwoju oprogramowania systemowego. Tworzymy narzędzia, frameworki i runtime'y wewnętrzne — bez wydań publicznych, bez open source.
+Take Tree Organization to **włoski prywatny zespół R&D** skupiony na **portowaniu, inżynierii wstecznej i rozwoju oprogramowania systemowego**. Tworzymy narzędzia, frameworki, kompilatory i runtime'y wewnętrzne — bez wydań publicznych, bez open source, bez wersji community. Czysta ricerca i inżynieria.
 
 ### DeepVI
-DeepVI to nasza aktywna inicjatywa badawcza: prywatny framework do tłumaczenia binarnego cross-platform, portowania runtime'ów graficznych i rekonstrukcji systemów niskiego poziomu. Badania obejmują infrastrukturę kompilatorów, rozwój sterowników i portowanie na poziomie architektury.
+DeepVI to nasza **główna inicjatywa badawcza**: **prywatny framework cross-platform do tłumaczenia binarnego, portowania runtime'ów graficznych i rekonstrukcji systemów niskiego poziomu**. Badania obejmują infrastrukturę kompilatorów (LLVM/MLIR), rozwój sterowników (DX12/Vulkan/Metal), portowanie na poziomie architektury (x86-64/ARM64/RISC-V) i analizę binarną. Zaprojektowany do translacji metal-to-silicon — pobierania binariów closed-source i odtwarzania ich natywnie na platformach docelowych.
 
 </details>
 
 ---
 
-## 💻 Terminal Output
+## 🔗 Links & Resources
 
-```bash
-┌──(hybrid2391@deepvi)-[~]
-└─$ ./deepvi --target=windows-x64 --mode=recompile --ir=mlir
-[INFO]  Loading DeepVI toolchain...
-[INFO]  LLVM/MLIR context initialized: v19.1.0
-[INFO]  Target triple: x86_64-pc-windows-msvc
-[INFO]  Binary analysis: CFG recovered · SSA form constructed
-[INFO]  IR lowering: MLIR → LLVM IR → MachineInstr
-[INFO]  CodeGen: x86-64 AVX-512 · VEX encoding · Windows x64 ABI
-[INFO]  DeepVI runtime linked — ready for execution
-┌──(hybrid2391@deepvi)-[~]
-└─$ █
-```
+<div align="center">
+
+| Platform | Purpose |
+|:---:|:---|
+| [![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white&labelColor=0a0a0a)](https://github.com/orgs/Take-Tree-Organization/repositories) | Private Repositories |
+| [![Members](https://img.shields.io/badge/Members-181717?style=for-the-badge&logo=github&logoColor=white&labelColor=0a0a0a)](https://github.com/orgs/Take-Tree-Organization/people) | Team Members |
+| [![Discord](https://img.shields.io/badge/Discord-5865F2?style=for-the-badge&logo=discord&logoColor=white&labelColor=0a0a0a)](https://discord.com/channels/1377348650262335498/1576753339557740624) | Internal Communications |
+| [![Website](https://img.shields.io/badge/taketree.org-0a0a0a?style=for-the-badge&logo=firefox-browser&logoColor=white&labelColor=e10600)](https://taketree.org) | Public Landing |
+| [![Issues](https://img.shields.io/badge/Issues-181717?style=for-the-badge&logo=github&logoColor=white&labelColor=0a0a0a)](https://github.com/Take-Tree-Organization/.github/issues) | Internal Tracking |
+| [![Email](https://img.shields.io/badge/Research_Contact-e10600?style=for-the-badge&logo=protonmail&logoColor=white&labelColor=0a0a0a)](mailto:research@taketree.org) | Research Inquiries |
+
+</div>
 
 ---
 
-## 🔗 Links
+## 📜 License & Legal
 
-| | | |
-|---|---|---|
-| [![GitHub](https://img.shields.io/badge/Repositories-181717?style=flat-square&logo=github)](https://github.com/orgs/Take-Tree-Organization/repositories) | [![Members](https://img.shields.io/badge/Members-181717?style=flat-square&logo=github)](https://github.com/orgs/Take-Tree-Organization/people) | [![Discord](https://img.shields.io/badge/Discord-5865F2?style=flat-square&logo=discord)](https://discord.com/channels/1377348650262335498/1576753339557740624) |
-| [![Issues](https://img.shields.io/badge/Issues-181717?style=flat-square&logo=github)](https://github.com/Take-Tree-Organization/.github/issues) | [![Website](https://img.shields.io/badge/taketree.org-0a0a0a?style=flat-square&logo=firefox)](https://taketree.org) | |
+<div align="center">
+
+**All rights reserved.** All software, research, documentation, and intellectual property produced by Take Tree Organization is **proprietary and confidential**. No license is granted — express or implied — for use, reproduction, modification, distribution, or reverse engineering of any organization assets.
+
+© 2024–2026 **Take Tree Organization** · <a href="https://taketree.org" style="color: #e10600;">taketree.org</a> · Italy
+
+*Private Research · Systems Engineering · Porting · Binary Translation*
+
+</div>
 
 ---
 
 <p align="center">
-  <strong>Private Research · Systems Engineering · Porting</strong> — building what doesn't exist yet.<br>
-  © Take Tree Organization · <a href="https://taketree.org">taketree.org</a> · Italy
+  <img src="assets/divider.svg" alt="divider" width="200" style="opacity: 0.5;">
+  <br>
+  <sub style="color: #555; font-family: 'Space Grotesk', monospace; letter-spacing: 0.1em; text-transform: uppercase;">
+    Built with 🔬 by the DeepVI Research Team
+  </sub>
 </p>
