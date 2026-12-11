@@ -1,17 +1,19 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="800" height="600" viewBox="0 0 800 600" role="img" aria-label="DeepVI Toolchain - Live Terminal">
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="560" viewBox="0 0 800 560" role="img" aria-label="DeepVI Toolchain - Live Terminal Session">
   <defs>
     <style><![CDATA[
       :root {
-        --bg: #050505;
-        --fg: #f0f0f0;
-        --fg-muted: #8a8a8a;
+        --bg: #0a0a0a;
+        --fg: #e8e8e8;
+        --fg-muted: #7a7a7a;
         --accent: #e10600;
+        --accent-glow: #ff2a2a;
         --neon-cyan: #00f3ff;
         --neon-purple: #b84dff;
         --neon-green: #39ff14;
+        --border: #1f1f1f;
       }
       
-      .terminal-font { font-family: 'JetBrains Mono', 'Fira Code', 'Monospace'; }
+      .mono { font-family: ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Monaco, Consolas, 'Liberation Mono', monospace; }
       
       .prompt-user { fill: var(--neon-cyan); }
       .prompt-at { fill: var(--fg-muted); }
@@ -22,9 +24,11 @@
       .output-info { fill: var(--neon-cyan); }
       .output-success { fill: var(--neon-green); }
       .output-dim { fill: var(--fg-muted); }
+      .output-warn { fill: #ffbd2e; }
       .highlight { fill: var(--accent); }
       .highlight-cyan { fill: var(--neon-cyan); }
       .highlight-purple { fill: var(--neon-purple); }
+      .highlight-green { fill: var(--neon-green); }
       
       @keyframes cursor-blink {
         0%, 50% { opacity: 1; }
@@ -41,245 +45,192 @@
         to { opacity: 1; }
       }
       @keyframes slide-up {
-        from { opacity: 0; transform: translateY(8px); }
+        from { opacity: 0; transform: translateY(6px); }
         to { opacity: 1; transform: translateY(0); }
       }
       @keyframes scanline {
         0% { transform: translateY(-100%); }
         100% { transform: translateY(100%); }
       }
+      @keyframes pulse-subtle {
+        0%, 100% { opacity: 0.08; }
+        50% { opacity: 0.15; }
+      }
       
-      .typing-line { overflow: hidden; white-space: nowrap; }
-      .typing-line:nth-child(1) { animation: type-char 0.7s steps(42) forwards, fade-in 0.1s 0.7s forwards; }
-      .typing-line:nth-child(2) { animation: type-char 1.0s steps(58) 0.9s forwards, fade-in 0.1s 1.9s forwards; opacity: 0; }
-      .typing-line:nth-child(3) { animation: type-char 1.2s steps(68) 2.1s forwards, fade-in 0.1s 3.3s forwards; opacity: 0; }
-      .typing-line:nth-child(4) { animation: type-char 0.8s steps(48) 3.5s forwards, fade-in 0.1s 4.3s forwards; opacity: 0; }
-      .typing-line:nth-child(5) { animation: type-char 0.6s steps(38) 4.5s forwards, fade-in 0.1s 5.1s forwards; opacity: 0; }
-      .typing-line:nth-child(6) { animation: type-char 0.8s steps(52) 5.3s forwards, fade-in 0.1s 6.1s forwards; opacity: 0; }
-      .typing-line:nth-child(7) { animation: type-char 1.0s steps(62) 6.3s forwards, fade-in 0.1s 7.3s forwards; opacity: 0; }
-      .typing-line:nth-child(8) { animation: type-char 0.7s steps(44) 7.5s forwards, fade-in 0.1s 8.2s forwards; opacity: 0; }
-      .typing-line:nth-child(9) { animation: type-char 0.5s steps(32) 8.4s forwards, fade-in 0.1s 8.9s forwards; opacity: 0; }
-      .typing-line:nth-child(10) { animation: type-char 0.5s steps(28) 9.1s forwards, fade-in 0.1s 9.6s forwards; opacity: 0; }
-      .typing-line:nth-child(11) { animation: type-char 0.6s steps(40) 9.8s forwards, fade-in 0.1s 10.4s forwards; opacity: 0; }
-      .typing-line:nth-child(12) { animation: type-char 0.4s steps(22) 10.6s forwards, fade-in 0.1s 11.0s forwards; opacity: 0; }
-      .typing-line:nth-child(13) { animation: type-char 0.5s steps(30) 11.2s forwards, fade-in 0.1s 11.7s forwards; opacity: 0; }
-      .typing-line:nth-child(14) { animation: type-char 0.3s steps(18) 11.9s forwards, fade-in 0.1s 12.2s forwards; opacity: 0; }
-      .typing-line:nth-child(15) { animation: type-char 0.4s steps(24) 12.4s forwards, fade-in 0.1s 12.8s forwards; opacity: 0; }
-      .typing-line:nth-child(16) { animation: type-char 0.3s steps(14) 13.0s forwards, fade-in 0.1s 13.3s forwards; opacity: 0; }
+      /* Command 1 typing */
+      .cmd1 { overflow: hidden; white-space: nowrap; }
+      .cmd1 { animation: type-char 0.8s steps(52) forwards, fade-in 0.1s 0.8s forwards; }
       
-      .output-line { opacity: 0; animation: slide-up 0.35s forwards; }
-      .output-line:nth-child(1) { animation-delay: 1.8s; }
-      .output-line:nth-child(2) { animation-delay: 2.1s; }
-      .output-line:nth-child(3) { animation-delay: 2.4s; }
-      .output-line:nth-child(4) { animation-delay: 2.7s; }
-      .output-line:nth-child(5) { animation-delay: 3.0s; }
-      .output-line:nth-child(6) { animation-delay: 3.3s; }
-      .output-line:nth-child(7) { animation-delay: 3.6s; }
-      .output-line:nth-child(8) { animation-delay: 3.9s; }
-      .output-line:nth-child(9) { animation-delay: 4.2s; }
-      .output-line:nth-child(10) { animation-delay: 4.5s; }
-      .output-line:nth-child(11) { animation-delay: 4.8s; }
-      .output-line:nth-child(12) { animation-delay: 5.1s; }
-      .output-line:nth-child(13) { animation-delay: 5.4s; }
-      .output-line:nth-child(14) { animation-delay: 5.7s; }
+      /* Output lines after cmd1 */
+      .out1 { opacity: 0; animation: slide-up 0.3s forwards; }
+      .out1:nth-of-type(1) { animation-delay: 1.9s; }
+      .out1:nth-of-type(2) { animation-delay: 2.2s; }
+      .out1:nth-of-type(3) { animation-delay: 2.5s; }
+      .out1:nth-of-type(4) { animation-delay: 2.8s; }
+      .out1:nth-of-type(5) { animation-delay: 3.1s; }
+      .out1:nth-of-type(6) { animation-delay: 3.4s; }
+      .out1:nth-of-type(7) { animation-delay: 3.7s; }
+      .out1:nth-of-type(8) { animation-delay: 4.0s; }
+      .out1:nth-of-type(9) { animation-delay: 4.3s; }
+      .out1:nth-of-type(10) { animation-delay: 4.6s; }
+      .out1:nth-of-type(11) { animation-delay: 4.9s; }
+      .out1:nth-of-type(12) { animation-delay: 5.2s; }
+      .out1:nth-of-type(13) { animation-delay: 5.5s; }
+      .out1:nth-of-type(14) { animation-delay: 5.8s; }
       
-      .typing-line-2 { overflow: hidden; white-space: nowrap; opacity: 0; }
-      .typing-line-2:nth-child(1) { animation: type-char 0.8s steps(48) 13.5s forwards, fade-in 0.1s 14.3s forwards; }
-      .typing-line-2:nth-child(2) { animation: type-char 0.6s steps(38) 14.5s forwards, fade-in 0.1s 15.1s forwards; }
-      .typing-line-2:nth-child(3) { animation: type-char 0.5s steps(28) 15.3s forwards, fade-in 0.1s 15.8s forwards; }
-      .typing-line-2:nth-child(4) { animation: type-char 0.4s steps(22) 15.9s forwards, fade-in 0.1s 16.3s forwards; }
+      /* Command 2 typing */
+      .cmd2 { overflow: hidden; white-space: nowrap; opacity: 0; }
+      .cmd2 { animation: type-char 0.7s steps(48) 7.0s forwards, fade-in 0.1s 7.7s forwards; }
       
-      .output-line-2 { opacity: 0; animation: slide-up 0.3s forwards; }
-      .output-line-2:nth-child(1) { animation-delay: 16.5s; }
-      .output-line-2:nth-child(2) { animation-delay: 16.8s; }
-      .output-line-2:nth-child(3) { animation-delay: 17.1s; }
-      .output-line-2:nth-child(4) { animation-delay: 17.4s; }
-      .output-line-2:nth-child(5) { animation-delay: 17.7s; }
-      .output-line-2:nth-child(6) { animation-delay: 18.0s; }
-      .output-line-2:nth-child(7) { animation-delay: 18.3s; }
-      .output-line-2:nth-child(8) { animation-delay: 18.6s; }
-      .output-line-2:nth-child(9) { animation-delay: 18.9s; }
-      .output-line-2:nth-child(10) { animation-delay: 19.2s; }
-      .output-line-2:nth-child(11) { animation-delay: 19.5s; }
+      /* Output lines after cmd2 */
+      .out2 { opacity: 0; animation: slide-up 0.25s forwards; }
+      .out2:nth-of-type(1) { animation-delay: 8.0s; }
+      .out2:nth-of-type(2) { animation-delay: 8.3s; }
+      .out2:nth-of-type(3) { animation-delay: 8.6s; }
+      .out2:nth-of-type(4) { animation-delay: 8.9s; }
+      .out2:nth-of-type(5) { animation-delay: 9.2s; }
+      .out2:nth-of-type(6) { animation-delay: 9.5s; }
+      .out2:nth-of-type(7) { animation-delay: 9.8s; }
+      .out2:nth-of-type(8) { animation-delay: 10.1s; }
+      .out2:nth-of-type(9) { animation-delay: 10.4s; }
+      .out2:nth-of-type(10) { animation-delay: 10.7s; }
+      .out2:nth-of-type(11) { animation-delay: 11.0s; }
       
-      .final-prompt { opacity: 0; animation: fade-in 0.3s 19.7s forwards; }
-      .final-cursor { opacity: 0; animation: cursor-blink 1s 19.9s infinite, fade-in 0.1s 19.9s forwards; }
+      /* Box frames */
+      .box1 { opacity: 0; animation: slide-up 0.3s forwards; }
+      .box1:nth-of-type(1) { animation-delay: 5.8s; }
+      .box1:nth-of-type(2) { animation-delay: 5.9s; }
+      .box1:nth-of-type(3) { animation-delay: 6.0s; }
+      .box1:nth-of-type(4) { animation-delay: 6.1s; }
+      .box1:nth-of-type(5) { animation-delay: 6.2s; }
+      .box1:nth-of-type(6) { animation-delay: 6.3s; }
       
-      .scanline-overlay { animation: scanline 6s linear infinite; opacity: 0.06; }
+      .box2 { opacity: 0; animation: slide-up 0.3s forwards; }
+      .box2:nth-of-type(1) { animation-delay: 11.3s; }
+      .box2:nth-of-type(2) { animation-delay: 11.4s; }
+      .box2:nth-of-type(3) { animation-delay: 11.5s; }
+      .box2:nth-of-type(4) { animation-delay: 11.6s; }
+      .box2:nth-of-type(5) { animation-delay: 11.7s; }
+      .box2:nth-of-type(6) { animation-delay: 11.8s; }
+      
+      /* Final prompt */
+      .final-prompt { opacity: 0; animation: fade-in 0.3s 12.0s forwards; }
+      .final-cursor { opacity: 0; animation: cursor-blink 1s 12.2s infinite, fade-in 0.1s 12.2s forwards; }
+      
+      /* Background effects */
+      .glow-red { animation: pulse-subtle 5s ease-in-out infinite; }
+      .glow-cyan { animation: pulse-subtle 5s ease-in-out 2.5s infinite; }
+      .scanlines { animation: scanline 8s linear infinite; opacity: 0.05; }
       
       @media (prefers-reduced-motion: reduce) {
-        .cursor, .typing-line, .typing-line-2, .output-line, .output-line-2, .final-prompt, .final-cursor, .scanline-overlay {
+        .cursor, .cmd1, .cmd2, .out1, .out2, .box1, .box2, .final-prompt, .final-cursor, .glow-red, .glow-cyan, .scanlines {
           animation: none !important;
           opacity: 1 !important;
         }
-        .typing-line, .typing-line-2 { width: 100% !important; }
+        .cmd1, .cmd2 { width: 100% !important; }
       }
     ]]></style>
     
-    <linearGradient id="terminal-bg" x1="0%" y1="0%" x2="0%" y2="100%">
-      <stop offset="0%" stop-color="#050505"/>
-      <stop offset="100%" stop-color="#0a0a0a"/>
+    <linearGradient id="bg" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#060606"/>
+      <stop offset="100%" stop-color="#0c0c0c"/>
     </linearGradient>
-    <radialGradient id="glow-red" cx="50%" cy="50%" r="50%">
+    <radialGradient id="gr" cx="30%" cy="30%" r="60%">
       <stop offset="0%" stop-color="#e10600" stop-opacity="0.12"/>
       <stop offset="100%" stop-color="#e10600" stop-opacity="0"/>
     </radialGradient>
-    <radialGradient id="glow-cyan" cx="50%" cy="50%" r="50%">
+    <radialGradient id="gc" cx="70%" cy="70%" r="60%">
       <stop offset="0%" stop-color="#00f3ff" stop-opacity="0.08"/>
       <stop offset="100%" stop-color="#00f3ff" stop-opacity="0"/>
     </radialGradient>
-    <pattern id="scanlines" patternUnits="userSpaceOnUse" width="4" height="4">
-      <line x1="0" y1="0" x2="4" y2="0" stroke="rgba(0,0,0,0.4)" stroke-width="1"/>
+    <pattern id="sl" patternUnits="userSpaceOnUse" width="4" height="4">
+      <line x1="0" y1="0" x2="4" y2="0" stroke="#000" stroke-opacity="0.3" stroke-width="1"/>
     </pattern>
   </defs>
   
   <!-- Background -->
-  <rect width="800" height="600" fill="url(#terminal-bg)"/>
-  <rect width="800" height="600" fill="url(#glow-red)" style="transform-origin: center; transform: translate(-150px, -100px); animation: pulse-glow 4s ease-in-out infinite;"/>
-  <rect width="800" height="600" fill="url(#glow-cyan)" style="transform-origin: center; transform: translate(150px, 100px); animation: pulse-glow 4s ease-in-out 2s infinite;"/>
-  <rect width="800" height="600" fill="url(#scanlines)" class="scanline-overlay"/>
-  
-  <!-- Subtle border -->
-  <rect x="0" y="0" width="800" height="600" fill="none" stroke="#1a1a1a" stroke-width="2"/>
+  <rect width="800" height="560" fill="url(#bg)"/>
+  <rect width="800" height="560" fill="url(#gr)" class="glow-red"/>
+  <rect width="800" height="560" fill="url(#gc)" class="glow-cyan"/>
+  <rect width="800" height="560" fill="url(#sl)" class="scanlines"/>
+  <rect x="0" y="0" width="800" height="560" fill="none" stroke="#1a1a1a" stroke-width="1"/>
   
   <!-- Terminal Content -->
-  <g transform="translate(24, 24)" font-size="13" font-family="'JetBrains Mono', 'Fira Code', monospace" line-height="20">
+  <g transform="translate(24, 24)" font-size="13" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Monaco, Consolas, 'Liberation Mono', monospace" line-height="20">
     
-    <!-- Command 1: profile render -->
-    <g class="typing-line terminal-font">
-      <text x="0" y="0">
-        <tspan class="prompt-user">researcher</tspan>
-        <tspan class="prompt-at">@</tspan>
-        <tspan class="prompt-host">deepvi</tspan>
-        <tspan class="prompt-at">:</tspan>
-        <tspan class="prompt-path">~/deepvi-toolchain</tspan>
-        <tspan class="prompt-symbol">$</tspan>
-        <tspan class="command"> deepvi profile render --org=Take-Tree-Organization --format=markdown --theme=gta-vi --live</tspan>
-      </text>
-    </g>
+    <!-- Command 1 -->
+    <text class="cmd1 mono" x="0" y="0">
+      <tspan class="prompt-user">researcher</tspan>
+      <tspan class="prompt-at">@</tspan>
+      <tspan class="prompt-host">deepvi</tspan>
+      <tspan class="prompt-at">:</tspan>
+      <tspan class="prompt-path">~/deepvi-toolchain</tspan>
+      <tspan class="prompt-symbol">$</tspan>
+      <tspan class="command"> deepvi profile render --org=Take-Tree-Organization --format=markdown --theme=gta-vi --live</tspan>
+    </text>
     
-    <!-- Output lines -->
-    <g class="output-line terminal-font" transform="translate(0, 22)">
-      <text x="0" y="0"><tspan class="output-info">[INFO]</tspan>  Initializing DeepVI Profile Renderer...</text>
-    </g>
-    <g class="output-line terminal-font" transform="translate(0, 42)">
-      <text x="0" y="0"><tspan class="output-info">[INFO]</tspan>  Loading theme: <tspan class="highlight">gta-vi</tspan> (neon-red <tspan class="highlight">#e10600</tspan>, neon-cyan <tspan class="highlight-cyan">#00f3ff</tspan>, neon-purple <tspan class="highlight-purple">#b84dff</tspan>, neon-green <tspan class="highlight-cyan">#39ff14</tspan>)</text>
-    </g>
-    <g class="output-line terminal-font" transform="translate(0, 62)">
-      <text x="0" y="0"><tspan class="output-info">[INFO]</tspan>  Connecting to GitHub API v4... <tspan class="output-dim">[AUTH: PAT • SCOPE: read:org, read:user, read:repo]</tspan></text>
-    </g>
-    <g class="output-line terminal-font" transform="translate(0, 82)">
-      <text x="0" y="0"><tspan class="output-info">[INFO]</tspan>  Fetching organization metadata...</text>
-    </g>
-    <g class="output-line terminal-font" transform="translate(0, 102)">
-      <text x="0" y="0"><tspan class="output-success">[OK]</tspan>  Organization: Take Tree Organization (ID: 137734865)</text>
-    </g>
-    <g class="output-line terminal-font" transform="translate(0, 122)">
-      <text x="0" y="0"><tspan class="output-success">[OK]</tspan>  Repository: .github/profile/README.md (main branch)</text>
-    </g>
-    <g class="output-line terminal-font" transform="translate(0, 142)">
-      <text x="0" y="0"><tspan class="output-success">[OK]</tspan>  Assets: logo-white.png, banner.png, divider.svg (cached)</text>
-    </g>
-    <g class="output-line terminal-font" transform="translate(0, 162)">
-      <text x="0" y="0"><tspan class="output-info">[LOAD]</tspan>  Parsing profile sections...</text>
-    </g>
+    <!-- Output 1 -->
+    <text class="out1 mono" x="0" y="22"><tspan class="output-info">[INFO]</tspan> Initializing DeepVI Profile Renderer...</text>
+    <text class="out1 mono" x="0" y="42"><tspan class="output-info">[INFO]</tspan> Loading theme: <tspan class="highlight">gta-vi</tspan> (neon-red <tspan class="highlight">#e10600</tspan>, neon-cyan <tspan class="highlight-cyan">#00f3ff</tspan>, neon-purple <tspan class="highlight-purple">#b84dff</tspan>, neon-green <tspan class="highlight-green">#39ff14</tspan>)</text>
+    <text class="out1 mono" x="0" y="62"><tspan class="output-info">[INFO]</tspan> Connecting to GitHub API v4... <tspan class="output-dim">[AUTH: PAT • SCOPE: read:org, read:user, read:repo]</tspan></text>
+    <text class="out1 mono" x="0" y="82"><tspan class="output-info">[INFO]</tspan> Fetching organization metadata...</text>
+    <text class="out1 mono" x="0" y="102"><tspan class="output-success">[OK]</tspan> Organization: Take Tree Organization (ID: 137734865)</text>
+    <text class="out1 mono" x="0" y="122"><tspan class="output-success">[OK]</tspan> Repository: .github/profile/README.md (main branch)</text>
+    <text class="out1 mono" x="0" y="142"><tspan class="output-success">[OK]</tspan> Assets: logo-white.png, banner.png, divider.svg (cached)</text>
+    <text class="out1 mono" x="0" y="162"><tspan class="output-info">[LOAD]</tspan> Parsing profile sections...</text>
     
-    <!-- Section boxes -->
-    <g class="output-line terminal-font" transform="translate(0, 182)">
-      <text x="0" y="0"><tspan class="output-dim">┌─ HERO ──────────────────────────────────────────────────────────────────────────────┐</tspan></text>
-    </g>
-    <g class="output-line terminal-font" transform="translate(0, 202)">
-      <text x="0" y="0"><tspan class="output-dim">│</tspan>  <tspan class="output-info">█</tspan> LOGO: assets/logo-white.png (160×160)  •  Border: gradient(<tspan class="highlight">#e10600</tspan>→<tspan class="highlight-cyan">#00f3ff</tspan>)</text>
-    </g>
-    <g class="output-line terminal-font" transform="translate(0, 222)">
-      <text x="0" y="0"><tspan class="output-dim">│</tspan>  <tspan class="output-info">█</tspan> TITLE: <tspan class="highlight">"Take Tree Organization"</tspan>  •  Gradient: <tspan class="highlight">#fff</tspan>→<tspan class="highlight">#e10600</tspan>→<tspan class="highlight-cyan">#00f3ff</tspan>→<tspan class="highlight-purple">#b84dff</tspan></text>
-    </g>
-    <g class="output-line terminal-font" transform="translate(0, 242)">
-      <text x="0" y="0"><tspan class="output-dim">│</tspan>  <tspan class="output-info">█</tspan> HEADLINE: <tspan class="highlight">"DeepVI"</tspan>  •  5-stop gradient: <tspan class="highlight">#fff/#e10600/#00f3ff/#b84dff/#39ff14</tspan></text>
-    </g>
-    <g class="output-line terminal-font" transform="translate(0, 262)">
-      <text x="0" y="0"><tspan class="output-dim">│</tspan>  <tspan class="output-info">█</tspan> CTAs: [Repositories] [Discord] [taketree.org] [Contact Research]</text>
-    </g>
-    <g class="output-line terminal-font" transform="translate(0, 282)">
-      <text x="0" y="0"><tspan class="output-dim">└──────────────────────────────────────────────────────────────────────────────────────┘</tspan></text>
-    </g>
+    <!-- Section: HERO -->
+    <text class="box1 mono" x="0" y="182"><tspan class="output-dim">┌─ HERO ─────────────────────────────────────────────────────────────────────────────┐</tspan></text>
+    <text class="box1 mono" x="0" y="202"><tspan class="output-dim">│</tspan>  <tspan class="output-info">█</tspan> LOGO: assets/logo-white.png (128×128)  •  Border: gradient(<tspan class="highlight">#e10600</tspan>→<tspan class="highlight-cyan">#00f3ff</tspan>)</text>
+    <text class="box1 mono" x="0" y="222"><tspan class="output-dim">│</tspan>  <tspan class="output-info">█</tspan> TITLE: <tspan class="highlight">"Take Tree Organization"</tspan>  •  Gradient: <tspan class="highlight">#fff</tspan>→<tspan class="highlight">#e10600</tspan>→<tspan class="highlight-cyan">#00f3ff</tspan>→<tspan class="highlight-purple">#b84dff</tspan></text>
+    <text class="box1 mono" x="0" y="242"><tspan class="output-dim">│</tspan>  <tspan class="output-info">█</tspan> HEADLINE: <tspan class="highlight">"DeepVI"</tspan>  •  5-stop: <tspan class="highlight">#fff/#e10600/#00f3ff/#b84dff/#39ff14</tspan></text>
+    <text class="box1 mono" x="0" y="262"><tspan class="output-dim">│</tspan>  <tspan class="output-info">█</tspan> CTAs: [Repositories] [Discord] [taketree.org] [Contact Research]</text>
+    <text class="box1 mono" x="0" y="282"><tspan class="output-dim">└─────────────────────────────────────────────────────────────────────────────────────┘</tspan></text>
     
-    <g class="output-line terminal-font" transform="translate(0, 302)">
-      <text x="0" y="0"><tspan class="output-dim">┌─ DEEPVI INITIATIVE ──────────────────────────────────────────────────────────────────┐</tspan></text>
-    </g>
-    <g class="output-line terminal-font" transform="translate(0, 322)">
-      <text x="0" y="0"><tspan class="output-dim">│</tspan>  <tspan class="output-info">█</tspan> BANNER: assets/banner.png (900px, radius 16px, neon glow)</text>
-    </g>
-    <g class="output-line terminal-font" transform="translate(0, 342)">
-      <text x="0" y="0"><tspan class="output-dim">│</tspan>  <tspan class="output-info">█</tspan> DOMAINS: [🔄 Binary Translation] [🎮 Graphics Runtimes] [⚙️ Systems] [🔍 RE]</text>
-    </g>
-    <g class="output-line terminal-font" transform="translate(0, 362)">
-      <text x="0" y="0"><tspan class="output-dim">│</tspan>  <tspan class="output-info">█</tspan> MERMAID: Architecture flowchart (7 nodes, GTA-VI themed edges)</text>
-    </g>
-    <g class="output-line terminal-font" transform="translate(0, 382)">
-      <text x="0" y="0"><tspan class="output-dim">└──────────────────────────────────────────────────────────────────────────────────────┘</tspan></text>
-    </g>
+    <!-- Section: DEEPVI -->
+    <text class="out1 mono" x="0" y="302"><tspan class="output-info">[LOAD]</tspan> DeepVI Initiative...</text>
+    <text class="box2 mono" x="0" y="322"><tspan class="output-dim">┌─ DEEPVI ────────────────────────────────────────────────────────────────────────────┐</tspan></text>
+    <text class="box2 mono" x="0" y="342"><tspan class="output-dim">│</tspan>  <tspan class="output-info">█</tspan> BANNER: assets/banner.png (900px, radius 12px, neon glow)</text>
+    <text class="box2 mono" x="0" y="362"><tspan class="output-dim">│</tspan>  <tspan class="output-info">█</tspan> DOMAINS: [🔄 Binary Translation] [🎮 Graphics Runtimes] [⚙️ Systems] [🔍 RE]</text>
+    <text class="box2 mono" x="0" y="382"><tspan class="output-dim">│</tspan>  <tspan class="output-info">█</tspan> MERMAID: Architecture flowchart (7 nodes, GTA-VI themed edges)</text>
+    <text class="box2 mono" x="0" y="402"><tspan class="output-dim">│</tspan>  <tspan class="output-info">█</tspan> TECH STACK: 32 badges (C++23, Rust, LLVM, MLIR, DX12, Vulkan, Metal, CUDA...)</text>
+    <text class="box2 mono" x="0" y="422"><tspan class="output-dim">└─────────────────────────────────────────────────────────────────────────────────────┘</tspan></text>
     
-    <g class="output-line terminal-font" transform="translate(0, 402)">
-      <text x="0" y="0"><tspan class="output-success">[SUCCESS]</tspan>  Profile render complete • 2.34s • 1,247 lines • 47 KB markdown</text>
-    </g>
-    <g class="output-line terminal-font" transform="translate(0, 422)">
-      <text x="0" y="0"><tspan class="output-info">[INFO]</tspan>  Output written to: /tmp/deepvi-profile-render.md</text>
-    </g>
-    <g class="output-line terminal-font" transform="translate(0, 442)">
-      <text x="0" y="0"><tspan class="output-info">[INFO]</tspan>  Theme applied: GTA VI neon palette • Syntax: GitHub Flavored Markdown</text>
-    </g>
+    <text class="out1 mono" x="0" y="442"><tspan class="output-success">[SUCCESS]</tspan> Profile render complete • 1.87s • 1,156 lines • 43 KB markdown</text>
+    <text class="out1 mono" x="0" y="462"><tspan class="output-info">[INFO]</tspan> Output: /tmp/deepvi-profile-render.md</text>
+    <text class="out1 mono" x="0" y="482"><tspan class="output-info">[INFO]</tspan> Theme: GTA VI neon palette • Syntax: GitHub Flavored Markdown</text>
     
-    <!-- Command 2: profile serve -->
-    <g class="typing-line-2 terminal-font" transform="translate(0, 470)">
-      <text x="0" y="0">
-        <tspan class="prompt-user">researcher</tspan>
-        <tspan class="prompt-at">@</tspan>
-        <tspan class="prompt-host">deepvi</tspan>
-        <tspan class="prompt-at">:</tspan>
-        <tspan class="prompt-path">~/deepvi-toolchain</tspan>
-        <tspan class="prompt-symbol">$</tspan>
-        <tspan class="command"> deepvi profile serve --port=8080 --live-reload --theme=matrix</tspan>
-      </text>
-    </g>
+    <!-- Command 2 -->
+    <text class="cmd2 mono" x="0" y="508">
+      <tspan class="prompt-user">researcher</tspan>
+      <tspan class="prompt-at">@</tspan>
+      <tspan class="prompt-host">deepvi</tspan>
+      <tspan class="prompt-at">:</tspan>
+      <tspan class="prompt-path">~/deepvi-toolchain</tspan>
+      <tspan class="prompt-symbol">$</tspan>
+      <tspan class="command"> deepvi profile serve --port=8080 --live-reload --theme=matrix</tspan>
+    </text>
     
-    <g class="output-line-2 terminal-font" transform="translate(0, 492)">
-      <text x="0" y="0"><tspan class="output-info">[INFO]</tspan>  Starting live preview server on http://localhost:8080</text>
-    </g>
-    <g class="output-line-2 terminal-font" transform="translate(0, 512)">
-      <text x="0" y="0"><tspan class="output-info">[INFO]</tspan>  WebSocket: ws://localhost:8080/_deepvi/hmr</text>
-    </g>
-    <g class="output-line-2 terminal-font" transform="translate(0, 532)">
-      <text x="0" y="0"><tspan class="output-info">[INFO]</tspan>  Watching: .github/profile/README.md, assets/*</text>
-    </g>
-    <g class="output-line-2 terminal-font" transform="translate(0, 552)">
-      <text x="0" y="0"><tspan class="output-info">[INFO]</tspan>  Matrix mode: enabled • Phosphor green: <tspan class="highlight-cyan">#39ff14</tspan> • Scanlines: 15% opacity</text>
-    </g>
-    <g class="output-line-2 terminal-font" transform="translate(0, 572)">
-      <text x="0" y="0"><tspan class="output-info">[INFO]</tspan>  Press Ctrl+C to stop</text>
-    </g>
-    <g class="output-line-2 terminal-font" transform="translate(0, 592)">
-      <text x="0" y="0"><tspan class="output-dim">┌──────────────────────────────────────────────────────────────────────────────────────────┐</tspan></text>
-    </g>
-    <g class="output-line-2 terminal-font" transform="translate(0, 612)">
-      <text x="0" y="0"><tspan class="output-dim">│</tspan>  <tspan class="highlight">████████  LIVE PREVIEW ACTIVE  •  Edit README.md → Auto-refresh  •  Matrix aesthetic  ████████</tspan></text>
-    </g>
-    <g class="output-line-2 terminal-font" transform="translate(0, 632)">
-      <text x="0" y="0"><tspan class="output-dim">└──────────────────────────────────────────────────────────────────────────────────────────┘</tspan></text>
-    </g>
+    <!-- Output 2 -->
+    <text class="out2 mono" x="0" y="530"><tspan class="output-info">[INFO]</tspan> Starting live preview server on http://localhost:8080</text>
+    <text class="out2 mono" x="0" y="550"><tspan class="output-info">[INFO]</tspan> WebSocket: ws://localhost:8080/_deepvi/hmr</text>
+    <text class="out2 mono" x="0" y="570"><tspan class="output-info">[INFO]</tspan> Watching: .github/profile/README.md, assets/*</text>
+    <text class="out2 mono" x="0" y="590"><tspan class="output-info">[INFO]</tspan> Matrix mode: enabled • Phosphor: <tspan class="highlight-green">#39ff14</tspan> • Scanlines: 15%</text>
+    <text class="out2 mono" x="0" y="610"><tspan class="output-info">[INFO]</tspan> Press Ctrl+C to stop</text>
+    <text class="out2 mono" x="0" y="630"><tspan class="output-dim">┌───────────────────────────────────────────────────────────────────────────────────────┐</tspan></text>
+    <text class="out2 mono" x="0" y="650"><tspan class="output-dim">│</tspan>  <tspan class="highlight">████████  LIVE PREVIEW ACTIVE  •  Edit README.md → Auto-refresh  •  Matrix aesthetic  ████████</tspan></text>
+    <text class="out2 mono" x="0" y="670"><tspan class="output-dim">└───────────────────────────────────────────────────────────────────────────────────────┘</tspan></text>
     
-    <!-- Final prompt with blinking cursor -->
-    <g class="final-prompt terminal-font" transform="translate(0, 658)">
-      <text x="0" y="0">
-        <tspan class="prompt-user">researcher</tspan>
-        <tspan class="prompt-at">@</tspan>
-        <tspan class="prompt-host">deepvi</tspan>
-        <tspan class="prompt-at">:</tspan>
-        <tspan class="prompt-path">~/deepvi-toolchain</tspan>
-        <tspan class="prompt-symbol">$</tspan>
-        <tspan class="final-cursor"> █</tspan>
-      </text>
-    </g>
+    <!-- Final prompt -->
+    <text class="final-prompt mono" x="0" y="700">
+      <tspan class="prompt-user">researcher</tspan>
+      <tspan class="prompt-at">@</tspan>
+      <tspan class="prompt-host">deepvi</tspan>
+      <tspan class="prompt-at">:</tspan>
+      <tspan class="prompt-path">~/deepvi-toolchain</tspan>
+      <tspan class="prompt-symbol">$</tspan>
+      <tspan class="final-cursor"> █</tspan>
+    </text>
     
   </g>
 </svg>

@@ -1,15 +1,17 @@
 <p align="center">
   <a href="https://github.com/Take-Tree-Organization">
-    <img src="assets/logo-white.png" alt="Take Tree Organization" width="140" height="140" style="border-radius: 50%; border: 3px solid #e10600;">
+    <img src="assets/logo-white.png" alt="Take Tree Organization" width="128" height="128" style="border-radius: 50%; border: 3px solid #e10600;">
   </a>
 </p>
 
 <h1 align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Rajdhani&weight=700&size=36&duration=3000&pause=1000&color=E10600&center=true&vCenter=true&width=600&lines=Take+Tree+Organization;DeepVI;Private+R%26D+%E2%80%A2+Porting+%E2%80%A2+Systems" alt="Take Tree Organization - DeepVI" />
+  <a href="https://readme-typing-svg.demolab.com?font=Space+Grotesk&weight=700&size=38&duration=2500&pause=800&color=E10600&center=true&vCenter=true&width=700&lines=Take+Tree+Organization;DeepVI+Framework;Private+R%26D+%E2%80%A2+Porting+%E2%80%A2+Systems">
+    <img src="https://readme-typing-svg.demolab.com?font=Space+Grotesk&weight=700&size=38&duration=2500&pause=800&color=E10600&center=true&vCenter=true&width=700&lines=Take+Tree+Organization;DeepVI+Framework;Private+R%26D+%E2%80%A2+Porting+%E2%80%A2+Systems" alt="Take Tree Organization - DeepVI" />
+  </a>
 </h1>
 
-<p align="center">
-  <strong>Italian private research &amp; development team.</strong> No public repos. Internal only. Building what doesn't exist yet — from metal to silicon.
+<p align="center" style="font-size: 1.1rem; color: #8b8b8b; max-width: 640px; margin: 1rem auto 2rem; line-height: 1.6;">
+  <strong style="color: #e10600;">Italian</strong> private research &amp; development team. <strong style="color: #00f3ff;">No public repos.</strong> <strong style="color: #b84dff;">Internal only.</strong> Building what doesn't exist yet — from metal to silicon.
 </p>
 
 <p align="center">
@@ -33,8 +35,9 @@
 
 <div align="center">
 
-| 🔒 Private by Design | 🎯 Research-First | ⚡ Systems-Level | 🔬 Metal-to-Silicon |
+| | | | |
 |:---:|:---:|:---:|:---:|
+| **🔒 Private by Design** | **🎯 Research-First** | **⚡ Systems-Level** | **🔬 Metal-to-Silicon** |
 | No public repos. No noise. Internal development only. | Deep technical research: compilers, drivers, runtimes, architectures. | Kernel interfaces, memory models, concurrency, ABI. | Drivers, renderers, compilers, emulation, binary translation. |
 
 </div>
@@ -139,7 +142,7 @@ graph TB
 <div align="center">
   <img src="assets/deepvi-terminal.svg" alt="DeepVI Toolchain Live Terminal — Profile Render Simulation" width="800" style="max-width: 100%; border-radius: 8px; border: 1px solid #1a1a1a;">
   <br>
-  <sub style="color: #666; font-family: monospace; text-transform: uppercase; letter-spacing: 0.05em;">
+  <sub style="color: #666; font-family: ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace; text-transform: uppercase; letter-spacing: 0.05em; font-size: 0.75rem;">
     Animated SVG terminal • Pure CSS @keyframes • Loops infinitely • Respects prefers-reduced-motion
   </sub>
 </div>
@@ -230,7 +233,7 @@ DeepVI to nasza **główna inicjatywa badawcza**: **prywatny framework cross-pla
 <p align="center">
   <img src="assets/divider.svg" alt="divider" width="200" style="opacity: 0.5;">
   <br>
-  <sub style="color: #666; font-family: monospace; text-transform: uppercase; letter-spacing: 0.1em;">
+  <sub style="color: #666; font-family: ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace; text-transform: uppercase; letter-spacing: 0.1em; font-size: 0.7rem;">
     Built with 🔬 by the DeepVI Research Team
   </sub>
 </p>
