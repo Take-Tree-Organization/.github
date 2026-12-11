@@ -1,17 +1,17 @@
 <p align="center">
   <a href="https://github.com/Take-Tree-Organization">
-    <img src="assets/logo-white.png" alt="Take Tree Organization" width="128" height="128" style="border-radius: 50%; border: 3px solid #e10600;">
+    <img src="assets/logo-white.png" alt="Take Tree Organization" width="120" height="120" style="border-radius: 50%; border: 3px solid #e10600;">
   </a>
 </p>
 
 <h1 align="center">
-  <a href="https://readme-typing-svg.demolab.com?font=Space+Grotesk&weight=700&size=38&duration=2500&pause=800&color=E10600&center=true&vCenter=true&width=700&lines=Take+Tree+Organization;DeepVI+Framework;Private+R%26D+%E2%80%A2+Porting+%E2%80%A2+Systems">
-    <img src="https://readme-typing-svg.demolab.com?font=Space+Grotesk&weight=700&size=38&duration=2500&pause=800&color=E10600&center=true&vCenter=true&width=700&lines=Take+Tree+Organization;DeepVI+Framework;Private+R%26D+%E2%80%A2+Porting+%E2%80%A2+Systems" alt="Take Tree Organization - DeepVI" />
+  <a href="https://readme-typing-svg.demolab.com?font=Space+Grotesk&weight=700&size=36&duration=2500&pause=800&color=E10600&center=true&vCenter=true&width=680&lines=Take+Tree+Organization;DeepVI+Framework;Private+R%26D+%E2%80%A2+Porting+%E2%80%A2+Systems">
+    <img src="https://readme-typing-svg.demolab.com?font=Space+Grotesk&weight=700&size=36&duration=2500&pause=800&color=E10600&center=true&vCenter=true&width=680&lines=Take+Tree+Organization;DeepVI+Framework;Private+R%26D+%E2%80%A2+Porting+%E2%80%A2+Systems" alt="Take Tree Organization — DeepVI Framework" />
   </a>
 </h1>
 
-<p align="center" style="font-size: 1.1rem; color: #8b8b8b; max-width: 640px; margin: 1rem auto 2rem; line-height: 1.6;">
-  <strong style="color: #e10600;">Italian</strong> private research &amp; development team. <strong style="color: #00f3ff;">No public repos.</strong> <strong style="color: #b84dff;">Internal only.</strong> Building what doesn't exist yet — from metal to silicon.
+<p align="center" style="font-size: 1.15rem; color: #8b8b8b; max-width: 680px; margin: 1rem auto 2rem; line-height: 1.6;">
+  <strong style="color: #e10600;">Italian</strong> private research &amp; development team. <strong style="color: #00f3ff;">No public repositories.</strong> <strong style="color: #b84dff;">Internal access only.</strong> Building what doesn't exist yet — from metal to silicon.
 </p>
 
 <p align="center">
