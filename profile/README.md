@@ -5,13 +5,13 @@
 </p>
 
 <h1 align="center">
-  <span style="background: linear-gradient(135deg, #f0f0f0 0%, #e10600 50%, #00f3ff 100%); -webkit-background-clip: text; -webkit-text-fill-color: transparent; background-clip: text;">ReVIctory</span>
+  <span style="background: linear-gradient(135deg, #f0f0f0 0%, #e10600 50%, #00f3ff 100%); -webkit-background-clip: text; -webkit-text-fill-color: transparent; background-clip: text;">DeepVI</span>
   <br>
-  <span style="font-size: 0.5em; font-weight: 500; letter-spacing: 0.1em; color: #e10600;">GTA VI — Native Windows x64 Recompilation</span>
+  <span style="font-size: 0.5em; font-weight: 500; letter-spacing: 0.1em; color: #e10600;">Private R&D — Porting & Software Development</span>
 </h1>
 
 <p align="center" style="color: #8a8a8a; font-size: 1.1rem; max-width: 600px; margin: 0 auto;">
-  Built from the Xbox Series version. One DirectX 12 renderer. AMD RDNA & NVIDIA RTX — both first-class.
+  Italian research & development team. Private. Focused. Building what matters.
 </p>
 
 <p align="center">
@@ -30,46 +30,44 @@
 
 ## 🎯 About
 
-A private space for developers to talk about **one thing** — and do it properly.
+A private R&D team dedicated to **porting, reverse engineering, and low-level software development**.
 
 | | | |
 |---|---|---|
-| **🔒 Private by Design** | **🎯 One Topic Only** | **⚡ Real-time** |
-| No paywalls. No noise. Just one focused community, built from the ground up. | Laser-focused development. One community, one mission: recompile GTA VI for PC — properly. | Live collaboration, instant feedback, direct access to the developers building ReVIctory. |
+| **🔒 Private by Design** | **🎯 Research-First** | **⚡ Systems-Level** |
+| No public repositories. No noise. Internal development only. | Deep technical research: graphics, kernels, architectures, runtimes. | Metal-to-silicon: drivers, renderers, compilers, emulation. |
 
 ---
 
-## 🎮 ReVIctory — GTA VI, recompiled for the PC
+## 🧠 DeepVI
+
+**DeepVI** — our current research initiative. A private framework for cross-platform porting, binary translation, and runtime reconstruction.
 
 <div align="center">
-  <img src="assets/banner.png" alt="ReVIctory — GTA VI Night City" width="100%" style="max-width: 800px; border-radius: 12px; border: 1px solid #2a2a2a;">
+  <img src="assets/banner.png" alt="DeepVI Research" width="100%" style="max-width: 800px; border-radius: 12px; border: 1px solid #2a2a2a;">
 </div>
 
-### ReVIctory-hybrid2391
+### Research Areas
 
-A native Windows x64 recompilation of **Grand Theft Auto VI**, built from the Xbox Series version. The same DirectX 12 renderer carries **AMD FSR 3.1/4** and **NVIDIA DLSS Super Resolution**, with DLSS Frame Generation on RTX 40+, DLSS Multi Frame Generation 2x/3x/4x on RTX 50, and FSR 3.1 Frame Generation on RTX 20/30 — vendor-specific shader lowering and memory/streaming strategies applied automatically.
-
-| Specification | Details |
+| Domain | Focus |
 |---|---|
-| **Platform** | Windows 10/11 x64 · DirectX 12 (Shader Model 6.6 + Mesh Shaders) |
-| **GPUs** | AMD RDNA 2/3/4 · NVIDIA RTX 20/30/40/50 (12 GB+ VRAM recommended) |
-| **Upscaling** | AMD FSR 3.1 / FSR 4 · NVIDIA DLSS Super Resolution |
-| **Frame Generation** | AMD FSR FG · DLSS FG 2x (RTX 40) · DLSS MFG 2x/3x/4x (RTX 50) · FSR 3.1 FG on RTX 20/30 |
-| **Input** | XInput controllers · keyboard + mouse stand-in · in-game overlay |
-| **Console Profiles** | Xbox Series X · Xbox Series S |
-| **Access** | Private — Take Tree Organization developers only |
+| **Binary Translation** | Static/dynamic recompilation, ISA bridging, ABI reconstruction |
+| **Graphics Runtimes** | Driver-level porting, shader IR translation, API layering |
+| **Systems Programming** | Kernel interfaces, memory models, concurrency primitives |
+| **Reverse Engineering** | Binary analysis, format reconstruction, protocol recovery |
 
-> **Development is private:** only the organization's developers can work on it. Repository access is restricted to organization members.
+> **Access is private:** repositories and research are restricted to organization members only.
 
 ### Technology Stack
 
-![DirectX 12](https://img.shields.io/badge/DirectX_12-0078d4?style=flat-square&logo=directx&logoColor=white)
+![C++23](https://img.shields.io/badge/C%2B%2B23-00599C?style=flat-square&logo=c%2B%2B&logoColor=white)
 ![Rust 2024](https://img.shields.io/badge/Rust_2024-000000?style=flat-square&logo=rust&logoColor=white)
-![Shader Model 6.6](https://img.shields.io/badge/Shader_Model_6.6-6c5ce7?style=flat-square)
-![Mesh Shaders](https://img.shields.io/badge/Mesh_Shaders-e10600?style=flat-square)
-![FSR 3.1/4](https://img.shields.io/badge/FSR_3.1%2F4-ed1c24?style=flat-square&logo=amd&logoColor=white)
-![DLSS SR/FG/MFG](https://img.shields.io/badge/DLSS_SR%2FFG%2FMFG-76b900?style=flat-square&logo=nvidia&logoColor=white)
-![XInput](https://img.shields.io/badge/XInput-000000?style=flat-square&logo=xbox&logoColor=white)
+![LLVM/MLIR](https://img.shields.io/badge/LLVM%2FMLIR-000000?style=flat-square&logo=llvm&logoColor=white)
+![DirectX 12](https://img.shields.io/badge/DirectX_12-0078d4?style=flat-square&logo=directx&logoColor=white)
+![Vulkan](https://img.shields.io/badge/Vulkan-000000?style=flat-square&logo=vulkan&logoColor=white)
+![CUDA](https://img.shields.io/badge/CUDA-76b900?style=flat-square&logo=nvidia&logoColor=white)
+![Metal](https://img.shields.io/badge/Metal-000000?style=flat-square&logo=apple&logoColor=white)
+![x86-64/ARM64](https://img.shields.io/badge/x86--64%2FARM64-e10600?style=flat-square)
 
 ---
 
@@ -79,10 +77,10 @@ A native Windows x64 recompilation of **Grand Theft Auto VI**, built from the Xb
 <summary><strong>🇬🇧 English</strong></summary>
 
 ### Take Tree Organization
-Take Tree Organization is an Italian open-source community for projects, research and development: a shared space for people who want to build software, learn and grow together.
+Take Tree Organization is an Italian private R&D team focused on porting, reverse engineering, and systems software development. We build internal tools, frameworks, and runtimes — no public releases, no open source.
 
-### ReVIctory-hybrid2391
-ReVIctory-hybrid2391 is a native Windows x64 recompilation of Grand Theft Auto VI, built from the Xbox Series version. The same DirectX 12 renderer supports AMD RDNA and NVIDIA RTX: AMD FSR 3.1/4, NVIDIA DLSS Super Resolution, DLSS Frame Generation on RTX 40+, DLSS Multi Frame Generation 2x/3x/4x on RTX 50 and FSR 3.1 Frame Generation on RTX 20/30, with vendor-specific shaders, memory and streaming. XInput controllers, keyboard and mouse are supported. Internal development reserved for the organization's developers.
+### DeepVI
+DeepVI is our active research initiative: a private framework for cross-platform binary translation, graphics runtime porting, and low-level systems reconstruction. Research spans compiler infrastructure, driver development, and architecture-level porting.
 
 </details>
 
@@ -90,10 +88,10 @@ ReVIctory-hybrid2391 is a native Windows x64 recompilation of Grand Theft Auto V
 <summary><strong>🇮🇹 Italiano</strong></summary>
 
 ### Take Tree Organization
-Take Tree Organization è una community italiana open source dedicata a progetti, ricerca e sviluppo: uno spazio condiviso per chi vuole costruire software, imparare e crescere insieme.
+Take Tree Organization è un team italiano privato di R&S dedicato a porting, reverse engineering e sviluppo software a basso livello. Costruiamo tool, framework e runtime interni — niente release pubbliche, niente open source.
 
-### ReVIctory-hybrid2391
-ReVIctory-hybrid2391 è una recompilazione nativa per Windows x64 di Grand Theft Auto VI, costruita dalla versione Xbox Series. Lo stesso renderer DirectX 12 supporta AMD RDNA e NVIDIA RTX: AMD FSR 3.1/4, NVIDIA DLSS Super Resolution, DLSS Frame Generation su RTX 40+, DLSS Multi Frame Generation 2x/3x/4x su RTX 50 e FSR 3.1 Frame Generation su RTX 20/30, con shader, memoria e streaming dedicati a ogni vendor. Supporta controller XInput, tastiera e mouse. Sviluppo interno riservato ai developer dell'organizzazione.
+### DeepVI
+DeepVI è la nostra iniziativa di ricerca attiva: un framework privato per traduzione binaria cross-platform, porting di runtime grafici e ricostruzione di sistemi a basso livello. La ricerca copre infrastrutture compilatori, sviluppo driver e porting a livello architetturale.
 
 </details>
 
@@ -101,10 +99,10 @@ ReVIctory-hybrid2391 è una recompilazione nativa per Windows x64 di Grand Theft
 <summary><strong>🇵🇱 Polski</strong></summary>
 
 ### Take Tree Organization
-Take Tree Organization to włoska społeczność open source zajmująca się projektami, badaniami i rozwojem: wspólna przestrzeń dla ludzi, którzy chcą tworzyć oprogramowanie, uczyć się i rozwijać razem.
+Take Tree Organization to włoski prywatny zespół R&D skupiony na portowaniu, inżynierii wstecznej i rozwoju oprogramowania systemowego. Tworzymy narzędzia, frameworki i runtime'y wewnętrzne — bez wydań publicznych, bez open source.
 
-### ReVIctory-hybrid2391
-ReVIctory-hybrid2391 to natywna rekompilacja Grand Theft Auto VI dla Windows x64, oparta na wersji Xbox Series. Ten sam renderer DirectX 12 obsługuje AMD RDNA i NVIDIA RTX: AMD FSR 3.1/4, NVIDIA DLSS Super Resolution, DLSS Frame Generation na RTX 40+, DLSS Multi Frame Generation 2x/3x/4x na RTX 50 oraz FSR 3.1 Frame Generation na RTX 20/30, z dedykowanymi shaderami, pamięcią i streamingiem. Obsługuje kontrolery XInput, klawiaturę i mysz. Rozwój wewnętrzny zarezerwowany dla deweloperów organizacji.
+### DeepVI
+DeepVI to nasza aktywna inicjatywa badawcza: prywatny framework do tłumaczenia binarnego cross-platform, portowania runtime'ów graficznych i rekonstrukcji systemów niskiego poziomu. Badania obejmują infrastrukturę kompilatorów, rozwój sterowników i portowanie na poziomie architektury.
 
 </details>
 
@@ -113,15 +111,16 @@ ReVIctory-hybrid2391 to natywna rekompilacja Grand Theft Auto VI dla Windows x64
 ## 💻 Terminal Output
 
 ```bash
-┌──(hybrid2391@revictory)-[~]
-└─$ ./revictory --profile=series-x --upscale=dlss-sr --fg=dlss-fg-2x
-[INFO]  Loading Xbox Series X profile...
-[INFO]  DirectX 12 device created: NVIDIA GeForce RTX 4090 (24 GB)
-[INFO]  Shader Model 6.6 + Mesh Shaders: ENABLED
-[INFO]  DLSS Super Resolution: Quality mode (1440p → 4K)
-[INFO]  DLSS Frame Generation 2x: ACTIVE
-[INFO]  ReVIctory runtime initialized — 120 FPS target
-┌──(hybrid2391@revictory)-[~]
+┌──(hybrid2391@deepvi)-[~]
+└─$ ./deepvi --target=windows-x64 --mode=recompile --ir=mlir
+[INFO]  Loading DeepVI toolchain...
+[INFO]  LLVM/MLIR context initialized: v19.1.0
+[INFO]  Target triple: x86_64-pc-windows-msvc
+[INFO]  Binary analysis: CFG recovered · SSA form constructed
+[INFO]  IR lowering: MLIR → LLVM IR → MachineInstr
+[INFO]  CodeGen: x86-64 AVX-512 · VEX encoding · Windows x64 ABI
+[INFO]  DeepVI runtime linked — ready for execution
+┌──(hybrid2391@deepvi)-[~]
 └─$ █
 ```
 
@@ -137,6 +136,6 @@ ReVIctory-hybrid2391 to natywna rekompilacja Grand Theft Auto VI dla Windows x64
 ---
 
 <p align="center">
-  <strong>Resources · Research · Education</strong> — projects for developers who want to learn and build.<br>
+  <strong>Private Research · Systems Engineering · Porting</strong> — building what doesn't exist yet.<br>
   © Take Tree Organization · <a href="https://taketree.org">taketree.org</a> · Italy
 </p>
