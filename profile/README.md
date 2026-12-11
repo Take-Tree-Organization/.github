@@ -152,106 +152,13 @@ graph TB
 
 ## 💻 DeepVI Toolchain — Live Terminal
 
-<details open>
-<summary><strong>▶ Click to expand terminal session</strong></summary>
-
-```bash
-┌──────────────────────────────────────────────────────────────────────────────────────────────┐
-│  DeepVI Toolchain v0.4.0-rc3  •  LLVM/MLIR 19.1.0  •  Rust 1.82.0  •  Build: 2026-12-11       │
-│  ──────────────────────────────────────────────────────────────────────────────────────────── │
-│  Target: github.com/Take-Tree-Organization  │  Mode: profile-render  │  User: researcher@deepvi │
-└──────────────────────────────────────────────────────────────────────────────────────────────┘
-
-┌──(researcher@deepvi)-[~/deepvi-toolchain]
-└─$ deepvi profile render --org=Take-Tree-Organization --format=markdown --theme=gta-vi --live
-[INFO]  Initializing DeepVI Profile Renderer...
-[INFO]  Loading theme: gta-vi (neon-red #e10600, neon-cyan #00f3ff, neon-purple #b84dff, neon-green #39ff14)
-[INFO]  Connecting to GitHub API v4... [AUTH: PAT • SCOPE: read:org, read:user, read:repo]
-[INFO]  Fetching organization metadata...
-[INFO]  ✓ Organization: Take Tree Organization (ID: 137734865)
-[INFO]  ✓ Repository: .github/profile/README.md (main branch)
-[INFO]  ✓ Assets: logo-white.png, banner.png, divider.svg (cached)
-
-┌──(researcher@deepvi)-[~/deepvi-toolchain]
-└─$ deepvi profile fetch --sections=hero,mission,deepvi,stack,terminal,metrics,multilang,links,legal
-[LOADING]  ████████████████████████████████ 100%  •  Parsing profile sections...
-
-  ┌─ HERO SECTION ────────────────────────────────────────────────────────────────────────────┐
-  │  ████████  LOGO: assets/logo-white.png (160×160)  •  Border: gradient(#e10600→#00f3ff)   │
-  │  ████████  TITLE: "Take Tree Organization"  •  Gradient: #fff→#e10600→#00f3ff→#b84dff    │
-  │  ████████  SUBTITLE: "Private R&D • Porting • Systems Engineering"  •  Color: #e10600   │
-  │  ████████  HEADLINE: "DeepVI"  •  5-stop gradient: #fff/#e10600/#00f3ff/#b84dff/#39ff14 │
-  │  ████████  TAGLINE: "Cross-Platform Binary Translation & Graphics Runtime Reconstruction" │
-  │  ████████  DESCRIPTION: Italian private R&D • No public repos • Internal only            │
-  │  ████████  CTAs: [Repositories] [Discord] [taketree.org] [Contact Research]             │
-  └────────────────────────────────────────────────────────────────────────────────────────────┘
-
-  ┌─ MISSION PILLARS ────────────────────────────────────────────────────────────────────────┐
-  │  ████████  [🔒 Private by Design]    No public repos. No noise. Internal only.          │
-  │  ████████  [🎯 Research-First]       Compilers, drivers, runtimes, architectures.       │
-  │  ████████  [⚡ Systems-Level]         Kernel, memory models, concurrency, ABI.          │
-  │  ████████  [🔬 Metal-to-Silicon]     Drivers, renderers, compilers, emulation.          │
-  └────────────────────────────────────────────────────────────────────────────────────────────┘
-
-  ┌─ DEEPVI INITIATIVE ──────────────────────────────────────────────────────────────────────┐
-  │  ████████  BANNER: assets/banner.png (900px max, radius 16px, neon glow shadow)        │
-  │  ████████  RESEARCH DOMAINS (4 active):                                                 │
-  │  ████████    [🔄 Binary Translation]    Static/dynamic recompilation, ISA bridging     │
-  │  ████████    [🎮 Graphics Runtimes]     DXIL↔SPIR-V, API layering DX12/Vulkan/Metal    │
-  │  ████████    [⚙️ Systems Programming]    Kernel interfaces, memory models, syscalls    │
-  │  ████████    [🔍 Reverse Engineering]   Binary analysis, format reconstruction         │
-  │  ████████  MERMAID: Architecture flowchart (7 nodes, GTA-VI themed edges)              │
-  └────────────────────────────────────────────────────────────────────────────────────────────┘
-
-  ┌─ TECHNOLOGY STACK ───────────────────────────────────────────────────────────────────────┐
-  │  ████████  35 badges loaded • for-the-badge style • labelColor=#0a0a0a                  │
-  │  ████████  Languages:    C++23, Rust 2024, Zig 0.13, Python 3.12                       │
-  │  ████████  Compiler:     LLVM 19, MLIR, Clang, LLD                                      │
-  │  ████████  Graphics:     DX12, Vulkan 1.4, Metal 3, CUDA 12, HIP/ROCm                   │
-  │  ████████  Shader IR:    SPIR-V, DXIL, MSL, WGSL                                        │
-  │  ████████  Architectures: x86-64, ARM64, RISC-V                                         │
-  │  ████████  Tooling:      CMake, Ninja, Docker, GitHub Actions                           │
-  └────────────────────────────────────────────────────────────────────────────────────────────┘
-
-  ┌─ LIVE TERMINAL (SELF-REFERENTIAL) ───────────────────────────────────────────────────────┐
-  │  ████████  Rendering terminal section within terminal... RECURSION DETECTED              │
-  │  ████████  Depth: 1 • Safe mode: enabled • Output: simulated frame                      │
-  └────────────────────────────────────────────────────────────────────────────────────────────┘
-
-  ┌─ METRICS ────────────────────────────────────────────────────────────────────────────────┐
-  │  ████████  Private Repos: Classified  •  Team: Classified  •  Initiatives: 3 Active    │
-  │  ████████  Years Active: 3+                                                              │
-  └────────────────────────────────────────────────────────────────────────────────────────────┘
-
-  ┌─ MULTILINGUAL (3 LOCALES) ───────────────────────────────────────────────────────────────┐
-  │  ████████  [🇬🇧 English]  [🇮🇹 Italiano]  [🇵🇱 Polski]  •  <details> native collapse       │
-  └────────────────────────────────────────────────────────────────────────────────────────────┘
-
-  ┌─ LINKS & LEGAL ──────────────────────────────────────────────────────────────────────────┐
-  │  ████████  6 link cards • Proprietary notice • © 2024-2026 Take Tree Organization        │
-  └────────────────────────────────────────────────────────────────────────────────────────────┘
-
-[SUCCESS]  Profile render complete • 2.34s • 1,247 lines • 47 KB markdown
-[INFO]  Output written to: /tmp/deepvi-profile-render.md
-[INFO]  Theme applied: GTA VI neon palette • Syntax: GitHub Flavored Markdown
-
-┌──(researcher@deepvi)-[~/deepvi-toolchain]
-└─$ deepvi profile serve --port=8080 --live-reload --theme=matrix
-[INFO]  Starting live preview server on http://localhost:8080
-[INFO]  WebSocket: ws://localhost:8080/_deepvi/hmr
-[INFO]  Watching: .github/profile/README.md, assets/*
-[INFO]  Matrix mode: enabled • Phosphor green: #39ff14 • Scanlines: 15% opacity
-[INFO]  Press Ctrl+C to stop
-
-┌──────────────────────────────────────────────────────────────────────────────────────────────┐
-│  ████████  LIVE PREVIEW ACTIVE  •  Edit README.md → Auto-refresh  •  Matrix aesthetic      │
-└──────────────────────────────────────────────────────────────────────────────────────────────┘
-
-┌──(researcher@deepvi)-[~/deepvi-toolchain]
-└─$ █
-```
-
-</details>
+<div align="center">
+  <img src="assets/deepvi-terminal.svg" alt="DeepVI Toolchain Live Terminal — Profile Render Simulation" width="880" style="max-width: 100%; border-radius: 12px; border: 1px solid #2a2a2a; box-shadow: 0 0 40px rgba(225, 6, 0, 0.15);">
+  <br>
+  <sub style="color: #555; font-family: 'Space Grotesk', monospace; letter-spacing: 0.05em; text-transform: uppercase;">
+    Animated SVG terminal • CSS @keyframes • Loops infinitely • Respects prefers-reduced-motion
+  </sub>
+</div>
 
 ---
 
