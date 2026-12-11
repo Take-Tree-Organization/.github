@@ -112,16 +112,22 @@ ReVIctory-hybrid2391 to natywna rekompilacja Grand Theft Auto VI dla Windows x64
 
 ## 💻 Terminal Output
 
-```terminal
-[reVIctory@hybrid2391 ~]$ ./revictory --profile=series-x --upscale=dlss-sr --fg=dlss-fg-2x
+```bash
+┌──(reVIctory@hybrid2391)-[~]
+└─$ ./revictory --profile=series-x --upscale=dlss-sr --fg=dlss-fg-2x
 [INFO]  Loading Xbox Series X profile...
 [INFO]  DirectX 12 device created: NVIDIA GeForce RTX 4090 (24 GB)
 [INFO]  Shader Model 6.6 + Mesh Shaders: ENABLED
 [INFO]  DLSS Super Resolution: Quality mode (1440p → 4K)
 [INFO]  DLSS Frame Generation 2x: ACTIVE
 [INFO]  ReVIctory runtime initialized — 120 FPS target
-[reVIctory@hybrid2391 ~]$ _
+┌──(reVIctory@hybrid2391)-[~]
+└─$ █
 ```
+
+<div align="center">
+  <sub>💡 <em>Matrix-style terminal • Green phosphor aesthetic • Blinking cursor simulation</em></sub>
+</div>
 
 ---
 
