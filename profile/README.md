@@ -49,6 +49,7 @@
   <a href="#es" style="display: inline-block; padding: 0.45rem 1rem; background: linear-gradient(135deg, #0a0a0a, #1a1a1a); color: #ffffff; text-decoration: none; border-radius: 6px; border: 1px solid #333; font-size: 0.9rem; font-weight: 600; box-shadow: 0 4px 12px rgba(0,0,0,0.4);">🇪🇸 ES</a>
   <a href="#hi" style="display: inline-block; padding: 0.45rem 1rem; background: linear-gradient(135deg, #0a0a0a, #1a1a1a); color: #ffffff; text-decoration: none; border-radius: 6px; border: 1px solid #333; font-size: 0.9rem; font-weight: 600; box-shadow: 0 4px 12px rgba(0,0,0,0.4);">🇮🇳 HI</a>
   <a href="#fr" style="display: inline-block; padding: 0.45rem 1rem; background: linear-gradient(135deg, #0a0a0a, #1a1a1a); color: #ffffff; text-decoration: none; border-radius: 6px; border: 1px solid #333; font-size: 0.9rem; font-weight: 600; box-shadow: 0 4px 12px rgba(0,0,0,0.4);">🇫🇷 FR</a>
+  <a href="#ro" style="display: inline-block; padding: 0.45rem 1rem; background: linear-gradient(135deg, #0a0a0a, #1a1a1a); color: #ffffff; text-decoration: none; border-radius: 6px; border: 1px solid #333; font-size: 0.9rem; font-weight: 600; box-shadow: 0 4px 12px rgba(0,0,0,0.4);">🇷🇴 RO</a>
 </div>
 
 ---
@@ -290,6 +291,52 @@ Nous sommes une organisation ouverte à la collaboration. Pour contribuer :
 4. Partagez le savoir via des discussions, rapports de recherche et documentation.
 
 Pour les collaborations institutionnelles ou demandes de partenariat, ouvrez une issue avec l'étiquette `partnership` ou contactez les mainteneurs de l'organisation.
+
+<a id="ro"></a>
+## 🇷🇴 Română — Take-Tree-Organization
+
+**Take-Tree-Organization** este o organizație fără scop lucrativ dedicată cercetării și dezvoltării în domeniul cibersecurității și software-ului de sisteme. Operăm cu o abordare **white hat**, promovând transparența, reziliența digitală și inovația responsabilă prin software open source, cercetare aplicată și partajarea cunoașterii.
+
+Misja noastră este să avansăm starea tehnică în cibersecuritate și portabilitatea binară, dezvoltând instrumente și framework-uri pentru analiză, apărare și evaluare securității, în plena respectare a principiilor etice și legale.
+
+### 🔬 Domenii de Cercetare și Dezvoltare
+
+| Domeniu | Focus |
+|---------|-------|
+| Ingeniería Inversă | Analiză binară, decompilare, ingineria inversă a firmware-ului și software-ului pentru cercetarea vulnerabilităților. |
+| Cercetare Vulnerabilități | Descoperirea, analiza și documentarea falelor de securitate în sisteme, aplicații și protocolele de rețea. |
+| Runtimes Grafice și de Calcul | Portarea runtime-urilor grafice, traducerea shader IR, layering-ul API-urilor pe arhitecturile NVIDIA și AMD. |
+| Traducere Binară | Recompilare statică și dinamică, poduri ISA, reconstrucția ABI, recuperarea CFG și SSA. |
+| Programare de Sisteme | Interfețe kernel, modele de memorie, primitivi de concurență, traducerea apelurilor de sistem, formatele ELF/PE/Mach-O. |
+
+### 📦 Proiecte
+
+| Categorie | Descriere |
+|-----------|-----------|
+| Tema Vizuală | Temă pentru interfață și terminal, optimizată pentru mediile de dezvoltare și analiză. |
+| Integrare Prezență | Instrument pentru urmărirea stării sesiunii și prezenței pe platformele de gaming. |
+| Site Institucional | Pagina de aterizare publică și site-ul organizației. |
+| Emulator și Compatibilitate | Strat de compatibilitate pentru consolele de jocuri, cu accent pe reconstrucția runtime-urilor și API-urilor grafice. |
+| Analiză și Securitate Jocuri | Instrumente de analiză binară pentru jocuri video, orientate spre ingineria inversă și securitate. |
+| Utilitare GPU NVIDIA/AMD | Framework și utilitare pentru calcul pe GPU pe NVIDIA și AMD, destinate cercetării și analizei de securitate. |
+
+### 🛡️ Principiile Noastre
+
+- **Fără scop lucrativ**: fiecare activitate este orientată spre binele comun și avansarea cunoașterii deschise.
+- **White hat**: niciun instrument nu este destinat utilizării malicioase, accesului neautorizat sau activităților ilegale.
+- **Open source**: codul este publicat public pentru a favori auditul, îmbunătățirea colectivă și reutilizarea lecită.
+- **Transparență**: documentăm metodele, limitele și scopurile fiecărui proiect într-un mod clar și accesibil.
+
+### 🤝 Cum să Contribuiți
+
+Suntem o organizație deschisă la colaborare. Pentru a contribui:
+
+1. Explorați depozitele și deschideți o problemă pentru a raporta erori, să sugestați îmbunătățiri sau să propuneți noi domenii de cercetare.
+2. Trimiteți pull requests urmând convențiile de stil și cerințele de documentare ale fiecărui proiect.
+3. Respectați rigid abordarea white hat: contribuțiile orientate spre scopuri malicioase nu vor fi acceptate.
+4. Partajați cunoașterea prin discuții, rapoarte de cercetare și documentare.
+
+Pentru colaborări institucionale sau cereri de parteneriat, deschideți o problemă cu eticheta `partnership` sau contactați menținătorii organizației.
 
 ---
 
