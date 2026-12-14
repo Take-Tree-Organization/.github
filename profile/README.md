@@ -1,6 +1,6 @@
 <p align="center">
   <a href="https://github.com/Take-Tree-Organization">
-    <img src="https://avatars.githubusercontent.com/u/361545684?v=4" alt="Take-Tree-Organization" width="120" height="120" style="border-radius: 50%; border: 3px solid #d65ab0; box-shadow: 0 0 24px rgba(214, 90, 176, 0.45), 0 0 48px rgba(208, 122, 58, 0.20);">
+    <img src="./assets/logo-t3-neon.png" alt="Take-Tree-Organization" width="140" height="140" style="border-radius: 50%; border: 3px solid #d65ab0; box-shadow: 0 0 24px rgba(214, 90, 176, 0.45), 0 0 48px rgba(208, 122, 58, 0.20); object-fit: cover;">
   </a>
 </p>
 
