@@ -8,10 +8,6 @@
   Take-Tree-Organization
 </h1>
 
-<p align="center">
-  <img src="https://img.shields.io/badge/Vice%20City-Leonida-d65ab0?style=flat-square&labelColor=1a1022&color=ff9a5a" alt="Vice City Leonida theme">
-</p>
-
 <p align="center" style="font-size: 1.15rem; color: #8b8b8b; max-width: 720px; margin: 0.5rem auto 1rem; line-height: 1.7;">
   <strong style="color: #ff7fc0;">Organizzazione no profit italiana</strong> di ricerca e sviluppo — <strong style="color: #43c8ff;">Sicurezza informatica White Hat</strong>.<br>
   Strumenti open source per shader caching, runtime DirectX 12, sistemi Rust di nuova generazione su GPU NVIDIA e AMD.
