@@ -1,6 +1,6 @@
 <p align="center">
   <a href="https://github.com/Take-Tree-Organization">
-    <img src="https://avatars.githubusercontent.com/u/361545684?v=4" alt="Take-Tree-Organization" width="120" height="120" style="border-radius: 50%; border: 3px solid #e10600; box-shadow: 0 0 20px rgba(225, 6, 0, 0.4);">
+    <img src="https://avatars.githubusercontent.com/u/361545684?v=4" alt="Take-Tree-Organization" width="120" height="120" style="border-radius: 50%; border: 3px solid #d65ab0; box-shadow: 0 0 24px rgba(214, 90, 176, 0.45), 0 0 48px rgba(208, 122, 58, 0.20);">
   </a>
 </p>
 
@@ -8,33 +8,37 @@
   Take-Tree-Organization
 </h1>
 
+<p align="center">
+  <img src="https://img.shields.io/badge/Vice%20City-Leonida-d65ab0?style=flat-square&labelColor=1a1022&color=ff9a5a" alt="Vice City Leonida theme">
+</p>
+
 <p align="center" style="font-size: 1.15rem; color: #8b8b8b; max-width: 720px; margin: 0.5rem auto 1rem; line-height: 1.7;">
-  <strong style="color: #e10600;">Organizzazione no profit italiana</strong> di ricerca e sviluppo — <strong style="color: #00f3ff;">Sicurezza informatica White Hat</strong>.<br>
+  <strong style="color: #ff7fc0;">Organizzazione no profit italiana</strong> di ricerca e sviluppo — <strong style="color: #43c8ff;">Sicurezza informatica White Hat</strong>.<br>
   Strumenti open source per shader caching, runtime DirectX 12, sistemi Rust di nuova generazione su GPU NVIDIA e AMD.
 </p>
 
 <p align="center">
   <a href="https://github.com/orgs/Take-Tree-Organization/repositories">
-    <img src="https://img.shields.io/badge/Repositories-181717?style=for-the-badge&logo=github&logoColor=white&labelColor=0a0a0a&color=e10600" alt="Repositories">
+    <img src="https://img.shields.io/badge/Repositories-181717?style=for-the-badge&logo=github&logoColor=white&labelColor=1a1022&color=d65ab0" alt="Repositories">
   </a>
   <a href="https://discord.com/channels/1377348650262335498/1576753339557740624">
-    <img src="https://img.shields.io/badge/Discord-5865F2?style=for-the-badge&logo=discord&logoColor=white&labelColor=0a0a0a&color=5865F2" alt="Discord">
+    <img src="https://img.shields.io/badge/Discord-5865F2?style=for-the-badge&logo=discord&logoColor=white&labelColor=1a1022&color=5865F2" alt="Discord">
   </a>
   <a href="https://taketree.org">
-    <img src="https://img.shields.io/badge/taketree.org-0a0a0a?style=for-the-badge&logo=firefox-browser&logoColor=white&labelColor=e10600&color=0a0a0a" alt="Website">
+    <img src="https://img.shields.io/badge/taketree.org-0a0a0a?style=for-the-badge&logo=firefox-browser&logoColor=white&labelColor=d65ab0&color=1a1022" alt="Website">
   </a>
   <a href="mailto:research@taketree.org">
-    <img src="https://img.shields.io/badge/Contact-Research-e10600?style=for-the-badge&logo=protonmail&logoColor=white&labelColor=0a0a0a" alt="Contact">
+    <img src="https://img.shields.io/badge/Contact-Research-d65ab0?style=for-the-badge&logo=protonmail&logoColor=white&labelColor=1a1022" alt="Contact">
   </a>
 </p>
 
 <p align="center">
   <a href="https://opensource.org/licenses/MIT"><img src="https://img.shields.io/badge/license-MIT-blue.svg?style=for-the-badge" alt="License: MIT"></a>
   <a href="https://github.com/Take-Tree-Organization"><img src="https://img.shields.io/badge/org-Take--Tree--Organization-2088FF?style=for-the-badge&logo=github" alt="Organization"></a>
-  <img src="https://img.shields.io/badge/focus-research%20%26%20development-00f3ff?style=for-the-badge" alt="Focus: R&D">
-  <img src="https://img.shields.io/badge/ethics-white%20hat-00ff41?style=for-the-badge" alt="Ethics: White Hat">
-  <img src="https://img.shields.io/badge/status-active-39ff14?style=for-the-badge" alt="Status: Active">
-  <img src="https://img.shields.io/badge/country-Italy-0071C5?style=for-the-badge" alt="Country: Italy">
+  <img src="https://img.shields.io/badge/focus-research%20%26%20development-43c8ff?style=for-the-badge" alt="Focus: R&D">
+  <img src="https://img.shields.io/badge/ethics-white%20hat-7ee787?style=for-the-badge" alt="Ethics: White Hat">
+  <img src="https://img.shields.io/badge/status-active-ff9a5a?style=for-the-badge" alt="Status: Active">
+  <img src="https://img.shields.io/badge/country-Italy-6a5acd?style=for-the-badge" alt="Country: Italy">
 </p>
 
 ---
@@ -44,12 +48,12 @@
 </p>
 
 <div align="center" style="display: flex; justify-content: center; gap: 0.5rem; flex-wrap: wrap; margin-bottom: 2rem;">
-  <a href="#en" style="display: inline-block; padding: 0.45rem 1rem; background: linear-gradient(135deg, #0a0a0a, #1a1a1a); color: #ffffff; text-decoration: none; border-radius: 6px; border: 1px solid #333; font-size: 0.9rem; font-weight: 600; box-shadow: 0 4px 12px rgba(0,0,0,0.4);">🇬🇧 EN</a>
-  <a href="#it" style="display: inline-block; padding: 0.45rem 1rem; background: linear-gradient(135deg, #0a0a0a, #1a1a1a); color: #ffffff; text-decoration: none; border-radius: 6px; border: 1px solid #333; font-size: 0.9rem; font-weight: 600; box-shadow: 0 4px 12px rgba(0,0,0,0.4);">🇮🇹 IT</a>
-  <a href="#es" style="display: inline-block; padding: 0.45rem 1rem; background: linear-gradient(135deg, #0a0a0a, #1a1a1a); color: #ffffff; text-decoration: none; border-radius: 6px; border: 1px solid #333; font-size: 0.9rem; font-weight: 600; box-shadow: 0 4px 12px rgba(0,0,0,0.4);">🇪🇸 ES</a>
-  <a href="#hi" style="display: inline-block; padding: 0.45rem 1rem; background: linear-gradient(135deg, #0a0a0a, #1a1a1a); color: #ffffff; text-decoration: none; border-radius: 6px; border: 1px solid #333; font-size: 0.9rem; font-weight: 600; box-shadow: 0 4px 12px rgba(0,0,0,0.4);">🇮🇳 HI</a>
-  <a href="#fr" style="display: inline-block; padding: 0.45rem 1rem; background: linear-gradient(135deg, #0a0a0a, #1a1a1a); color: #ffffff; text-decoration: none; border-radius: 6px; border: 1px solid #333; font-size: 0.9rem; font-weight: 600; box-shadow: 0 4px 12px rgba(0,0,0,0.4);">🇫🇷 FR</a>
-  <a href="#ro" style="display: inline-block; padding: 0.45rem 1rem; background: linear-gradient(135deg, #0a0a0a, #1a1a1a); color: #ffffff; text-decoration: none; border-radius: 6px; border: 1px solid #333; font-size: 0.9rem; font-weight: 600; box-shadow: 0 4px 12px rgba(0,0,0,0.4);">🇷🇴 RO</a>
+  <a href="#en" style="display: inline-block; padding: 0.45rem 1rem; background: linear-gradient(135deg, #2b1842, #4a1f52 50%, #6a2a3a); color: #fff6ea; text-decoration: none; border-radius: 6px; border: 1px solid rgba(214,90,176,0.45); font-size: 0.9rem; font-weight: 600; box-shadow: 0 4px 14px rgba(214,90,176,0.18);">🇬🇧 EN</a>
+  <a href="#it" style="display: inline-block; padding: 0.45rem 1rem; background: linear-gradient(135deg, #2b1842, #4a1f52 50%, #6a2a3a); color: #fff6ea; text-decoration: none; border-radius: 6px; border: 1px solid rgba(214,90,176,0.45); font-size: 0.9rem; font-weight: 600; box-shadow: 0 4px 14px rgba(214,90,176,0.18);">🇮🇹 IT</a>
+  <a href="#es" style="display: inline-block; padding: 0.45rem 1rem; background: linear-gradient(135deg, #2b1842, #4a1f52 50%, #6a2a3a); color: #fff6ea; text-decoration: none; border-radius: 6px; border: 1px solid rgba(214,90,176,0.45); font-size: 0.9rem; font-weight: 600; box-shadow: 0 4px 14px rgba(214,90,176,0.18);">🇪🇸 ES</a>
+  <a href="#hi" style="display: inline-block; padding: 0.45rem 1rem; background: linear-gradient(135deg, #2b1842, #4a1f52 50%, #6a2a3a); color: #fff6ea; text-decoration: none; border-radius: 6px; border: 1px solid rgba(214,90,176,0.45); font-size: 0.9rem; font-weight: 600; box-shadow: 0 4px 14px rgba(214,90,176,0.18);">🇮🇳 HI</a>
+  <a href="#fr" style="display: inline-block; padding: 0.45rem 1rem; background: linear-gradient(135deg, #2b1842, #4a1f52 50%, #6a2a3a); color: #fff6ea; text-decoration: none; border-radius: 6px; border: 1px solid rgba(214,90,176,0.45); font-size: 0.9rem; font-weight: 600; box-shadow: 0 4px 14px rgba(214,90,176,0.18);">🇫🇷 FR</a>
+  <a href="#ro" style="display: inline-block; padding: 0.45rem 1rem; background: linear-gradient(135deg, #2b1842, #4a1f52 50%, #6a2a3a); color: #fff6ea; text-decoration: none; border-radius: 6px; border: 1px solid rgba(214,90,176,0.45); font-size: 0.9rem; font-weight: 600; box-shadow: 0 4px 14px rgba(214,90,176,0.18);">🇷🇴 RO</a>
 </div>
 
 ---
