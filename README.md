@@ -1,120 +1,111 @@
 # 🌳 Take Tree Organization
 
-> Community open source · Italy · dal 2026
+> Community open source · Italy · since 2026
 
-[![Followers](https://img.shields.io/github/followers/Take-Tree-Organization?style=for-the-badge&logo=github&label=followers&color=e50917)](https://github.com/Take-Tree-Organization)
-[![Est. 2026](https://img.shields.io/badge/Est.-2026-e50917?style=for-the-badge)](https://github.com/Take-Tree-Organization)
+<div align="center">
+
+[![GitHub Followers](https://img.shields.io/github/followers/Take-Tree-Organization?style=social&label=Follow&color=181717)](https://github.com/Take-Tree-Organization)
+[![Est. 2026](https://img.shields.io/badge/Est.-2026-181717?style=for-the-badge)](https://github.com/Take-Tree-Organization)
 [![Open Source](https://img.shields.io/badge/Open%20Source-YES-181717?style=for-the-badge)](https://github.com/orgs/Take-Tree-Organization/repositories)
 [![Security](https://img.shields.io/badge/Security-Hardened-2ea44f?style=for-the-badge&logo=shield)](SECURITY.md)
 [![Location](https://img.shields.io/badge/Location-Italy-008C45?style=for-the-badge)](https://github.com/Take-Tree-Organization)
 [![Discord](https://img.shields.io/discord/1377348650262335498?style=for-the-badge&logo=discord&label=Discord&color=5865F2)](https://discord.com/channels/1377348650262335498/1576753339557740624)
 
+</div>
+
 ---
 
-## Indice
+## 📍 About
 
-- [Chi siamo](#chi-siamo)
-- [Missione e valori](#missione-e-valori)
-- [Cosa trovi qui](#cosa-trovi-qui)
-- [Progetti](#progetti)
-- [Struttura e governance](#struttura-e-governance)
-- [Come partecipare](#come-partecipare)
-- [Sicurezza](#sicurezza)
-- [Risorse condivise](#risorse-condivise)
-- [Contatti](#contatti)
-- [Licenza](#licenza)
+**Take Tree Organization** is an Italian open source community collecting projects, ideas, and people who want to build software together. It's a shared space for developers, collaborations, and community initiatives: we grow together, in the open and transparent way.
 
-## Chi siamo
+The name evokes a tree: the roots are the people, the branches are the projects, and the fruits are the shared knowledge.
 
-**Take Tree Organization** è una community italiana che raccoglie progetti open source, idee e persone che vogliono costruire software insieme. È uno spazio condiviso per sviluppatori, collaborazioni e iniziative della community: cresciamo insieme, in modo aperto e trasparente.
+## 🎯 Mission & Values
 
-Il nome richiama un albero: le radici sono le persone, i rami sono i progetti, i frutti sono la conoscenza condivisa.
-
-## Missione e valori
-
-| Valore | Significato |
+| Value | Meaning |
 | --- | --- |
-| **Apertura** | Codice, decisioni e documentazione pubblici ogni volta che è possibile. |
-| **Collaborazione** | Il lavoro di qualità nasce dal confronto, non dalla competizione. |
-| **Rispetto** | Nessuna tolleranza per discriminazione, molestie o comportamenti tossici. |
-| **Sicurezza** | Nessun segreto, credentiale o dato personale nei repository. |
-| **Apprendimento** | Ogni progetto è anche un'opportunità per imparare e insegnare. |
+| **Aperture** | Code, decisions, and documentation are public whenever possible. |
+| **Collaborazione** | Quality work arises from comparison, not competition. |
+| **Rispetto** | No tolerance for discrimination, harassment, or toxic behavior. |
+| **Sicurezza** | No secrets, credentials, or personal data in repositories. |
+| **Apprendimento** | Every project is also an opportunity to learn and teach. |
 
-## Cosa trovi qui
+## 📂 What You'll Find Here
 
-Questo repository `.github` è il **cuore organizzativo** della community:
+This `.github` repository is the **organizational heart** of the community:
 
-- **Profilo pubblico** — [`profile/README.md`](profile/README.md), la homepage mostrata su github.com/Take-Tree-Organization;
-- **Linee guida** — [`CONTRIBUTING.md`](CONTRIBUTING.md), [`CODE_OF_CONDUCT.md`](CODE_OF_CONDUCT.md), [`SECURITY.md`](SECURITY.md);
-- **Template condivisi** — issue, pull request e configurazione, validi per tutti i repository dell'organizzazione;
-- **Automazioni** — [`discord.yml`](.github/workflows/discord.yml), che inoltra gli eventi GitHub al canale Discord della community;
-- **Asset** — [`profile/assets/`](profile/assets/), banner e logo per il profilo.
+- **Profile** — [`profile/README.md`](profile/README.md), the homepage shown on github.com/Take-Tree-Organization
+- **Guidelines** — [`CONTRIBUTING.md`](CONTRIBUTING.md), [`CODE_OF_CONDUCT.md`](CODE_OF_CONDUCT.md), [`SECURITY.md`](SECURITY.md)
+- **Shared Templates** — Issues, pull requests, and configuration valid for all organization repositories
+- **Automations** — [`discord.yml`](.github/workflows/discord.yml), forwarding GitHub events to the Discord channel
+- **Assets** — [`profile/assets/`](profile/assets/), banners and logo for the profile
 
-## Progetti
+## 🚀 Projects
 
-| Progetto | Visibilità | Descrizione | Stato |
+| Project | Visibility | Description | Status |
 | --- | --- | --- | --- |
-| [.github](https://github.com/Take-Tree-Organization/.github) | Pubblico | Profilo, documentazione, linee guida e configurazioni | 🟢 Attivo |
-| [Victory-hybrid2391](https://github.com/Take-Tree-Organization/Victory-hybrid2391) | Privato | Fork di recompilazione GTA VI per NVIDIA/DX12 — sviluppo interno, accesso owner | 🔒 Attivo |
+| [.github](https://github.com/Take-Tree-Organization/.github) | Public | Profile, documentation, guidelines and configurations | 🟢 Active |
+| [Victory-hybrid2391](https://github.com/Take-Tree-Organization/Victory-hybrid2391) | Private | GTA VI recompilations fork for NVIDIA/DX12 — internal development, owner access | 🔒 Active |
 
-Vuoi vedere tutto quello che pubblichiamo? Esplora [tutti i repository](https://github.com/orgs/Take-Tree-Organization/repositories).
+[Explore all our repositories](https://github.com/orgs/Take-Tree-Organization/repositories)
 
-> 💡 Hai un'idea per un nuovo progetto? [Proponila con una issue](https://github.com/Take-Tree-Organization/.github/issues/new/choose) — la community la valuterà insieme a te.
+> 💡 Have an idea for a new project? [Propose it with an issue](https://github.com/Take-Tree-Organization/.github/issues/new/choose) — the community will evaluate it together with you.
 
-## Struttura e governance
+## 👥 Structure & Governance
 
-| Ruolo | Team | Responsabilità |
+| Role | Team | Responsibilities |
 | --- | --- | --- |
-| Owner | `owners` | Amministrazione dell'organizzazione, decisioni finali, sicurezza |
-| Developer | `developers` | Sviluppo e manutenzione dei progetti |
-| Community | membri | Contributi, segnalazioni, discussioni |
+| Owner | `owners` | Organization administration, final decisions, security |
+| Developer | `developers` | Project development and maintenance |
+| Community | `community` | Contributions, reports, discussions |
 
-Le decisioni importanti prendono forma nelle issue e nelle discussioni pubbliche. Le modifiche ai repository richiedono sempre una pull request e una review.
+Important decisions are made in public issues and discussions. Repository changes always require a pull request and review.
 
-## Come partecipare
+## 🤝 How to Contribute
 
-1. **Esplora** i repository e le issue aperte.
-2. **Apri una issue** usando i template condivisi, per segnalare un bug o proporre un'idea.
-3. **Forka** il progetto (dove consentito) e crea il tuo branch.
-4. **Invia una pull request** seguendo il template e le convenzioni del progetto.
-5. **Rispetta** il [codice di condotta](CODE_OF_CONDUCT.md) e gli altri contributori.
+1. **Explore** open repositories and issues
+2. **Open an issue** using the shared templates, to report a bug or propose an idea
+3. **Fork** the project (where allowed) and create your branch
+4. **Submit a pull request** following the template and project conventions
+5. **Respect** the [Code of Conduct](CODE_OF_CONDUCT.md) and other contributors
 
-Dettagli completi in [`CONTRIBUTING.md`](CONTRIBUTING.md).
+Full details in [`CONTRIBUTING.md`](CONTRIBUTING.md).
 
-## Sicurezza
+## 🔒 Security
 
-Le nuove repository dell'organizzazione nascono già protette:
+New organization repositories are born already protected:
 
-- Dependabot alerts e security updates
-- Secret scanning con push protection
+- Dependabot alerts and security updates
+- Secret scanning with push protection
 - Dependency graph
-- Firma dei commit web obbligatoria
-- Permesso di base per i membri: **sola lettura**
+- Mandatory commit signature
+- Basic member permission: **read-only**
 
-Per segnalare una vulnerabilità, segui [`SECURITY.md`](SECURITY.md). **Non aprire una issue pubblica** per problemi di sicurezza.
+To report a vulnerability, follow [`SECURITY.md`](SECURITY.md). **Do not open a public issue** for security issues.
 
-## Risorse condivise
+## 📦 Shared Resources
 
-| Risorsa | Scopo |
+| Resource | Purpose |
 | --- | --- |
-| [`CONTRIBUTING.md`](CONTRIBUTING.md) | Convenzioni per contributi, branch e commit |
-| [`CODE_OF_CONDUCT.md`](CODE_OF_CONDUCT.md) | Regole di convivenza della community |
-| [`SECURITY.md`](SECURITY.md) | Policy di divulgazione e hardening |
-| [Issue template](.github/ISSUE_TEMPLATE/) | Bug report e proposte strutturate |
-| [PR template](.github/PULL_REQUEST_TEMPLATE.md) | Checklist per le pull request |
-| [Discord workflow](.github/workflows/discord.yml) | Notifiche automatiche degli eventi |
+| [`CONTRIBUTING.md`](CONTRIBUTING.md) | Contribution, branch, and commit conventions |
+| [`CODE_OF_CONDUCT.md`](CODE_OF_CONDUCT.md) | Community coexistence rules |
+| [`SECURITY.md`](SECURITY.md) | Disclosure policy and hardening |
+| [Issue template](.github/ISSUE_TEMPLATE/) | Structured bug reports and proposals |
+| [PR template](.github/PULL_REQUEST_TEMPLATE.md) | Pull request checklist |
+| [Discord workflow](.github/workflows/discord.yml) | Automatic event notifications |
 
-## Contatti
+## 📬 Contact
 
-- 🐛 **Segnalazioni e idee:** [apri una issue](https://github.com/Take-Tree-Organization/.github/issues/new/choose)
-- ✨ **Collaborazioni:** [proponi un progetto](https://github.com/Take-Tree-Organization/.github/issues/new?template=feature_request.md)
-- 👥 **Community:** [pagina delle persone](https://github.com/orgs/Take-Tree-Organization/people)
-- 💬 **Discord:** [canale della community](https://discord.com/channels/1377348650262335498/1576753339557740624)
-- 🔐 **Sicurezza:** [policy di divulgazione](SECURITY.md)
+- 🐛 **Reports & ideas**: [open an issue](https://github.com/Take-Tree-Organization/.github/issues/new/choose)
+- ✨ **Collaborations**: [propose a project](https://github.com/Take-Tree-Organization/.github/issues/new?template=feature_request.md)
+- 👥 **Community**: [people page](https://github.com/orgs/Take-Tree-Organization/people)
+- 💬 **Discord**: [community channel](https://discord.com/channels/1377348650262335498/1576753339557740624)
+- 🔐 **Security**: [disclosure policy](SECURITY.md)
 
-## Licenza
+## 📄 License
 
-I contenuti di documentazione di questa repository sono condivisi secondo le linee guida della community. Il codice dei singoli progetti è soggetto alla licenza dichiarata in ciascun repository.
+Documentation content in this repository is shared according to the community guidelines. Code of individual projects is subject to the license declared in each repository.
 
 ---
 
